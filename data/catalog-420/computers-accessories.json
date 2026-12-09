@@ -1,0 +1,307 @@
+{
+  "departmentId": "dept-computers",
+  "categorySlug": "computers-accessories",
+  "categoryName": "Computers & Accessories",
+  "products": [
+    {
+      "name": "Gaming Laptop",
+      "productSlug": "gaming-laptop",
+      "categoryId": "cat-laptops",
+      "brand": "CoreTech",
+      "price": 235000,
+      "stock": 8,
+      "unit": "piece",
+      "description": "15.6-inch 144Hz gaming laptop with dedicated RTX graphics, 16GB RAM, and 512GB NVMe SSD."
+    },
+    {
+      "name": "Business Laptop",
+      "productSlug": "business-laptop",
+      "categoryId": "cat-laptops",
+      "brand": "CoreTech",
+      "price": 142000,
+      "stock": 12,
+      "unit": "piece",
+      "description": "Thin-and-light aluminum business ultrabook with Intel Core i5, 16GB RAM, and backlit keyboard."
+    },
+    {
+      "name": "Desktop Computer",
+      "productSlug": "desktop-computer",
+      "categoryId": "cat-laptops",
+      "brand": "CoreTech",
+      "price": 89000,
+      "stock": 10,
+      "unit": "piece",
+      "description": "Complete office desktop tower with fast SSD storage, multi-core processor, and quiet cooling."
+    },
+    {
+      "name": "Gaming PC",
+      "productSlug": "gaming-pc",
+      "categoryId": "cat-laptops",
+      "brand": "CoreTech",
+      "price": 195000,
+      "stock": 7,
+      "unit": "piece",
+      "description": "Tempered-glass RGB custom gaming PC built for high-FPS 1440p gaming and streaming."
+    },
+    {
+      "name": "Computer Monitor",
+      "productSlug": "computer-monitor",
+      "categoryId": "cat-peripherals",
+      "brand": "CoreTech",
+      "price": 32500,
+      "stock": 16,
+      "unit": "piece",
+      "description": "24-inch Full HD IPS frameless monitor with 100Hz refresh rate and eye-care flicker-free tech."
+    },
+    {
+      "name": "Mechanical Keyboard",
+      "productSlug": "mechanical-keyboard",
+      "categoryId": "cat-peripherals",
+      "brand": "CoreTech",
+      "price": 7850,
+      "stock": 30,
+      "unit": "piece",
+      "description": "Compact hot-swappable RGB mechanical keyboard with tactile switches and PBT keycaps."
+    },
+    {
+      "name": "Wireless Keyboard",
+      "productSlug": "wireless-keyboard",
+      "categoryId": "cat-peripherals",
+      "brand": "CoreTech",
+      "price": 3450,
+      "stock": 40,
+      "unit": "piece",
+      "description": "Slim silent-scissor 2.4GHz and Bluetooth rechargeable wireless keyboard for multi-device use."
+    },
+    {
+      "name": "Gaming Mouse",
+      "productSlug": "gaming-mouse",
+      "categoryId": "cat-peripherals",
+      "brand": "CoreTech",
+      "price": 3950,
+      "stock": 42,
+      "unit": "piece",
+      "description": "Lightweight 12000 DPI optical gaming mouse with programmable side buttons and PTFE feet."
+    },
+    {
+      "name": "Wireless Mouse",
+      "productSlug": "wireless-mouse",
+      "categoryId": "cat-peripherals",
+      "brand": "CoreTech",
+      "price": 1850,
+      "stock": 55,
+      "unit": "piece",
+      "description": "Ergonomic silent-click wireless optical mouse with adjustable DPI and long battery life."
+    },
+    {
+      "name": "Mouse Pad",
+      "productSlug": "mouse-pad",
+      "categoryId": "cat-peripherals",
+      "brand": "CoreTech",
+      "price": 890,
+      "stock": 70,
+      "unit": "piece",
+      "description": "Extended stitched-edge microfiber desk mouse pad with non-slip natural rubber base."
+    },
+    {
+      "name": "Laptop Stand",
+      "productSlug": "laptop-stand",
+      "categoryId": "cat-peripherals",
+      "brand": "CoreTech",
+      "price": 2150,
+      "stock": 45,
+      "unit": "piece",
+      "description": "Foldable ventilated aluminum alloy ergonomic laptop riser supporting 11 to 17-inch laptops."
+    },
+    {
+      "name": "Laptop Cooling Pad",
+      "productSlug": "laptop-cooling-pad",
+      "categoryId": "cat-peripherals",
+      "brand": "CoreTech",
+      "price": 2950,
+      "stock": 36,
+      "unit": "piece",
+      "description": "Ultra-quiet 5-fan mesh laptop cooling pad with adjustable height angles and dual USB ports."
+    },
+    {
+      "name": "Laptop Bag",
+      "productSlug": "laptop-bag",
+      "categoryId": "cat-peripherals",
+      "brand": "CoreTech",
+      "price": 3250,
+      "stock": 38,
+      "unit": "piece",
+      "description": "Water-resistant padded 15.6-inch shoulder laptop briefcase with organized accessory pockets."
+    },
+    {
+      "name": "Laptop Sleeve",
+      "productSlug": "laptop-sleeve",
+      "categoryId": "cat-peripherals",
+      "brand": "CoreTech",
+      "price": 1650,
+      "stock": 48,
+      "unit": "piece",
+      "description": "Slim shock-absorbing neoprene laptop sleeve with soft fleece interior lining."
+    },
+    {
+      "name": "USB Flash Drive",
+      "productSlug": "usb-flash-drive",
+      "categoryId": "cat-storage-devices",
+      "brand": "CoreTech",
+      "price": 1450,
+      "stock": 75,
+      "unit": "piece",
+      "description": "64GB high-speed USB 3.2 metal flash drive for quick file transfers and backups."
+    },
+    {
+      "name": "External Hard Drive",
+      "productSlug": "external-hard-drive",
+      "categoryId": "cat-storage-devices",
+      "brand": "CoreTech",
+      "price": 13500,
+      "stock": 24,
+      "unit": "piece",
+      "description": "1TB portable USB 3.0 external hard drive with slim matte casing for plug-and-play storage."
+    },
+    {
+      "name": "External SSD",
+      "productSlug": "external-ssd",
+      "categoryId": "cat-storage-devices",
+      "brand": "CoreTech",
+      "price": 19500,
+      "stock": 20,
+      "unit": "piece",
+      "description": "1TB pocket-sized USB-C external NVMe SSD delivering up to 1050MB/s read speeds."
+    },
+    {
+      "name": "Internal SSD",
+      "productSlug": "internal-ssd",
+      "categoryId": "cat-storage-devices",
+      "brand": "CoreTech",
+      "price": 11800,
+      "stock": 28,
+      "unit": "piece",
+      "description": "512GB M.2 NVMe PCIe Gen4 internal solid-state drive for rapid boot and app load times."
+    },
+    {
+      "name": "Computer RAM",
+      "productSlug": "computer-ram",
+      "categoryId": "cat-storage-devices",
+      "brand": "CoreTech",
+      "price": 9800,
+      "stock": 30,
+      "unit": "piece",
+      "description": "16GB DDR4 3200MHz high-performance desktop memory module with sleek aluminum heat spreader."
+    },
+    {
+      "name": "Graphics Card",
+      "productSlug": "graphics-card",
+      "categoryId": "cat-laptops",
+      "brand": "CoreTech",
+      "price": 92000,
+      "stock": 9,
+      "unit": "piece",
+      "description": "Dual-fan 8GB GDDR6 dedicated desktop graphics card for modern 1080p/1440p gaming and rendering."
+    },
+    {
+      "name": "Motherboard",
+      "productSlug": "motherboard",
+      "categoryId": "cat-laptops",
+      "brand": "CoreTech",
+      "price": 28500,
+      "stock": 14,
+      "unit": "piece",
+      "description": "Micro-ATX PC motherboard featuring PCIe 4.0, dual M.2 slots, and reinforced VRM cooling."
+    },
+    {
+      "name": "Computer Processor",
+      "productSlug": "computer-processor",
+      "categoryId": "cat-laptops",
+      "brand": "CoreTech",
+      "price": 44500,
+      "stock": 15,
+      "unit": "piece",
+      "description": "6-core 12-thread desktop CPU processor built for responsive gaming and productivity workloads."
+    },
+    {
+      "name": "CPU Cooler",
+      "productSlug": "cpu-cooler",
+      "categoryId": "cat-peripherals",
+      "brand": "CoreTech",
+      "price": 5400,
+      "stock": 26,
+      "unit": "piece",
+      "description": "Tower air CPU cooler with 4 copper heat pipes and quiet 120mm PWM fan."
+    },
+    {
+      "name": "Power Supply Unit",
+      "productSlug": "power-supply-unit",
+      "categoryId": "cat-laptops",
+      "brand": "CoreTech",
+      "price": 12500,
+      "stock": 20,
+      "unit": "piece",
+      "description": "650W 80+ Bronze certified PC power supply unit with silent fan and sleeved cables."
+    },
+    {
+      "name": "Webcam",
+      "productSlug": "webcam",
+      "categoryId": "cat-peripherals",
+      "brand": "CoreTech",
+      "price": 4650,
+      "stock": 34,
+      "unit": "piece",
+      "description": "Full HD 1080p USB streaming webcam with built-in dual noise-canceling mics and privacy cover."
+    },
+    {
+      "name": "Computer Speakers",
+      "productSlug": "computer-speakers",
+      "categoryId": "cat-peripherals",
+      "brand": "CoreTech",
+      "price": 3250,
+      "stock": 36,
+      "unit": "piece",
+      "description": "Compact 2.0 stereo USB-powered desktop speakers with clear vocals and front volume dial."
+    },
+    {
+      "name": "USB Hub",
+      "productSlug": "usb-hub",
+      "categoryId": "cat-peripherals",
+      "brand": "CoreTech",
+      "price": 2450,
+      "stock": 48,
+      "unit": "piece",
+      "description": "7-in-1 aluminum USB-C hub with 4K HDMI, 100W PD pass-through, SD reader, and USB 3.0 ports."
+    },
+    {
+      "name": "HDMI Cable",
+      "productSlug": "hdmi-cable",
+      "categoryId": "cat-peripherals",
+      "brand": "CoreTech",
+      "price": 850,
+      "stock": 65,
+      "unit": "piece",
+      "description": "2m braided high-speed 4K 60Hz HDMI 2.0 cable with gold-plated corrosion-resistant connectors."
+    },
+    {
+      "name": "Wi-Fi Adapter",
+      "productSlug": "wi-fi-adapter",
+      "categoryId": "cat-peripherals",
+      "brand": "CoreTech",
+      "price": 2250,
+      "stock": 42,
+      "unit": "piece",
+      "description": "AC1300 dual-band high-gain USB 3.0 Wi-Fi adapter for fast, stable desktop wireless connectivity."
+    },
+    {
+      "name": "Gaming Headset",
+      "productSlug": "gaming-headset",
+      "categoryId": "cat-peripherals",
+      "brand": "CoreTech",
+      "price": 5450,
+      "stock": 32,
+      "unit": "piece",
+      "description": "7.1 surround sound over-ear gaming headset with flexible noise-canceling boom microphone."
+    }
+  ]
+}

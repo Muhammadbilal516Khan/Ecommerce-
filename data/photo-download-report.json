@@ -1,0 +1,20 @@
+{
+  "completedAt": "2026-12-04T06:32:01.163Z",
+  "downloaded": 389,
+  "skipped": 0,
+  "injected": 389,
+  "failed": [
+    "np-baby-kids-036: HTTP 404 for pexels ID 2246516",
+    "np-baby-kids-037: HTTP 404 for pexels ID 4396952",
+    "np-baby-kids-038: HTTP 404 for pexels ID 4162435",
+    "np-sports-fitness-012: HTTP 404 for pexels ID 1552254",
+    "np-sports-fitness-013: HTTP 404 for pexels ID 1552259",
+    "np-sports-fitness-014: HTTP 404 for pexels ID 583544",
+    "np-books-stationery-012: HTTP 404 for pexels ID 1766608",
+    "np-books-stationery-013: HTTP 404 for pexels ID 1181683",
+    "np-office-supplies-007: Duplicate hash detected for pexels ID 12000006",
+    "np-office-supplies-011: Duplicate hash detected for pexels ID 12000011",
+    "np-travel-luggage-040: Duplicate hash detected for pexels ID 13000046"
+  ],
+  "failedCount": 11
+}

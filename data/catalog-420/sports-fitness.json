@@ -1,0 +1,307 @@
+{
+  "departmentId": "dept-sports",
+  "categorySlug": "sports-fitness",
+  "categoryName": "Sports & Fitness",
+  "products": [
+    {
+      "name": "Football",
+      "productSlug": "football",
+      "categoryId": "cat-football",
+      "brand": "ProActive",
+      "price": 2250,
+      "stock": 45,
+      "unit": "piece",
+      "description": "Size 5 thermal-bonded match-quality PU leather football suitable for grass and turf."
+    },
+    {
+      "name": "Cricket Bat",
+      "productSlug": "cricket-bat",
+      "categoryId": "cat-cricket",
+      "brand": "ProActive",
+      "price": 6450,
+      "stock": 28,
+      "unit": "piece",
+      "description": "Full-size Grade-A Kashmir willow cricket bat with thick sweet spot and chevron rubber grip."
+    },
+    {
+      "name": "Cricket Ball",
+      "productSlug": "cricket-ball",
+      "categoryId": "cat-cricket",
+      "brand": "ProActive",
+      "price": 950,
+      "stock": 60,
+      "unit": "piece",
+      "description": "Hand-stitched 4-piece seasoned alum-tanned red leather match cricket ball."
+    },
+    {
+      "name": "Cricket Gloves",
+      "productSlug": "cricket-gloves",
+      "categoryId": "cat-cricket",
+      "brand": "ProActive",
+      "price": 2650,
+      "stock": 34,
+      "unit": "pack",
+      "description": "Padded ventilated leather palm cricket batting gloves with reinforced finger protection."
+    },
+    {
+      "name": "Cricket Helmet",
+      "productSlug": "cricket-helmet",
+      "categoryId": "cat-cricket",
+      "brand": "ProActive",
+      "price": 4250,
+      "stock": 24,
+      "unit": "piece",
+      "description": "Lightweight high-impact ABS cricket batting helmet with hardened steel face grille."
+    },
+    {
+      "name": "Basketball",
+      "productSlug": "basketball",
+      "categoryId": "cat-football",
+      "brand": "ProActive",
+      "price": 2450,
+      "stock": 38,
+      "unit": "piece",
+      "description": "Official Size 7 deep-channel composite rubber indoor/outdoor grip basketball."
+    },
+    {
+      "name": "Basketball Hoop",
+      "productSlug": "basketball-hoop",
+      "categoryId": "cat-football",
+      "brand": "ProActive",
+      "price": 4950,
+      "stock": 20,
+      "unit": "piece",
+      "description": "Heavy-duty wall-mounted steel basketball rim with shatter-resistant backboard and net."
+    },
+    {
+      "name": "Volleyball",
+      "productSlug": "volleyball",
+      "categoryId": "cat-football",
+      "brand": "ProActive",
+      "price": 1950,
+      "stock": 40,
+      "unit": "piece",
+      "description": "Soft-touch stitched composite leather Size 5 indoor and beach volleyball."
+    },
+    {
+      "name": "Tennis Racket",
+      "productSlug": "tennis-racket",
+      "categoryId": "cat-gym-fitness",
+      "brand": "ProActive",
+      "price": 5450,
+      "stock": 26,
+      "unit": "piece",
+      "description": "Lightweight graphite-composite pre-strung adult tennis racket with cushioned grip and cover."
+    },
+    {
+      "name": "Tennis Balls",
+      "productSlug": "tennis-balls",
+      "categoryId": "cat-gym-fitness",
+      "brand": "ProActive",
+      "price": 890,
+      "stock": 65,
+      "unit": "pack",
+      "description": "Pressurized canister of 3 high-visibility felt all-court championship tennis balls."
+    },
+    {
+      "name": "Badminton Racket",
+      "productSlug": "badminton-racket",
+      "categoryId": "cat-gym-fitness",
+      "brand": "ProActive",
+      "price": 3250,
+      "stock": 36,
+      "unit": "piece",
+      "description": "Carbon-graphite lightweight isometric badminton racket for fast smash control."
+    },
+    {
+      "name": "Shuttlecock",
+      "productSlug": "shuttlecock",
+      "categoryId": "cat-gym-fitness",
+      "brand": "ProActive",
+      "price": 1150,
+      "stock": 58,
+      "unit": "pack",
+      "description": "Tube of 12 durable nylon-skirt high-flight stability badminton shuttlecocks."
+    },
+    {
+      "name": "Table Tennis Bat",
+      "productSlug": "table-tennis-bat",
+      "categoryId": "cat-gym-fitness",
+      "brand": "ProActive",
+      "price": 1850,
+      "stock": 42,
+      "unit": "piece",
+      "description": "5-ply wood flared-handle table tennis paddle with high-spin inverted rubber sheets."
+    },
+    {
+      "name": "Table Tennis Ball",
+      "productSlug": "table-tennis-ball",
+      "categoryId": "cat-gym-fitness",
+      "brand": "ProActive",
+      "price": 550,
+      "stock": 70,
+      "unit": "pack",
+      "description": "Pack of 12 seamless 3-star 40mm ABS tournament-bounce table tennis balls."
+    },
+    {
+      "name": "Skipping Rope",
+      "productSlug": "skipping-rope",
+      "categoryId": "cat-gym-fitness",
+      "brand": "ProActive",
+      "price": 690,
+      "stock": 68,
+      "unit": "piece",
+      "description": "Adjustable tangle-free steel-core ball-bearing speed jump rope with foam handles."
+    },
+    {
+      "name": "Yoga Mat",
+      "productSlug": "yoga-mat",
+      "categoryId": "cat-gym-fitness",
+      "brand": "ProActive",
+      "price": 2350,
+      "stock": 44,
+      "unit": "piece",
+      "description": "Extra-thick 8mm non-slip high-density fitness and yoga exercise mat with alignment lines."
+    },
+    {
+      "name": "Dumbbell Set",
+      "productSlug": "dumbbell-set",
+      "categoryId": "cat-gym-fitness",
+      "brand": "ProActive",
+      "price": 7850,
+      "stock": 22,
+      "unit": "pack",
+      "description": "20kg adjustable cast-iron dumbbell set with knurled chrome bars and spinlock collars."
+    },
+    {
+      "name": "Barbell Set",
+      "productSlug": "barbell-set",
+      "categoryId": "cat-gym-fitness",
+      "brand": "ProActive",
+      "price": 14500,
+      "stock": 14,
+      "unit": "pack",
+      "description": "Standard 5-ft solid steel barbell bar with rubber-coated weight plates and spring locks."
+    },
+    {
+      "name": "Weight Plates",
+      "productSlug": "weight-plates",
+      "categoryId": "cat-gym-fitness",
+      "brand": "ProActive",
+      "price": 6200,
+      "stock": 24,
+      "unit": "pack",
+      "description": "Pair of 10kg tri-grip rubber-encased cast-iron gym weight plates for home workouts."
+    },
+    {
+      "name": "Resistance Bands",
+      "productSlug": "resistance-bands",
+      "categoryId": "cat-gym-fitness",
+      "brand": "ProActive",
+      "price": 1650,
+      "stock": 52,
+      "unit": "pack",
+      "description": "Set of 5 color-coded latex strength training resistance bands with door anchor and handles."
+    },
+    {
+      "name": "Treadmill",
+      "productSlug": "treadmill",
+      "categoryId": "cat-gym-fitness",
+      "brand": "ProActive",
+      "price": 98000,
+      "stock": 6,
+      "unit": "piece",
+      "description": "Foldable motorized home running treadmill with LED console, incline, and shock absorption."
+    },
+    {
+      "name": "Exercise Bike",
+      "productSlug": "exercise-bike",
+      "categoryId": "cat-gym-fitness",
+      "brand": "ProActive",
+      "price": 46500,
+      "stock": 9,
+      "unit": "piece",
+      "description": "Quiet magnetic-resistance indoor stationary cycling bike with LCD pulse monitor."
+    },
+    {
+      "name": "Gym Gloves",
+      "productSlug": "gym-gloves",
+      "categoryId": "cat-gym-fitness",
+      "brand": "ProActive",
+      "price": 1150,
+      "stock": 54,
+      "unit": "pack",
+      "description": "Breathable fingerless weightlifting gym gloves with padded palm and wrist wrap support."
+    },
+    {
+      "name": "Sports Shoes",
+      "productSlug": "sports-shoes",
+      "categoryId": "cat-gym-fitness",
+      "brand": "ProActive",
+      "price": 5450,
+      "stock": 32,
+      "unit": "pack",
+      "description": "Breathable knit-mesh cushioned athletic running and training shoes with grippy sole."
+    },
+    {
+      "name": "Sports Water Bottle",
+      "productSlug": "sports-water-bottle",
+      "categoryId": "cat-gym-fitness",
+      "brand": "ProActive",
+      "price": 1250,
+      "stock": 60,
+      "unit": "bottle",
+      "description": "1L leak-proof BPA-free motivational gym sports water bottle with flip-straw lid."
+    },
+    {
+      "name": "Sports Bag",
+      "productSlug": "sports-bag",
+      "categoryId": "cat-gym-fitness",
+      "brand": "ProActive",
+      "price": 2850,
+      "stock": 36,
+      "unit": "piece",
+      "description": "Spacious water-resistant athletic kit bag with ventilated shoe compartment."
+    },
+    {
+      "name": "Boxing Gloves",
+      "productSlug": "boxing-gloves",
+      "categoryId": "cat-gym-fitness",
+      "brand": "ProActive",
+      "price": 3850,
+      "stock": 28,
+      "unit": "pack",
+      "description": "12oz PU leather shock-absorbing foam boxing and kickboxing training gloves with Velcro strap."
+    },
+    {
+      "name": "Boxing Punching Bag",
+      "productSlug": "boxing-punching-bag",
+      "categoryId": "cat-gym-fitness",
+      "brand": "ProActive",
+      "price": 7450,
+      "stock": 16,
+      "unit": "piece",
+      "description": "4-ft heavy-duty canvas and leather hanging punching bag with steel swivel chain."
+    },
+    {
+      "name": "Cycling Helmet",
+      "productSlug": "cycling-helmet",
+      "categoryId": "cat-gym-fitness",
+      "brand": "ProActive",
+      "price": 3450,
+      "stock": 30,
+      "unit": "piece",
+      "description": "Aerodynamic 21-vent in-mold polycarbonate cycling helmet with dial-fit adjustment."
+    },
+    {
+      "name": "Fitness Tracker",
+      "productSlug": "fitness-tracker",
+      "categoryId": "cat-gym-fitness",
+      "brand": "ProActive",
+      "price": 4850,
+      "stock": 34,
+      "unit": "piece",
+      "description": "Slim water-resistant AMOLED fitness band tracking steps, heart rate, calories, and sleep."
+    }
+  ]
+}

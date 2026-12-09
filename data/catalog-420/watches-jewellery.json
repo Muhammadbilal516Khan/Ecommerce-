@@ -1,0 +1,307 @@
+{
+  "departmentId": "dept-watches",
+  "categorySlug": "watches-jewellery",
+  "categoryName": "Watches & Jewellery",
+  "products": [
+    {
+      "name": "Men's Wrist Watch",
+      "productSlug": "mens-wrist-watch",
+      "categoryId": "cat-watches",
+      "brand": "Aurelia Time",
+      "price": 6850,
+      "stock": 30,
+      "unit": "piece",
+      "description": "Classic stainless-steel men’s quartz dress watch with date window and leather strap."
+    },
+    {
+      "name": "Women's Wrist Watch",
+      "productSlug": "womens-wrist-watch",
+      "categoryId": "cat-watches",
+      "brand": "Aurelia Time",
+      "price": 5950,
+      "stock": 32,
+      "unit": "piece",
+      "description": "Slim rose-gold mesh bracelet women’s minimalist wristwatch with mother-of-pearl dial."
+    },
+    {
+      "name": "Smart Watch",
+      "productSlug": "smart-watch",
+      "categoryId": "cat-watches",
+      "brand": "Aurelia Time",
+      "price": 8950,
+      "stock": 28,
+      "unit": "piece",
+      "description": "Metallic bezel AMOLED smartwatch with health tracking, notifications, and 7-day battery."
+    },
+    {
+      "name": "Digital Watch",
+      "productSlug": "digital-watch",
+      "categoryId": "cat-watches",
+      "brand": "Aurelia Time",
+      "price": 2450,
+      "stock": 44,
+      "unit": "piece",
+      "description": "Retro-modern water-resistant digital wristwatch with stopwatch, alarm, and EL backlight."
+    },
+    {
+      "name": "Analog Watch",
+      "productSlug": "analog-watch",
+      "categoryId": "cat-watches",
+      "brand": "Aurelia Time",
+      "price": 4450,
+      "stock": 36,
+      "unit": "piece",
+      "description": "Timeless minimalist 3-hand analog watch with scratch-resistant mineral crystal glass."
+    },
+    {
+      "name": "Luxury Watch",
+      "productSlug": "luxury-watch",
+      "categoryId": "cat-watches",
+      "brand": "Aurelia Time",
+      "price": 18500,
+      "stock": 14,
+      "unit": "piece",
+      "description": "Automatic skeleton mechanical luxury timepiece with sapphire glass and exhibition caseback."
+    },
+    {
+      "name": "Sports Watch",
+      "productSlug": "sports-watch",
+      "categoryId": "cat-watches",
+      "brand": "Aurelia Time",
+      "price": 3650,
+      "stock": 38,
+      "unit": "piece",
+      "description": "Shock-resistant 5ATM waterproof dual-display outdoor sports watch with silicone band."
+    },
+    {
+      "name": "Couple Watches",
+      "productSlug": "couple-watches",
+      "categoryId": "cat-watches",
+      "brand": "Aurelia Time",
+      "price": 9800,
+      "stock": 20,
+      "unit": "pack",
+      "description": "Matching His & Hers stainless-steel minimalist dress watches presented in a gift box."
+    },
+    {
+      "name": "Kids Watch",
+      "productSlug": "kids-watch",
+      "categoryId": "cat-watches",
+      "brand": "Aurelia Time",
+      "price": 1450,
+      "stock": 48,
+      "unit": "piece",
+      "description": "Colorful easy-read splash-proof silicone strap kids analog-digital learning watch."
+    },
+    {
+      "name": "Watch Strap",
+      "productSlug": "watch-strap",
+      "categoryId": "cat-watches",
+      "brand": "Aurelia Time",
+      "price": 1150,
+      "stock": 60,
+      "unit": "piece",
+      "description": "Quick-release 20mm/22mm genuine leather replacement watch strap with brushed steel buckle."
+    },
+    {
+      "name": "Watch Box",
+      "productSlug": "watch-box",
+      "categoryId": "cat-watches",
+      "brand": "Aurelia Time",
+      "price": 2850,
+      "stock": 28,
+      "unit": "piece",
+      "description": "6-slot faux-leather velvet-lined glass-top wristwatch display and storage organizer box."
+    },
+    {
+      "name": "Gold Plated Necklace",
+      "productSlug": "gold-plated-necklace",
+      "categoryId": "cat-rings",
+      "brand": "Aurelia Time",
+      "price": 3450,
+      "stock": 34,
+      "unit": "piece",
+      "description": "18K gold-plated delicate layered chain necklace with anti-tarnish protective finish."
+    },
+    {
+      "name": "Silver Necklace",
+      "productSlug": "silver-necklace",
+      "categoryId": "cat-rings",
+      "brand": "Aurelia Time",
+      "price": 3950,
+      "stock": 30,
+      "unit": "piece",
+      "description": "925 sterling silver fine box-chain necklace polished for everyday elegance."
+    },
+    {
+      "name": "Pendant Necklace",
+      "productSlug": "pendant-necklace",
+      "categoryId": "cat-rings",
+      "brand": "Aurelia Time",
+      "price": 2650,
+      "stock": 38,
+      "unit": "piece",
+      "description": "Sparkling solitaire cubic zirconia drop pendant necklace on an adjustable chain."
+    },
+    {
+      "name": "Pearl Necklace",
+      "productSlug": "pearl-necklace",
+      "categoryId": "cat-rings",
+      "brand": "Aurelia Time",
+      "price": 4250,
+      "stock": 24,
+      "unit": "piece",
+      "description": "Classic lustrous freshwater-style pearl strand necklace with secure lobster clasp."
+    },
+    {
+      "name": "Diamond Style Ring",
+      "productSlug": "diamond-style-ring",
+      "categoryId": "cat-rings",
+      "brand": "Aurelia Time",
+      "price": 2950,
+      "stock": 36,
+      "unit": "piece",
+      "description": "Brilliant-cut cubic zirconia solitaire promise ring set in rhodium-plated band."
+    },
+    {
+      "name": "Gold Plated Ring",
+      "productSlug": "gold-plated-ring",
+      "categoryId": "cat-rings",
+      "brand": "Aurelia Time",
+      "price": 1650,
+      "stock": 46,
+      "unit": "piece",
+      "description": "Minimalist 18K gold-plated stackable textured band ring for daily wear."
+    },
+    {
+      "name": "Silver Ring",
+      "productSlug": "silver-ring",
+      "categoryId": "cat-rings",
+      "brand": "Aurelia Time",
+      "price": 2150,
+      "stock": 42,
+      "unit": "piece",
+      "description": "Polished 925 sterling silver comfort-fit minimalist band ring."
+    },
+    {
+      "name": "Wedding Ring",
+      "productSlug": "wedding-ring",
+      "categoryId": "cat-rings",
+      "brand": "Aurelia Time",
+      "price": 4850,
+      "stock": 26,
+      "unit": "piece",
+      "description": "Classic domed gold-tone brushed and mirror-edge ceremonial wedding band."
+    },
+    {
+      "name": "Bracelet",
+      "productSlug": "bracelet",
+      "categoryId": "cat-rings",
+      "brand": "Aurelia Time",
+      "price": 1950,
+      "stock": 44,
+      "unit": "piece",
+      "description": "Elegant adjustable tennis-style crystal link bracelet with secure fold-over clasp."
+    },
+    {
+      "name": "Charm Bracelet",
+      "productSlug": "charm-bracelet",
+      "categoryId": "cat-rings",
+      "brand": "Aurelia Time",
+      "price": 2250,
+      "stock": 40,
+      "unit": "piece",
+      "description": "Silver-tone snake-chain charm bracelet adorned with heart and star keepsake charms."
+    },
+    {
+      "name": "Bangles",
+      "productSlug": "bangles",
+      "categoryId": "cat-rings",
+      "brand": "Aurelia Time",
+      "price": 2450,
+      "stock": 38,
+      "unit": "pack",
+      "description": "Set of 6 intricately carved gold-plated festive and everyday ethnic bangles."
+    },
+    {
+      "name": "Earrings",
+      "productSlug": "earrings",
+      "categoryId": "cat-earrings",
+      "brand": "Aurelia Time",
+      "price": 1550,
+      "stock": 50,
+      "unit": "pack",
+      "description": "Lightweight filigree drop earrings crafted with hypoallergenic nickel-free posts."
+    },
+    {
+      "name": "Stud Earrings",
+      "productSlug": "stud-earrings",
+      "categoryId": "cat-earrings",
+      "brand": "Aurelia Time",
+      "price": 1150,
+      "stock": 58,
+      "unit": "pack",
+      "description": "Classic sparkling solitaire zircon stud earrings suitable for sensitive ears."
+    },
+    {
+      "name": "Hoop Earrings",
+      "productSlug": "hoop-earrings",
+      "categoryId": "cat-earrings",
+      "brand": "Aurelia Time",
+      "price": 1350,
+      "stock": 52,
+      "unit": "pack",
+      "description": "Polished lightweight 18K gold-plated medium huggie hoop earrings with click-top clasp."
+    },
+    {
+      "name": "Jewellery Set",
+      "productSlug": "jewellery-set",
+      "categoryId": "cat-earrings",
+      "brand": "Aurelia Time",
+      "price": 5450,
+      "stock": 22,
+      "unit": "pack",
+      "description": "Coordinated bridal and formal necklace, drop earrings, and ring festive jewellery set."
+    },
+    {
+      "name": "Anklet",
+      "productSlug": "anklet",
+      "categoryId": "cat-rings",
+      "brand": "Aurelia Time",
+      "price": 950,
+      "stock": 54,
+      "unit": "piece",
+      "description": "Dainty silver-tone beaded chain anklet with subtle bell accents and extender clasp."
+    },
+    {
+      "name": "Brooch",
+      "productSlug": "brooch",
+      "categoryId": "cat-rings",
+      "brand": "Aurelia Time",
+      "price": 1250,
+      "stock": 40,
+      "unit": "piece",
+      "description": "Vintage-inspired floral crystal and pearl accent lapel pin brooch for scarves and coats."
+    },
+    {
+      "name": "Jewellery Organizer",
+      "productSlug": "jewellery-organizer",
+      "categoryId": "cat-watches",
+      "brand": "Aurelia Time",
+      "price": 2150,
+      "stock": 36,
+      "unit": "piece",
+      "description": "Double-layer travel velvet jewellery organizer case with ring rolls and necklace hooks."
+    },
+    {
+      "name": "Jewellery Gift Box",
+      "productSlug": "jewellery-gift-box",
+      "categoryId": "cat-watches",
+      "brand": "Aurelia Time",
+      "price": 950,
+      "stock": 60,
+      "unit": "piece",
+      "description": "Luxury magnetic-closure velvet-lined presentation gift box for rings, pendants, or watches."
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "prod-runner": {
+    "videoUrl": "/videos/products/prod-runner.mp4",
+    "frames": 4
+  },
+  "prod-kids-sneaker": {
+    "videoUrl": "/videos/products/prod-kids-sneaker.mp4",
+    "frames": 4
+  },
+  "prod-flipflops": {
+    "videoUrl": "/videos/products/prod-flipflops.mp4",
+    "frames": 4
+  },
+  "prod-slippers": {
+    "videoUrl": "/videos/products/prod-slippers.mp4",
+    "frames": 4
+  },
+  "prod-heels": {
+    "videoUrl": "/videos/products/prod-heels.mp4",
+    "frames": 4
+  },
+  "prod-elec-smartphone": {
+    "videoUrl": "/videos/products/prod-elec-smartphone.mp4",
+    "frames": 4
+  },
+  "prod-earbuds": {
+    "videoUrl": "/videos/products/prod-earbuds.mp4",
+    "frames": 4
+  },
+  "prod-elec-gaming-laptop": {
+    "videoUrl": "/videos/products/prod-elec-gaming-laptop.mp4",
+    "frames": 1
+  },
+  "prod-elec-ac": {
+    "videoUrl": "/videos/products/prod-elec-ac.mp4",
+    "frames": 1
+  },
+  "prod-elec-powerbank": {
+    "videoUrl": "/videos/products/prod-elec-powerbank.mp4",
+    "frames": 1
+  },
+  "prod-hoodie": {
+    "videoUrl": "/videos/products/prod-hoodie.mp4",
+    "frames": 4
+  },
+  "prod-womsk": {
+    "videoUrl": "/videos/products/prod-womsk.mp4",
+    "frames": 4
+  },
+  "prod-shalwarkameez": {
+    "videoUrl": "/videos/products/prod-shalwarkameez.mp4",
+    "frames": 4
+  },
+  "prod-tshirt": {
+    "videoUrl": "/videos/products/prod-tshirt.mp4",
+    "frames": 4
+  },
+  "prod-kurti": {
+    "videoUrl": "/videos/products/prod-kurti.mp4",
+    "frames": 4
+  },
+  "prod-wok": {
+    "videoUrl": "/videos/products/prod-wok.mp4",
+    "frames": 2
+  },
+  "prod-airfryer": {
+    "videoUrl": "/videos/products/prod-airfryer.mp4",
+    "frames": 1
+  },
+  "prod-waterbottle": {
+    "videoUrl": "/videos/products/prod-waterbottle.mp4",
+    "frames": 1
+  },
+  "prod-electrickettle": {
+    "videoUrl": "/videos/products/prod-electrickettle.mp4",
+    "frames": 1
+  },
+  "prod-lipstick": {
+    "videoUrl": "/videos/products/prod-lipstick.mp4",
+    "frames": 4
+  },
+  "prod-shampoo": {
+    "videoUrl": "/videos/products/prod-shampoo.mp4",
+    "frames": 1
+  },
+  "prod-face-wash": {
+    "videoUrl": "/videos/products/prod-face-wash.mp4",
+    "frames": 1
+  },
+  "prod-atta": {
+    "videoUrl": "/videos/products/prod-atta.mp4",
+    "frames": 1
+  },
+  "prod-tea": {
+    "videoUrl": "/videos/products/prod-tea.mp4",
+    "frames": 1
+  },
+  "prod-rice": {
+    "videoUrl": "/videos/products/prod-rice.mp4",
+    "frames": 1
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "departmentId": "dept-tools",
+  "categorySlug": "tools-garden",
+  "categoryName": "Tools & Garden",
+  "products": [
+    {
+      "name": "Screwdriver Set",
+      "productSlug": "screwdriver-set",
+      "categoryId": "cat-hand-tools",
+      "brand": "IronWorks",
+      "price": 1850,
+      "stock": 46,
+      "unit": "pack",
+      "description": "12-piece magnetic chrome-vanadium Phillips and flathead precision screwdriver set."
+    },
+    {
+      "name": "Hammer",
+      "productSlug": "hammer",
+      "categoryId": "cat-hand-tools",
+      "brand": "IronWorks",
+      "price": 1250,
+      "stock": 52,
+      "unit": "piece",
+      "description": "16oz forged carbon-steel claw hammer with shock-absorbing anti-slip fiberglass handle."
+    },
+    {
+      "name": "Pliers Set",
+      "productSlug": "pliers-set",
+      "categoryId": "cat-hand-tools",
+      "brand": "IronWorks",
+      "price": 2450,
+      "stock": 38,
+      "unit": "pack",
+      "description": "3-piece combination, long-nose, and diagonal cutting hardened steel pliers set."
+    },
+    {
+      "name": "Adjustable Wrench",
+      "productSlug": "adjustable-wrench",
+      "categoryId": "cat-hand-tools",
+      "brand": "IronWorks",
+      "price": 1350,
+      "stock": 48,
+      "unit": "piece",
+      "description": "10-inch laser-etched metric scale heavy-duty forged steel adjustable shifting wrench."
+    },
+    {
+      "name": "Spanner Set",
+      "productSlug": "spanner-set",
+      "categoryId": "cat-hand-tools",
+      "brand": "IronWorks",
+      "price": 2950,
+      "stock": 34,
+      "unit": "pack",
+      "description": "12-piece chrome-plated metric combination ring and open-end spanner wrench set (8–19mm)."
+    },
+    {
+      "name": "Drill Machine",
+      "productSlug": "drill-machine",
+      "categoryId": "cat-power-tools",
+      "brand": "IronWorks",
+      "price": 9850,
+      "stock": 20,
+      "unit": "piece",
+      "description": "20V cordless lithium-ion hammer drill driver with 2-speed gearbox and carrying case."
+    },
+    {
+      "name": "Electric Screwdriver",
+      "productSlug": "electric-screwdriver",
+      "categoryId": "cat-power-tools",
+      "brand": "IronWorks",
+      "price": 3450,
+      "stock": 32,
+      "unit": "piece",
+      "description": "Compact USB-C rechargeable 3.6V cordless electric screwdriver with LED light and bit kit."
+    },
+    {
+      "name": "Measuring Tape",
+      "productSlug": "measuring-tape",
+      "categoryId": "cat-hand-tools",
+      "brand": "IronWorks",
+      "price": 650,
+      "stock": 68,
+      "unit": "piece",
+      "description": "5m/16ft heavy-duty rubberized shockproof retractable steel measuring tape with magnetic hook."
+    },
+    {
+      "name": "Spirit Level",
+      "productSlug": "spirit-level",
+      "categoryId": "cat-hand-tools",
+      "brand": "IronWorks",
+      "price": 1150,
+      "stock": 44,
+      "unit": "piece",
+      "description": "24-inch milled aluminum magnetic torpedo spirit level with 3 high-visibility vials."
+    },
+    {
+      "name": "Utility Knife",
+      "productSlug": "utility-knife",
+      "categoryId": "cat-hand-tools",
+      "brand": "IronWorks",
+      "price": 550,
+      "stock": 72,
+      "unit": "piece",
+      "description": "Heavy-duty retractable snap-off aluminum box cutter utility knife with 5 spare blades."
+    },
+    {
+      "name": "Handsaw",
+      "productSlug": "handsaw",
+      "categoryId": "cat-hand-tools",
+      "brand": "IronWorks",
+      "price": 1450,
+      "stock": 40,
+      "unit": "piece",
+      "description": "18-inch triple-ground induction-hardened tooth carpentry wood handsaw with ergonomic grip."
+    },
+    {
+      "name": "Power Saw",
+      "productSlug": "power-saw",
+      "categoryId": "cat-power-tools",
+      "brand": "IronWorks",
+      "price": 14500,
+      "stock": 14,
+      "unit": "piece",
+      "description": "1400W 7-1/4-inch electric circular power saw with bevel adjustment and safety guard."
+    },
+    {
+      "name": "Tool Box",
+      "productSlug": "tool-box",
+      "categoryId": "cat-hand-tools",
+      "brand": "IronWorks",
+      "price": 3650,
+      "stock": 28,
+      "unit": "piece",
+      "description": "19-inch heavy-duty reinforced plastic tool storage box with removable organizer tray."
+    },
+    {
+      "name": "Socket Wrench Set",
+      "productSlug": "socket-wrench-set",
+      "categoryId": "cat-hand-tools",
+      "brand": "IronWorks",
+      "price": 4850,
+      "stock": 26,
+      "unit": "pack",
+      "description": "46-piece 1/4-inch chrome-vanadium ratchet socket wrench and screwdriver bit kit in case."
+    },
+    {
+      "name": "Allen Key Set",
+      "productSlug": "allen-key-set",
+      "categoryId": "cat-hand-tools",
+      "brand": "IronWorks",
+      "price": 950,
+      "stock": 56,
+      "unit": "pack",
+      "description": "9-piece long-arm ball-end metric hex Allen key wrench set (1.5mm to 10mm)."
+    },
+    {
+      "name": "Welding Machine",
+      "productSlug": "welding-machine",
+      "categoryId": "cat-power-tools",
+      "brand": "IronWorks",
+      "price": 22500,
+      "stock": 10,
+      "unit": "piece",
+      "description": "Compact 200A IGBT inverter arc MMA welding machine with digital current display and cables."
+    },
+    {
+      "name": "Glue Gun",
+      "productSlug": "glue-gun",
+      "categoryId": "cat-power-tools",
+      "brand": "IronWorks",
+      "price": 1250,
+      "stock": 50,
+      "unit": "piece",
+      "description": "60W fast-heating hot melt glue gun with precision brass nozzle and 10 glue sticks."
+    },
+    {
+      "name": "Paint Brush Set",
+      "productSlug": "paint-brush-set",
+      "categoryId": "cat-hand-tools",
+      "brand": "IronWorks",
+      "price": 890,
+      "stock": 58,
+      "unit": "pack",
+      "description": "5-piece synthetic-bristle flat wall and trim paint brushes with smooth wooden handles."
+    },
+    {
+      "name": "Paint Roller",
+      "productSlug": "paint-roller",
+      "categoryId": "cat-hand-tools",
+      "brand": "IronWorks",
+      "price": 1150,
+      "stock": 52,
+      "unit": "pack",
+      "description": "9-inch lint-free microfiber wall paint roller frame with 2 spare sleeves and tray."
+    },
+    {
+      "name": "Garden Shovel",
+      "productSlug": "garden-shovel",
+      "categoryId": "cat-garden",
+      "brand": "IronWorks",
+      "price": 1650,
+      "stock": 36,
+      "unit": "piece",
+      "description": "Rust-resistant powder-coated steel digging garden spade shovel with D-grip handle."
+    },
+    {
+      "name": "Garden Rake",
+      "productSlug": "garden-rake",
+      "categoryId": "cat-garden",
+      "brand": "IronWorks",
+      "price": 1450,
+      "stock": 38,
+      "unit": "piece",
+      "description": "14-tine heavy-duty steel bow soil-leveling and leaf garden rake with long handle."
+    },
+    {
+      "name": "Garden Hoe",
+      "productSlug": "garden-hoe",
+      "categoryId": "cat-garden",
+      "brand": "IronWorks",
+      "price": 1350,
+      "stock": 36,
+      "unit": "piece",
+      "description": "Forged carbon-steel weeding and soil-cultivating garden hoe with hardwood handle."
+    },
+    {
+      "name": "Watering Can",
+      "productSlug": "watering-can",
+      "categoryId": "cat-garden",
+      "brand": "IronWorks",
+      "price": 950,
+      "stock": 48,
+      "unit": "piece",
+      "description": "5L lightweight UV-resistant garden watering can with removable gentle rose sprinkler spout."
+    },
+    {
+      "name": "Garden Hose",
+      "productSlug": "garden-hose",
+      "categoryId": "cat-garden",
+      "brand": "IronWorks",
+      "price": 2850,
+      "stock": 32,
+      "unit": "piece",
+      "description": "15m kink-resistant 3-layer reinforced flexible garden water hose with 7-mode spray nozzle."
+    },
+    {
+      "name": "Garden Sprinkler",
+      "productSlug": "garden-sprinkler",
+      "categoryId": "cat-garden",
+      "brand": "IronWorks",
+      "price": 1450,
+      "stock": 40,
+      "unit": "piece",
+      "description": "360-degree rotating 3-arm lawn and garden water sprinkler covering wide grass areas."
+    },
+    {
+      "name": "Pruning Shears",
+      "productSlug": "pruning-shears",
+      "categoryId": "cat-garden",
+      "brand": "IronWorks",
+      "price": 1150,
+      "stock": 48,
+      "unit": "piece",
+      "description": "Sharp SK-5 steel bypass hand pruning secateurs with safety lock for branches and stems."
+    },
+    {
+      "name": "Lawn Mower",
+      "productSlug": "lawn-mower",
+      "categoryId": "cat-garden",
+      "brand": "IronWorks",
+      "price": 28500,
+      "stock": 8,
+      "unit": "piece",
+      "description": "1400W electric rotary push lawn mower with 3 cutting heights and 35L grass collection box."
+    },
+    {
+      "name": "Hedge Trimmer",
+      "productSlug": "hedge-trimmer",
+      "categoryId": "cat-garden",
+      "brand": "IronWorks",
+      "price": 11500,
+      "stock": 14,
+      "unit": "piece",
+      "description": "550W dual-action laser-cut steel blade electric hedge trimmer with two-hand safety switch."
+    },
+    {
+      "name": "Gardening Gloves",
+      "productSlug": "gardening-gloves",
+      "categoryId": "cat-garden",
+      "brand": "IronWorks",
+      "price": 650,
+      "stock": 62,
+      "unit": "pack",
+      "description": "Breathable thorn-resistant nitrile-coated palm gardening and yard work gloves."
+    },
+    {
+      "name": "Plant Pots",
+      "productSlug": "plant-pots",
+      "categoryId": "cat-garden",
+      "brand": "IronWorks",
+      "price": 1450,
+      "stock": 48,
+      "unit": "pack",
+      "description": "Set of 4 modern matte ceramic-style indoor/outdoor planters with drainage holes and saucers."
+    }
+  ]
+}

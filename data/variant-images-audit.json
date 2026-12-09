@@ -1,0 +1,3186 @@
+﻿[
+    {
+        "productId":  "prod-atta",
+        "productName":  "Flour (Atta)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-att-5kg",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-atta",
+        "productName":  "Flour (Atta)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-att-10kg",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-rice",
+        "productName":  "Basmati Rice",
+        "dept":  "dept-grocery",
+        "variantId":  "var-ric-1kg",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-rice",
+        "productName":  "Basmati Rice",
+        "dept":  "dept-grocery",
+        "variantId":  "var-ric-5kg",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-daal",
+        "productName":  "Lentils and Pulses (Daal)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-dal-1kg",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-daal",
+        "productName":  "Lentils and Pulses (Daal)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-dal-5kg",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-sugar",
+        "productName":  "Sugar (Cheeni)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-sug-1kg",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-sugar",
+        "productName":  "Sugar (Cheeni)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-sug-5kg",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-salt",
+        "productName":  "Salt (Namak)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-slt-800g",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-oil",
+        "productName":  "Cooking Oil",
+        "dept":  "dept-grocery",
+        "variantId":  "var-oil-1l",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-oil",
+        "productName":  "Cooking Oil",
+        "dept":  "dept-grocery",
+        "variantId":  "var-oil-5l",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-ghee",
+        "productName":  "Desi Ghee",
+        "dept":  "dept-grocery",
+        "variantId":  "var-ghe-1kg",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-ghee",
+        "productName":  "Desi Ghee",
+        "dept":  "dept-grocery",
+        "variantId":  "var-ghe-2.5kg",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-tea",
+        "productName":  "Tea Leaves (Chai Patti)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-tea-200g",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-tea",
+        "productName":  "Tea Leaves (Chai Patti)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-tea-950g",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-milk",
+        "productName":  "Milk (Doodh)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-mlk-1l",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-milk",
+        "productName":  "Milk (Doodh)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-mlk-6pack",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-yogurt",
+        "productName":  "Yogurt (Dahi)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-yog-500g",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-yogurt",
+        "productName":  "Yogurt (Dahi)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-yog-1kg",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-eggs",
+        "productName":  "Eggs (Anday)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-egg-12",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-eggs",
+        "productName":  "Eggs (Anday)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-egg-30",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-roti",
+        "productName":  "Roti and Naan",
+        "dept":  "dept-grocery",
+        "variantId":  "var-rot-5pc",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-roti",
+        "productName":  "Roti and Naan",
+        "dept":  "dept-grocery",
+        "variantId":  "var-nan-4pc",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-bread",
+        "productName":  "Bread and Buns",
+        "dept":  "dept-grocery",
+        "variantId":  "var-brd-large",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-bread",
+        "productName":  "Bread and Buns",
+        "dept":  "dept-grocery",
+        "variantId":  "var-brd-buns",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-ground-spices",
+        "productName":  "Ground Spices (Turmeric, Chili, Coriander)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-gsp-200g",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-whole-spices",
+        "productName":  "Whole Spices (Cumin, Garam Masala)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-wsp-100g",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-masala-mix",
+        "productName":  "Ready Masala Mixes",
+        "dept":  "dept-grocery",
+        "variantId":  "var-mas-biryani",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-masala-mix",
+        "productName":  "Ready Masala Mixes",
+        "dept":  "dept-grocery",
+        "variantId":  "var-mas-nihari",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-masala-mix",
+        "productName":  "Ready Masala Mixes",
+        "dept":  "dept-grocery",
+        "variantId":  "var-mas-karahi",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-ginger-garlic",
+        "productName":  "Ginger-Garlic Paste",
+        "dept":  "dept-grocery",
+        "variantId":  "var-ggp-320g",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-pot-onion-tom",
+        "productName":  "Potatoes, Onions, Tomatoes",
+        "dept":  "dept-grocery",
+        "variantId":  "var-pot-1kg",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-pot-onion-tom",
+        "productName":  "Potatoes, Onions, Tomatoes",
+        "dept":  "dept-grocery",
+        "variantId":  "var-oni-1kg",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-pot-onion-tom",
+        "productName":  "Potatoes, Onions, Tomatoes",
+        "dept":  "dept-grocery",
+        "variantId":  "var-tom-1kg",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-leafy-greens",
+        "productName":  "Leafy Green Vegetables",
+        "dept":  "dept-grocery",
+        "variantId":  "var-lfg-bunch",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-seasonal-fruits",
+        "productName":  "Seasonal Fruits",
+        "dept":  "dept-grocery",
+        "variantId":  "var-frt-1kg",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-seasonal-fruits",
+        "productName":  "Seasonal Fruits",
+        "dept":  "dept-grocery",
+        "variantId":  "var-frt-3kg",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-chicken",
+        "productName":  "Chicken (Murgi)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-chk-whole",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-chicken",
+        "productName":  "Chicken (Murgi)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-chk-cut",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-meat",
+        "productName":  "Meat (Beef / Mutton)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-met-beef-1kg",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-meat",
+        "productName":  "Meat (Beef / Mutton)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-met-mut-1kg",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-chili-coriander-mint",
+        "productName":  "Green Chilies, Coriander, Mint",
+        "dept":  "dept-grocery",
+        "variantId":  "var-chm-bundle",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-biscuits",
+        "productName":  "Biscuits",
+        "dept":  "dept-grocery",
+        "variantId":  "var-bsc-halfroll",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-biscuits",
+        "productName":  "Biscuits",
+        "dept":  "dept-grocery",
+        "variantId":  "var-bsc-family",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-rusk",
+        "productName":  "Rusk (Toast)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-rsk-500g",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-namkeen-chips",
+        "productName":  "Namkeen and Chips",
+        "dept":  "dept-grocery",
+        "variantId":  "var-nmk-small",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-namkeen-chips",
+        "productName":  "Namkeen and Chips",
+        "dept":  "dept-grocery",
+        "variantId":  "var-nmk-party",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-jam-honey",
+        "productName":  "Jam and Honey",
+        "dept":  "dept-grocery",
+        "variantId":  "var-jam-430g",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-jam-honey",
+        "productName":  "Jam and Honey",
+        "dept":  "dept-grocery",
+        "variantId":  "var-hon-500g",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-butter-cheese",
+        "productName":  "Butter and Cheese",
+        "dept":  "dept-grocery",
+        "variantId":  "var-but-200g",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-butter-cheese",
+        "productName":  "Butter and Cheese",
+        "dept":  "dept-grocery",
+        "variantId":  "var-che-10sl",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-cornflakes",
+        "productName":  "Cornflakes and Oats",
+        "dept":  "dept-grocery",
+        "variantId":  "var-crn-475g",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-cornflakes",
+        "productName":  "Cornflakes and Oats",
+        "dept":  "dept-grocery",
+        "variantId":  "var-oat-500g",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-noodles",
+        "productName":  "Noodles",
+        "dept":  "dept-grocery",
+        "variantId":  "var-ndl-single",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-noodles",
+        "productName":  "Noodles",
+        "dept":  "dept-grocery",
+        "variantId":  "var-ndl-6pack",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-water",
+        "productName":  "Mineral Water",
+        "dept":  "dept-grocery",
+        "variantId":  "var-wtr-1.5l",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-water",
+        "productName":  "Mineral Water",
+        "dept":  "dept-grocery",
+        "variantId":  "var-wtr-19l",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-cold-drinks",
+        "productName":  "Cold Drinks (Soft Drinks)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-cld-can",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-cold-drinks",
+        "productName":  "Cold Drinks (Soft Drinks)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-cld-1.5l",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-juices",
+        "productName":  "Juices",
+        "dept":  "dept-grocery",
+        "variantId":  "var-juc-200ml",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-juices",
+        "productName":  "Juices",
+        "dept":  "dept-grocery",
+        "variantId":  "var-juc-1l",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-rooh-afza",
+        "productName":  "Rooh Afza and Squash",
+        "dept":  "dept-grocery",
+        "variantId":  "var-raf-800ml",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-rooh-afza",
+        "productName":  "Rooh Afza and Squash",
+        "dept":  "dept-grocery",
+        "variantId":  "var-raf-sqsh",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-coffee",
+        "productName":  "Coffee",
+        "dept":  "dept-grocery",
+        "variantId":  "var-cof-100g",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-coffee",
+        "productName":  "Coffee",
+        "dept":  "dept-grocery",
+        "variantId":  "var-cof-30sach",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-sauces",
+        "productName":  "Sauces and Ketchup",
+        "dept":  "dept-grocery",
+        "variantId":  "var-sau-ketchup",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-sauces",
+        "productName":  "Sauces and Ketchup",
+        "dept":  "dept-grocery",
+        "variantId":  "var-sau-chili",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-pickles",
+        "productName":  "Pickles and Chutney (Achaar)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-pkl-400g",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-besan-maida",
+        "productName":  "Gram Flour and Refined Flour (Besan \u0026 Maida)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-bes-1kg",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-besan-maida",
+        "productName":  "Gram Flour and Refined Flour (Besan \u0026 Maida)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-mai-1kg",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-baking",
+        "productName":  "Baking Powder and Baking Soda",
+        "dept":  "dept-grocery",
+        "variantId":  "var-bak-100g",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-baking",
+        "productName":  "Baking Powder and Baking Soda",
+        "dept":  "dept-grocery",
+        "variantId":  "var-bsd-100g",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-tissue",
+        "productName":  "Tissue Paper and Kitchen Rolls",
+        "dept":  "dept-grocery",
+        "variantId":  "var-tis-box",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-tissue",
+        "productName":  "Tissue Paper and Kitchen Rolls",
+        "dept":  "dept-grocery",
+        "variantId":  "var-tis-roll",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-detergent",
+        "productName":  "Laundry Detergent",
+        "dept":  "dept-grocery",
+        "variantId":  "var-det-1kg",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-detergent",
+        "productName":  "Laundry Detergent",
+        "dept":  "dept-grocery",
+        "variantId":  "var-det-3kg",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-dishwash",
+        "productName":  "Dish Wash",
+        "dept":  "dept-grocery",
+        "variantId":  "var-dsh-500ml",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-dishwash",
+        "productName":  "Dish Wash",
+        "dept":  "dept-grocery",
+        "variantId":  "var-dsh-bar",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-floor-cleaner",
+        "productName":  "Floor Cleaner",
+        "dept":  "dept-grocery",
+        "variantId":  "var-flc-1l",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-toilet-cleaner",
+        "productName":  "Toilet Cleaner",
+        "dept":  "dept-grocery",
+        "variantId":  "var-tlc-500ml",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-garbage-bags",
+        "productName":  "Garbage Bags",
+        "dept":  "dept-grocery",
+        "variantId":  "var-grb-30pcs",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-garbage-bags",
+        "productName":  "Garbage Bags",
+        "dept":  "dept-grocery",
+        "variantId":  "var-grb-20lg",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-soap",
+        "productName":  "Soap",
+        "dept":  "dept-grocery",
+        "variantId":  "var-sop-3pack",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-shampoo",
+        "productName":  "Shampoo",
+        "dept":  "dept-grocery",
+        "variantId":  "var-shp-200ml",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-shampoo",
+        "productName":  "Shampoo",
+        "dept":  "dept-grocery",
+        "variantId":  "var-shp-sach",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-toothpaste",
+        "productName":  "Toothpaste and Toothbrush",
+        "dept":  "dept-grocery",
+        "variantId":  "var-tpt-150g",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-toothpaste",
+        "productName":  "Toothpaste and Toothbrush",
+        "dept":  "dept-grocery",
+        "variantId":  "var-tbr-2pc",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-razor",
+        "productName":  "Razor and Shaving Cream",
+        "dept":  "dept-grocery",
+        "variantId":  "var-raz-5pc",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-razor",
+        "productName":  "Razor and Shaving Cream",
+        "dept":  "dept-grocery",
+        "variantId":  "var-shv-cream",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-sanitary",
+        "productName":  "Sanitary Pads and Baby Diapers",
+        "dept":  "dept-grocery",
+        "variantId":  "var-san-10pc",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-sanitary",
+        "productName":  "Sanitary Pads and Baby Diapers",
+        "dept":  "dept-grocery",
+        "variantId":  "var-dia-30pc",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-panadol",
+        "productName":  "Fever and Pain Medicine (Panadol)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-pan-10tab",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-firstaid",
+        "productName":  "First Aid (Bandages, Dettol, Savlon)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-fad-dettol",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-firstaid",
+        "productName":  "First Aid (Bandages, Dettol, Savlon)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-fad-band",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-vitamins",
+        "productName":  "Vitamins and Supplements",
+        "dept":  "dept-grocery",
+        "variantId":  "var-vit-30tab",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-sanitizer",
+        "productName":  "Hand Sanitizer and Masks",
+        "dept":  "dept-grocery",
+        "variantId":  "var-snz-250ml",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-sanitizer",
+        "productName":  "Hand Sanitizer and Masks",
+        "dept":  "dept-grocery",
+        "variantId":  "var-msk-50pc",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-matches-candles",
+        "productName":  "Matches and Candles",
+        "dept":  "dept-grocery",
+        "variantId":  "var-mtc-10box",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-matches-candles",
+        "productName":  "Matches and Candles",
+        "dept":  "dept-grocery",
+        "variantId":  "var-cnd-6pc",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-batteries-bulbs",
+        "productName":  "Batteries and Bulbs",
+        "dept":  "dept-grocery",
+        "variantId":  "var-bat-aa4",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-batteries-bulbs",
+        "productName":  "Batteries and Bulbs",
+        "dept":  "dept-grocery",
+        "variantId":  "var-blb-led",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-mosquito",
+        "productName":  "Mosquito Coil and Spray",
+        "dept":  "dept-grocery",
+        "variantId":  "var-mos-10coil",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-mosquito",
+        "productName":  "Mosquito Coil and Spray",
+        "dept":  "dept-grocery",
+        "variantId":  "var-mos-spray",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-phenyl",
+        "productName":  "Phenyl and Naphthalene Balls",
+        "dept":  "dept-grocery",
+        "variantId":  "var-phn-1l",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-phenyl",
+        "productName":  "Phenyl and Naphthalene Balls",
+        "dept":  "dept-grocery",
+        "variantId":  "var-nph-100g",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-air-freshener",
+        "productName":  "Air Freshener",
+        "dept":  "dept-grocery",
+        "variantId":  "var-afr-300ml",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-laundry-whitener",
+        "productName":  "Laundry Whitener and Fabric Color Care",
+        "dept":  "dept-grocery",
+        "variantId":  "var-lwh-75ml",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-hair-oil",
+        "productName":  "Hair Oils (Mustard, Olive, Almond)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-hol-200ml",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-facewash",
+        "productName":  "Face Wash and Cream",
+        "dept":  "dept-grocery",
+        "variantId":  "var-fwc-100ml",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-facewash",
+        "productName":  "Face Wash and Cream",
+        "dept":  "dept-grocery",
+        "variantId":  "var-fcr-50g",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-deodorant",
+        "productName":  "Deodorant and Perfume",
+        "dept":  "dept-grocery",
+        "variantId":  "var-deo-150ml",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-combs",
+        "productName":  "Combs and Hair Accessories",
+        "dept":  "dept-grocery",
+        "variantId":  "var-cmb-set",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-surma-miswak",
+        "productName":  "Kohl (Surma) and Miswak",
+        "dept":  "dept-grocery",
+        "variantId":  "var-srm-tube",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-surma-miswak",
+        "productName":  "Kohl (Surma) and Miswak",
+        "dept":  "dept-grocery",
+        "variantId":  "var-msw-3pc",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-baby-care",
+        "productName":  "Baby Soap and Baby Powder",
+        "dept":  "dept-grocery",
+        "variantId":  "var-bby-soap",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-baby-care",
+        "productName":  "Baby Soap and Baby Powder",
+        "dept":  "dept-grocery",
+        "variantId":  "var-bby-pwd",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-stationery",
+        "productName":  "Notebooks, Pencils and Stationery",
+        "dept":  "dept-grocery",
+        "variantId":  "var-stn-set",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-pet-food",
+        "productName":  "Pet Food (Cat and Dog)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-pet-cat1kg",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-pet-food",
+        "productName":  "Pet Food (Cat and Dog)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-pet-dog2kg",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-dryfruits",
+        "productName":  "Dry Fruits (Almonds, Raisins, Dates)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-dfr-alm250",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-dryfruits",
+        "productName":  "Dry Fruits (Almonds, Raisins, Dates)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-dfr-rai250",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-dryfruits",
+        "productName":  "Dry Fruits (Almonds, Raisins, Dates)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-dfr-dat500",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-vermicelli",
+        "productName":  "Vermicelli (Sewaiyan) and Broken Wheat (Dalia)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-vrm-200g",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-vermicelli",
+        "productName":  "Vermicelli (Sewaiyan) and Broken Wheat (Dalia)",
+        "dept":  "dept-grocery",
+        "variantId":  "var-dal-500g",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-fryingpan",
+        "productName":  "Non-Stick Frying Pan",
+        "dept":  "dept-home",
+        "variantId":  "var-fpn-24cm",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-fryingpan",
+        "productName":  "Non-Stick Frying Pan",
+        "dept":  "dept-home",
+        "variantId":  "var-fpn-28cm",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-cookingpot",
+        "productName":  "Stainless Steel Cooking Pot",
+        "dept":  "dept-home",
+        "variantId":  "var-cpt-5l",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-cookingpot",
+        "productName":  "Stainless Steel Cooking Pot",
+        "dept":  "dept-home",
+        "variantId":  "var-cpt-8l",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-pressurecooker",
+        "productName":  "Aluminium Pressure Cooker",
+        "dept":  "dept-home",
+        "variantId":  "var-prc-5l",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-pressurecooker",
+        "productName":  "Aluminium Pressure Cooker",
+        "dept":  "dept-home",
+        "variantId":  "var-prc-8l",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-wok",
+        "productName":  "Cast Iron Karahi (Wok)",
+        "dept":  "dept-home",
+        "variantId":  "var-wok-30cm",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-wok",
+        "productName":  "Cast Iron Karahi (Wok)",
+        "dept":  "dept-home",
+        "variantId":  "var-wok-36cm",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-tawa",
+        "productName":  "Flat Tawa (Griddle)",
+        "dept":  "dept-home",
+        "variantId":  "var-twa-30cm",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-kettle",
+        "productName":  "Stovetop Whistling Kettle",
+        "dept":  "dept-home",
+        "variantId":  "var-ktl-2l",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-knifeset",
+        "productName":  "Professional Knife Set (5-Piece)",
+        "dept":  "dept-home",
+        "variantId":  "var-knf-5pc",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-choppingboard",
+        "productName":  "Wooden \u0026 Plastic Chopping Board Set",
+        "dept":  "dept-home",
+        "variantId":  "var-chb-combo",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-peelergrater",
+        "productName":  "Peeler \u0026 Grater Set",
+        "dept":  "dept-home",
+        "variantId":  "var-pgr-set",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-spatulaset",
+        "productName":  "Spatula \u0026 Ladle Set (6-Piece)",
+        "dept":  "dept-home",
+        "variantId":  "var-spt-6pc",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-rollingpin",
+        "productName":  "Rolling Pin \u0026 Board (Belan Set)",
+        "dept":  "dept-home",
+        "variantId":  "var-rlp-set",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-measuringcups",
+        "productName":  "Measuring Cups \u0026 Spoons Set",
+        "dept":  "dept-home",
+        "variantId":  "var-msc-10pc",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-colander",
+        "productName":  "Colander \u0026 Mesh Strainer Set",
+        "dept":  "dept-home",
+        "variantId":  "var-col-set",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-canopener",
+        "productName":  "Can \u0026 Bottle Opener Set",
+        "dept":  "dept-home",
+        "variantId":  "var-cno-set",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-dinnerset",
+        "productName":  "Ceramic Dinner Set (24-Piece)",
+        "dept":  "dept-home",
+        "variantId":  "var-dns-24pc",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-platesbowls",
+        "productName":  "Melamine Plates \u0026 Bowls Set",
+        "dept":  "dept-home",
+        "variantId":  "var-plb-12pc",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-glassesmugs",
+        "productName":  "Glasses \u0026 Mugs Set",
+        "dept":  "dept-home",
+        "variantId":  "var-gmg-combo",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-cutleryset",
+        "productName":  "Stainless Steel Cutlery Set (24-Piece)",
+        "dept":  "dept-home",
+        "variantId":  "var-ctl-24pc",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-servingtray",
+        "productName":  "Wooden \u0026 Steel Serving Tray Set",
+        "dept":  "dept-home",
+        "variantId":  "var-svt-2pc",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-teaset",
+        "productName":  "Ceramic Tea Set (12-Piece)",
+        "dept":  "dept-home",
+        "variantId":  "var-tst-12pc",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-foodcontainers",
+        "productName":  "Airtight Food Storage Containers (8-Set)",
+        "dept":  "dept-home",
+        "variantId":  "var-fdc-8set",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-lunchbox",
+        "productName":  "Insulated Steel Lunch Box",
+        "dept":  "dept-home",
+        "variantId":  "var-lbx-3tier",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-waterbottle",
+        "productName":  "Insulated Water Bottle (Thermos Style)",
+        "dept":  "dept-home",
+        "variantId":  "var-wbt-500ml",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-waterbottle",
+        "productName":  "Insulated Water Bottle (Thermos Style)",
+        "dept":  "dept-home",
+        "variantId":  "var-wbt-750ml",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-spicerack",
+        "productName":  "Spice Rack with 12 Glass Jars",
+        "dept":  "dept-home",
+        "variantId":  "var-spr-12j",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-kitchenracks",
+        "productName":  "Kitchen Rack \u0026 Organizer Set",
+        "dept":  "dept-home",
+        "variantId":  "var-ktr-combo",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-blender",
+        "productName":  "Multi-Function Blender (600W)",
+        "dept":  "dept-home",
+        "variantId":  "var-bld-600w",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-electrickettle",
+        "productName":  "Electric Cordless Kettle (1.7L)",
+        "dept":  "dept-home",
+        "variantId":  "var-ekt-1700ml",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-toaster",
+        "productName":  "Pop-Up Bread Toaster (2-Slice)",
+        "dept":  "dept-home",
+        "variantId":  "var-tsr-2sl",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-microwave",
+        "productName":  "Solo Microwave Oven (20L)",
+        "dept":  "dept-home",
+        "variantId":  "var-mwo-20l",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-airfryer",
+        "productName":  "Digital Air Fryer (4L)",
+        "dept":  "dept-home",
+        "variantId":  "var-afr-4l",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-foodchopper",
+        "productName":  "Electric Food Chopper / Mini Processor",
+        "dept":  "dept-home",
+        "variantId":  "var-fch-500ml",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-bedsheets",
+        "productName":  "Cotton Bed Sheet \u0026 Pillow Cover Set",
+        "dept":  "dept-home",
+        "variantId":  "var-bds-double",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-bedsheets",
+        "productName":  "Cotton Bed Sheet \u0026 Pillow Cover Set",
+        "dept":  "dept-home",
+        "variantId":  "var-bds-double-col",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-towels",
+        "productName":  "Premium Bath Towel Set (4-Piece)",
+        "dept":  "dept-home",
+        "variantId":  "var-twl-4pc-wht",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-towels",
+        "productName":  "Premium Bath Towel Set (4-Piece)",
+        "dept":  "dept-home",
+        "variantId":  "var-twl-4pc-col",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-curtains",
+        "productName":  "Blackout Curtains (Pair)",
+        "dept":  "dept-home",
+        "variantId":  "var-crt-grey",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-curtains",
+        "productName":  "Blackout Curtains (Pair)",
+        "dept":  "dept-home",
+        "variantId":  "var-crt-beige",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-floormats",
+        "productName":  "Anti-Slip Floor Mats \u0026 Rugs Set",
+        "dept":  "dept-home",
+        "variantId":  "var-fmt-3pc",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-cushions",
+        "productName":  "Decorative Cushion Set (5-Piece)",
+        "dept":  "dept-home",
+        "variantId":  "var-csh-5pc",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-mopbucket",
+        "productName":  "Spin Mop \u0026 Bucket Set",
+        "dept":  "dept-home",
+        "variantId":  "var-mpb-set",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-broom",
+        "productName":  "Broom \u0026 Dustpan Set",
+        "dept":  "dept-home",
+        "variantId":  "var-brm-set",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-dustbin",
+        "productName":  "Swing-Lid Dustbin Set (3 Sizes)",
+        "dept":  "dept-home",
+        "variantId":  "var-dsb-3set",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-cleaningcloths",
+        "productName":  "Microfibre Cloths \u0026 Scrub Sponges Set",
+        "dept":  "dept-home",
+        "variantId":  "var-ccl-combo",
+        "color":  null,
+        "images":  ""
+    },
+    {
+        "productId":  "prod-tshirt",
+        "productName":  "Men\u0027s Round-Neck T-Shirt",
+        "dept":  "dept-clothing",
+        "variantId":  "var-tsh-s-wht",
+        "color":  "White",
+        "images":  "/images/clothing/mens-round-neck-tshirt-white.jpg|/images/clothing/mens-round-neck-tshirt-white.jpg|/images/clothing/mens-round-neck-tshirt-white.jpg|/images/clothing/mens-round-neck-tshirt-white.jpg"
+    },
+    {
+        "productId":  "prod-tshirt",
+        "productName":  "Men\u0027s Round-Neck T-Shirt",
+        "dept":  "dept-clothing",
+        "variantId":  "var-tsh-m-wht",
+        "color":  "White",
+        "images":  "/images/clothing/mens-round-neck-tshirt-white.jpg|/images/clothing/mens-round-neck-tshirt-white.jpg|/images/clothing/mens-round-neck-tshirt-white.jpg|/images/clothing/mens-round-neck-tshirt-white.jpg"
+    },
+    {
+        "productId":  "prod-tshirt",
+        "productName":  "Men\u0027s Round-Neck T-Shirt",
+        "dept":  "dept-clothing",
+        "variantId":  "var-tsh-l-wht",
+        "color":  "White",
+        "images":  "/images/clothing/mens-round-neck-tshirt-white.jpg|/images/clothing/mens-round-neck-tshirt-white.jpg|/images/clothing/mens-round-neck-tshirt-white.jpg|/images/clothing/mens-round-neck-tshirt-white.jpg"
+    },
+    {
+        "productId":  "prod-tshirt",
+        "productName":  "Men\u0027s Round-Neck T-Shirt",
+        "dept":  "dept-clothing",
+        "variantId":  "var-tsh-m-blk",
+        "color":  "Black",
+        "images":  "/images/clothing/mens-round-neck-tshirt-black.jpg|/images/clothing/mens-round-neck-tshirt-black.jpg|/images/clothing/mens-round-neck-tshirt-black.jpg|/images/clothing/mens-round-neck-tshirt-black.jpg"
+    },
+    {
+        "productId":  "prod-tshirt",
+        "productName":  "Men\u0027s Round-Neck T-Shirt",
+        "dept":  "dept-clothing",
+        "variantId":  "var-tsh-l-blk",
+        "color":  "Black",
+        "images":  "/images/clothing/mens-round-neck-tshirt-black.jpg|/images/clothing/mens-round-neck-tshirt-black.jpg|/images/clothing/mens-round-neck-tshirt-black.jpg|/images/clothing/mens-round-neck-tshirt-black.jpg"
+    },
+    {
+        "productId":  "prod-polo",
+        "productName":  "Men\u0027s Polo Shirt",
+        "dept":  "dept-clothing",
+        "variantId":  "var-plo-m-nvy",
+        "color":  "Navy",
+        "images":  "/images/clothing/mens-polo-shirt-navy.jpg|/images/clothing/mens-polo-shirt-navy.jpg|/images/clothing/mens-polo-shirt-navy.jpg|/images/clothing/mens-polo-shirt-navy.jpg"
+    },
+    {
+        "productId":  "prod-polo",
+        "productName":  "Men\u0027s Polo Shirt",
+        "dept":  "dept-clothing",
+        "variantId":  "var-plo-l-nvy",
+        "color":  "Navy",
+        "images":  "/images/clothing/mens-polo-shirt-navy.jpg|/images/clothing/mens-polo-shirt-navy.jpg|/images/clothing/mens-polo-shirt-navy.jpg|/images/clothing/mens-polo-shirt-navy.jpg"
+    },
+    {
+        "productId":  "prod-polo",
+        "productName":  "Men\u0027s Polo Shirt",
+        "dept":  "dept-clothing",
+        "variantId":  "var-plo-m-mar",
+        "color":  "Maroon",
+        "images":  "/images/clothing/mens-polo-shirt-maroon.jpg|/images/clothing/mens-polo-shirt-maroon.jpg|/images/clothing/mens-polo-shirt-maroon.jpg|/images/clothing/mens-polo-shirt-maroon.jpg"
+    },
+    {
+        "productId":  "prod-polo",
+        "productName":  "Men\u0027s Polo Shirt",
+        "dept":  "dept-clothing",
+        "variantId":  "prod-polo-sz-l-maroon",
+        "color":  "Maroon",
+        "images":  "/images/clothing/mens-polo-shirt-maroon.jpg|/images/clothing/mens-polo-shirt-maroon.jpg|/images/clothing/mens-polo-shirt-maroon.jpg|/images/clothing/mens-polo-shirt-maroon.jpg"
+    },
+    {
+        "productId":  "prod-casualshirt",
+        "productName":  "Men\u0027s Casual Linen Shirt",
+        "dept":  "dept-clothing",
+        "variantId":  "var-csh-m-wht",
+        "color":  "Off-White",
+        "images":  "/images/clothing/mens-casual-linen-shirt-off-white.jpg|/images/clothing/mens-casual-linen-shirt-off-white.jpg|/images/clothing/mens-casual-linen-shirt-off-white.jpg|/images/clothing/mens-casual-linen-shirt-off-white.jpg"
+    },
+    {
+        "productId":  "prod-casualshirt",
+        "productName":  "Men\u0027s Casual Linen Shirt",
+        "dept":  "dept-clothing",
+        "variantId":  "var-csh-l-sky",
+        "color":  "Sky Blue",
+        "images":  "/images/clothing/mens-casual-linen-shirt-sky-blue.jpg|/images/clothing/mens-casual-linen-shirt-sky-blue.jpg|/images/clothing/mens-casual-linen-shirt-sky-blue.jpg|/images/clothing/mens-casual-linen-shirt-sky-blue.jpg"
+    },
+    {
+        "productId":  "prod-formalshirt",
+        "productName":  "Men\u0027s Formal Dress Shirt",
+        "dept":  "dept-clothing",
+        "variantId":  "var-fsh-m-wht",
+        "color":  "White",
+        "images":  "/images/clothing/mens-formal-dress-shirt-white.jpg|/images/clothing/mens-formal-dress-shirt-white.jpg|/images/clothing/mens-formal-dress-shirt-white.jpg|/images/clothing/mens-formal-dress-shirt-white.jpg"
+    },
+    {
+        "productId":  "prod-formalshirt",
+        "productName":  "Men\u0027s Formal Dress Shirt",
+        "dept":  "dept-clothing",
+        "variantId":  "var-fsh-l-sky",
+        "color":  "Light Blue",
+        "images":  "/images/clothing/mens-formal-dress-shirt-light-blue.jpg|/images/clothing/mens-formal-dress-shirt-light-blue.jpg|/images/clothing/mens-formal-dress-shirt-light-blue.jpg|/images/clothing/mens-formal-dress-shirt-light-blue.jpg"
+    },
+    {
+        "productId":  "prod-jeans",
+        "productName":  "Men\u0027s Slim-Fit Jeans",
+        "dept":  "dept-clothing",
+        "variantId":  "var-jns-30-nvy",
+        "color":  "Dark Blue",
+        "images":  "/images/clothing/mens-slim-fit-jeans-dark-blue.jpg|/images/clothing/mens-slim-fit-jeans-dark-blue.jpg|/images/clothing/mens-slim-fit-jeans-dark-blue.jpg|/images/clothing/mens-slim-fit-jeans-dark-blue.jpg"
+    },
+    {
+        "productId":  "prod-jeans",
+        "productName":  "Men\u0027s Slim-Fit Jeans",
+        "dept":  "dept-clothing",
+        "variantId":  "var-jns-32-nvy",
+        "color":  "Dark Blue",
+        "images":  "/images/clothing/mens-slim-fit-jeans-dark-blue.jpg|/images/clothing/mens-slim-fit-jeans-dark-blue.jpg|/images/clothing/mens-slim-fit-jeans-dark-blue.jpg|/images/clothing/mens-slim-fit-jeans-dark-blue.jpg"
+    },
+    {
+        "productId":  "prod-jeans",
+        "productName":  "Men\u0027s Slim-Fit Jeans",
+        "dept":  "dept-clothing",
+        "variantId":  "var-jns-34-nvy",
+        "color":  "Dark Blue",
+        "images":  "/images/clothing/mens-slim-fit-jeans-dark-blue.jpg|/images/clothing/mens-slim-fit-jeans-dark-blue.jpg|/images/clothing/mens-slim-fit-jeans-dark-blue.jpg|/images/clothing/mens-slim-fit-jeans-dark-blue.jpg"
+    },
+    {
+        "productId":  "prod-jeans",
+        "productName":  "Men\u0027s Slim-Fit Jeans",
+        "dept":  "dept-clothing",
+        "variantId":  "var-jns-32-blk",
+        "color":  "Black",
+        "images":  "/images/clothing/mens-slim-fit-jeans-black.jpg|/images/clothing/mens-slim-fit-jeans-black.jpg|/images/clothing/mens-slim-fit-jeans-black.jpg|/images/clothing/mens-slim-fit-jeans-black.jpg"
+    },
+    {
+        "productId":  "prod-trousers",
+        "productName":  "Men\u0027s Chino Trousers",
+        "dept":  "dept-clothing",
+        "variantId":  "var-trs-30-kha",
+        "color":  "Khaki",
+        "images":  "/images/clothing/mens-chino-trousers-khaki.jpg|/images/clothing/mens-chino-trousers-khaki.jpg|/images/clothing/mens-chino-trousers-khaki.jpg|/images/clothing/mens-chino-trousers-khaki.jpg"
+    },
+    {
+        "productId":  "prod-trousers",
+        "productName":  "Men\u0027s Chino Trousers",
+        "dept":  "dept-clothing",
+        "variantId":  "var-trs-32-olv",
+        "color":  "Olive",
+        "images":  "/images/clothing/mens-chino-trousers-olive.jpg|/images/clothing/mens-chino-trousers-olive.jpg|/images/clothing/mens-chino-trousers-olive.jpg|/images/clothing/mens-chino-trousers-olive.jpg"
+    },
+    {
+        "productId":  "prod-shalwarkameez",
+        "productName":  "Men\u0027s Lawn Shalwar Kameez",
+        "dept":  "dept-clothing",
+        "variantId":  "var-skm-m-wht",
+        "color":  "White",
+        "images":  "/images/clothing/mens-lawn-shalwar-kameez-white.jpg|/images/clothing/mens-lawn-shalwar-kameez-white.jpg|/images/clothing/mens-lawn-shalwar-kameez-white.jpg|/images/clothing/mens-lawn-shalwar-kameez-white.jpg"
+    },
+    {
+        "productId":  "prod-shalwarkameez",
+        "productName":  "Men\u0027s Lawn Shalwar Kameez",
+        "dept":  "dept-clothing",
+        "variantId":  "var-skm-l-wht",
+        "color":  "White",
+        "images":  "/images/clothing/mens-lawn-shalwar-kameez-white.jpg|/images/clothing/mens-lawn-shalwar-kameez-white.jpg|/images/clothing/mens-lawn-shalwar-kameez-white.jpg|/images/clothing/mens-lawn-shalwar-kameez-white.jpg"
+    },
+    {
+        "productId":  "prod-shalwarkameez",
+        "productName":  "Men\u0027s Lawn Shalwar Kameez",
+        "dept":  "dept-clothing",
+        "variantId":  "var-skm-xl-gry",
+        "color":  "Grey",
+        "images":  "/images/clothing/mens-lawn-shalwar-kameez-grey.jpg|/images/clothing/mens-lawn-shalwar-kameez-grey.jpg|/images/clothing/mens-lawn-shalwar-kameez-grey.jpg|/images/clothing/mens-lawn-shalwar-kameez-grey.jpg"
+    },
+    {
+        "productId":  "prod-shalwarkameez",
+        "productName":  "Men\u0027s Lawn Shalwar Kameez",
+        "dept":  "dept-clothing",
+        "variantId":  "prod-shalwarkameez-sz-l-grey",
+        "color":  "Grey",
+        "images":  "/images/clothing/mens-lawn-shalwar-kameez-grey.jpg|/images/clothing/mens-lawn-shalwar-kameez-grey.jpg|/images/clothing/mens-lawn-shalwar-kameez-grey.jpg|/images/clothing/mens-lawn-shalwar-kameez-grey.jpg"
+    },
+    {
+        "productId":  "prod-shalwarkameez",
+        "productName":  "Men\u0027s Lawn Shalwar Kameez",
+        "dept":  "dept-clothing",
+        "variantId":  "prod-shalwarkameez-sz-xl-white",
+        "color":  "White",
+        "images":  "/images/clothing/mens-lawn-shalwar-kameez-white.jpg|/images/clothing/mens-lawn-shalwar-kameez-white.jpg|/images/clothing/mens-lawn-shalwar-kameez-white.jpg|/images/clothing/mens-lawn-shalwar-kameez-white.jpg"
+    },
+    {
+        "productId":  "prod-kurta",
+        "productName":  "Men\u0027s Embroidered Kurta",
+        "dept":  "dept-clothing",
+        "variantId":  "var-krt-m-cre",
+        "color":  "Cream",
+        "images":  "/images/clothing/mens-embroidered-kurta-cream.jpg|/images/clothing/mens-embroidered-kurta-cream.jpg|/images/clothing/mens-embroidered-kurta-cream.jpg|/images/clothing/mens-embroidered-kurta-cream.jpg"
+    },
+    {
+        "productId":  "prod-kurta",
+        "productName":  "Men\u0027s Embroidered Kurta",
+        "dept":  "dept-clothing",
+        "variantId":  "var-krt-l-cre",
+        "color":  "Cream",
+        "images":  "/images/clothing/mens-embroidered-kurta-cream.jpg|/images/clothing/mens-embroidered-kurta-cream.jpg|/images/clothing/mens-embroidered-kurta-cream.jpg|/images/clothing/mens-embroidered-kurta-cream.jpg"
+    },
+    {
+        "productId":  "prod-kurta",
+        "productName":  "Men\u0027s Embroidered Kurta",
+        "dept":  "dept-clothing",
+        "variantId":  "var-krt-xl-gld",
+        "color":  "Gold Beige",
+        "images":  "/images/clothing/mens-embroidered-kurta-gold-beige.jpg|/images/clothing/mens-embroidered-kurta-gold-beige.jpg|/images/clothing/mens-embroidered-kurta-gold-beige.jpg|/images/clothing/mens-embroidered-kurta-gold-beige.jpg"
+    },
+    {
+        "productId":  "prod-kurta",
+        "productName":  "Men\u0027s Embroidered Kurta",
+        "dept":  "dept-clothing",
+        "variantId":  "prod-kurta-sz-l-gold beige",
+        "color":  "Gold Beige",
+        "images":  "/images/clothing/mens-embroidered-kurta-gold-beige.jpg|/images/clothing/mens-embroidered-kurta-gold-beige.jpg|/images/clothing/mens-embroidered-kurta-gold-beige.jpg|/images/clothing/mens-embroidered-kurta-gold-beige.jpg"
+    },
+    {
+        "productId":  "prod-kurta",
+        "productName":  "Men\u0027s Embroidered Kurta",
+        "dept":  "dept-clothing",
+        "variantId":  "prod-kurta-sz-xl-cream",
+        "color":  "Cream",
+        "images":  "/images/clothing/mens-embroidered-kurta-cream.jpg|/images/clothing/mens-embroidered-kurta-cream.jpg|/images/clothing/mens-embroidered-kurta-cream.jpg|/images/clothing/mens-embroidered-kurta-cream.jpg"
+    },
+    {
+        "productId":  "prod-waistcoat",
+        "productName":  "Men\u0027s Waistcoat (Nehru / Prince Coat Style)",
+        "dept":  "dept-clothing",
+        "variantId":  "var-wst-m-blk",
+        "color":  "Black",
+        "images":  "/images/clothing/mens-waistcoat-nehru-black.jpg|/images/clothing/mens-waistcoat-nehru-black.jpg|/images/clothing/mens-waistcoat-nehru-black.jpg|/images/clothing/mens-waistcoat-nehru-black.jpg"
+    },
+    {
+        "productId":  "prod-waistcoat",
+        "productName":  "Men\u0027s Waistcoat (Nehru / Prince Coat Style)",
+        "dept":  "dept-clothing",
+        "variantId":  "var-wst-l-nvy",
+        "color":  "Navy",
+        "images":  "/images/clothing/mens-waistcoat-nehru-navy.jpg|/images/clothing/mens-waistcoat-nehru-navy.jpg|/images/clothing/mens-waistcoat-nehru-navy.jpg|/images/clothing/mens-waistcoat-nehru-navy.jpg"
+    },
+    {
+        "productId":  "prod-jacket",
+        "productName":  "Men\u0027s Casual Bomber Jacket",
+        "dept":  "dept-clothing",
+        "variantId":  "var-jkt-m-blk",
+        "color":  "Black",
+        "images":  "/images/clothing/mens-casual-bomber-jacket-black.jpg|/images/clothing/mens-casual-bomber-jacket-black.jpg|/images/clothing/mens-casual-bomber-jacket-black.jpg|/images/clothing/mens-casual-bomber-jacket-black.jpg"
+    },
+    {
+        "productId":  "prod-jacket",
+        "productName":  "Men\u0027s Casual Bomber Jacket",
+        "dept":  "dept-clothing",
+        "variantId":  "var-jkt-l-olv",
+        "color":  "Olive",
+        "images":  "/images/clothing/mens-casual-bomber-jacket-olive.jpg|/images/clothing/mens-casual-bomber-jacket-olive.jpg|/images/clothing/mens-casual-bomber-jacket-olive.jpg|/images/clothing/mens-casual-bomber-jacket-olive.jpg"
+    },
+    {
+        "productId":  "prod-kurti",
+        "productName":  "Women\u0027s Printed Kurti",
+        "dept":  "dept-clothing",
+        "variantId":  "var-kti-s-pnk",
+        "color":  "Floral Pink",
+        "images":  "/images/clothing/womens-printed-kurti-floral-pink.jpg|/images/clothing/womens-printed-kurti-floral-pink.jpg|/images/clothing/womens-printed-kurti-floral-pink.jpg|/images/clothing/womens-printed-kurti-floral-pink.jpg"
+    },
+    {
+        "productId":  "prod-kurti",
+        "productName":  "Women\u0027s Printed Kurti",
+        "dept":  "dept-clothing",
+        "variantId":  "var-kti-m-pnk",
+        "color":  "Floral Pink",
+        "images":  "/images/clothing/womens-printed-kurti-floral-pink.jpg|/images/clothing/womens-printed-kurti-floral-pink.jpg|/images/clothing/womens-printed-kurti-floral-pink.jpg|/images/clothing/womens-printed-kurti-floral-pink.jpg"
+    },
+    {
+        "productId":  "prod-kurti",
+        "productName":  "Women\u0027s Printed Kurti",
+        "dept":  "dept-clothing",
+        "variantId":  "var-kti-m-tl",
+        "color":  "Teal",
+        "images":  "/images/clothing/womens-printed-kurti-teal.jpg|/images/clothing/womens-printed-kurti-teal.jpg|/images/clothing/womens-printed-kurti-teal.jpg|/images/clothing/womens-printed-kurti-teal.jpg"
+    },
+    {
+        "productId":  "prod-womsk",
+        "productName":  "Women\u0027s Stitched Shalwar Kameez",
+        "dept":  "dept-clothing",
+        "variantId":  "var-wsk-sm-fl",
+        "color":  "Multicolour",
+        "images":  "/images/clothing/womens-stitched-shalwar-kameez-multicolour.jpg|/images/clothing/womens-stitched-shalwar-kameez-multicolour.jpg|/images/clothing/womens-stitched-shalwar-kameez-multicolour.jpg|/images/clothing/womens-stitched-shalwar-kameez-multicolour.jpg"
+    },
+    {
+        "productId":  "prod-womsk",
+        "productName":  "Women\u0027s Stitched Shalwar Kameez",
+        "dept":  "dept-clothing",
+        "variantId":  "var-wsk-ml-em",
+        "color":  "Cream",
+        "images":  "/images/clothing/womens-stitched-shalwar-kameez-cream.jpg|/images/clothing/womens-stitched-shalwar-kameez-cream.jpg|/images/clothing/womens-stitched-shalwar-kameez-cream.jpg|/images/clothing/womens-stitched-shalwar-kameez-cream.jpg"
+    },
+    {
+        "productId":  "prod-unstitched",
+        "productName":  "Women\u0027s Unstitched Lawn Suit (3-Piece)",
+        "dept":  "dept-clothing",
+        "variantId":  "var-uns-pnk",
+        "color":  "Rose Pink",
+        "images":  "/images/clothing/womens-unstitched-lawn-suit-3-piece-rose-pink.jpg|/images/clothing/womens-unstitched-lawn-suit-3-piece-rose-pink.jpg|/images/clothing/womens-unstitched-lawn-suit-3-piece-rose-pink.jpg|/images/clothing/womens-unstitched-lawn-suit-3-piece-rose-pink.jpg"
+    },
+    {
+        "productId":  "prod-unstitched",
+        "productName":  "Women\u0027s Unstitched Lawn Suit (3-Piece)",
+        "dept":  "dept-clothing",
+        "variantId":  "var-uns-grn",
+        "color":  "Sage Green",
+        "images":  "/images/clothing/womens-unstitched-lawn-suit-3-piece-sage-green.jpg|/images/clothing/womens-unstitched-lawn-suit-3-piece-sage-green.jpg|/images/clothing/womens-unstitched-lawn-suit-3-piece-sage-green.jpg|/images/clothing/womens-unstitched-lawn-suit-3-piece-sage-green.jpg"
+    },
+    {
+        "productId":  "prod-abaya",
+        "productName":  "Women\u0027s Open-Front Abaya",
+        "dept":  "dept-clothing",
+        "variantId":  "var-aba-s-blk",
+        "color":  "Black",
+        "images":  "/images/clothing/womens-open-front-abaya-black.jpg|/images/clothing/womens-open-front-abaya-black.jpg|/images/clothing/womens-open-front-abaya-black.jpg|/images/clothing/womens-open-front-abaya-black.jpg"
+    },
+    {
+        "productId":  "prod-abaya",
+        "productName":  "Women\u0027s Open-Front Abaya",
+        "dept":  "dept-clothing",
+        "variantId":  "var-aba-m-blk",
+        "color":  "Black",
+        "images":  "/images/clothing/womens-open-front-abaya-black.jpg|/images/clothing/womens-open-front-abaya-black.jpg|/images/clothing/womens-open-front-abaya-black.jpg|/images/clothing/womens-open-front-abaya-black.jpg"
+    },
+    {
+        "productId":  "prod-abaya",
+        "productName":  "Women\u0027s Open-Front Abaya",
+        "dept":  "dept-clothing",
+        "variantId":  "var-aba-l-grn",
+        "color":  "Sage Green",
+        "images":  "/images/clothing/womens-open-front-abaya-sage-green.jpg|/images/clothing/womens-open-front-abaya-sage-green.jpg|/images/clothing/womens-open-front-abaya-sage-green.jpg|/images/clothing/womens-open-front-abaya-sage-green.jpg"
+    },
+    {
+        "productId":  "prod-abaya",
+        "productName":  "Women\u0027s Open-Front Abaya",
+        "dept":  "dept-clothing",
+        "variantId":  "prod-abaya-sz-m-sage green",
+        "color":  "Sage Green",
+        "images":  "/images/clothing/womens-open-front-abaya-sage-green.jpg|/images/clothing/womens-open-front-abaya-sage-green.jpg|/images/clothing/womens-open-front-abaya-sage-green.jpg|/images/clothing/womens-open-front-abaya-sage-green.jpg"
+    },
+    {
+        "productId":  "prod-abaya",
+        "productName":  "Women\u0027s Open-Front Abaya",
+        "dept":  "dept-clothing",
+        "variantId":  "prod-abaya-sz-l-black",
+        "color":  "Black",
+        "images":  "/images/clothing/womens-open-front-abaya-black.jpg|/images/clothing/womens-open-front-abaya-black.jpg|/images/clothing/womens-open-front-abaya-black.jpg|/images/clothing/womens-open-front-abaya-black.jpg"
+    },
+    {
+        "productId":  "prod-dupatta",
+        "productName":  "Embroidered Dupatta \u0026 Shawl Set",
+        "dept":  "dept-clothing",
+        "variantId":  "var-dpt-pnk",
+        "color":  "Pink",
+        "images":  "/images/clothing/embroidered-dupatta-shawl-set-pink.jpg|/images/clothing/embroidered-dupatta-shawl-set-pink.jpg|/images/clothing/embroidered-dupatta-shawl-set-pink.jpg|/images/clothing/embroidered-dupatta-shawl-set-pink.jpg"
+    },
+    {
+        "productId":  "prod-dupatta",
+        "productName":  "Embroidered Dupatta \u0026 Shawl Set",
+        "dept":  "dept-clothing",
+        "variantId":  "var-dpt-tl",
+        "color":  "Teal",
+        "images":  "/images/clothing/embroidered-dupatta-shawl-set-teal.jpg|/images/clothing/embroidered-dupatta-shawl-set-teal.jpg|/images/clothing/embroidered-dupatta-shawl-set-teal.jpg|/images/clothing/embroidered-dupatta-shawl-set-teal.jpg"
+    },
+    {
+        "productId":  "prod-topblouse",
+        "productName":  "Women\u0027s Casual Top \u0026 Blouse",
+        "dept":  "dept-clothing",
+        "variantId":  "var-tbl-s-wht",
+        "color":  "White",
+        "images":  "/images/clothing/womens-casual-top-blouse-white.jpg|/images/clothing/womens-casual-top-blouse-white.jpg|/images/clothing/womens-casual-top-blouse-white.jpg|/images/clothing/womens-casual-top-blouse-white.jpg"
+    },
+    {
+        "productId":  "prod-topblouse",
+        "productName":  "Women\u0027s Casual Top \u0026 Blouse",
+        "dept":  "dept-clothing",
+        "variantId":  "var-tbl-m-pnk",
+        "color":  "Blush Pink",
+        "images":  "/images/clothing/womens-casual-top-blouse-blush-pink.jpg|/images/clothing/womens-casual-top-blouse-blush-pink.jpg|/images/clothing/womens-casual-top-blouse-blush-pink.jpg|/images/clothing/womens-casual-top-blouse-blush-pink.jpg"
+    },
+    {
+        "productId":  "prod-skirt",
+        "productName":  "Women\u0027s A-Line Skirt",
+        "dept":  "dept-clothing",
+        "variantId":  "var-skr-s-blk",
+        "color":  "Black",
+        "images":  "/images/clothing/womens-a-line-skirt-black.jpg|/images/clothing/womens-a-line-skirt-black.jpg|/images/clothing/womens-a-line-skirt-black.jpg|/images/clothing/womens-a-line-skirt-black.jpg"
+    },
+    {
+        "productId":  "prod-skirt",
+        "productName":  "Women\u0027s A-Line Skirt",
+        "dept":  "dept-clothing",
+        "variantId":  "var-skr-m-flrl",
+        "color":  "Multicolour",
+        "images":  "/images/clothing/womens-a-line-skirt-multicolour.jpg"
+    },
+    {
+        "productId":  "prod-palazzo",
+        "productName":  "Women\u0027s Palazzo \u0026 Wide-Leg Trousers",
+        "dept":  "dept-clothing",
+        "variantId":  "var-plz-s-blk",
+        "color":  "Black",
+        "images":  "/images/clothing/womens-palazzo-wide-leg-trousers-black.jpg|/images/clothing/womens-palazzo-wide-leg-trousers-black.jpg|/images/clothing/womens-palazzo-wide-leg-trousers-black.jpg|/images/clothing/womens-palazzo-wide-leg-trousers-black.jpg"
+    },
+    {
+        "productId":  "prod-palazzo",
+        "productName":  "Women\u0027s Palazzo \u0026 Wide-Leg Trousers",
+        "dept":  "dept-clothing",
+        "variantId":  "var-plz-m-nvy",
+        "color":  "Navy",
+        "images":  "/images/clothing/womens-palazzo-wide-leg-trousers-navy.jpg|/images/clothing/womens-palazzo-wide-leg-trousers-navy.jpg|/images/clothing/womens-palazzo-wide-leg-trousers-navy.jpg|/images/clothing/womens-palazzo-wide-leg-trousers-navy.jpg"
+    },
+    {
+        "productId":  "prod-dress",
+        "productName":  "Women\u0027s Casual Wrap Dress",
+        "dept":  "dept-clothing",
+        "variantId":  "var-drs-s-flrl",
+        "color":  "Multicolour",
+        "images":  "/images/clothing/womens-casual-wrap-dress-multicolour.jpg|/images/clothing/womens-casual-wrap-dress-multicolour.jpg|/images/clothing/womens-casual-wrap-dress-multicolour.jpg|/images/clothing/womens-casual-wrap-dress-multicolour.jpg"
+    },
+    {
+        "productId":  "prod-dress",
+        "productName":  "Women\u0027s Casual Wrap Dress",
+        "dept":  "dept-clothing",
+        "variantId":  "var-drs-m-blk",
+        "color":  "Black",
+        "images":  "/images/clothing/womens-casual-wrap-dress-black.jpg|/images/clothing/womens-casual-wrap-dress-black.jpg|/images/clothing/womens-casual-wrap-dress-black.jpg|/images/clothing/womens-casual-wrap-dress-black.jpg"
+    },
+    {
+        "productId":  "prod-formalbridal",
+        "productName":  "Women\u0027s Formal \u0026 Semi-Bridal Wear",
+        "dept":  "dept-clothing",
+        "variantId":  "var-fbw-s-grn",
+        "color":  "Emerald Green",
+        "images":  "/images/clothing/womens-formal-semi-bridal-wear-emerald-green.jpg|/images/clothing/womens-formal-semi-bridal-wear-emerald-green.jpg|/images/clothing/womens-formal-semi-bridal-wear-emerald-green.jpg|/images/clothing/womens-formal-semi-bridal-wear-emerald-green.jpg"
+    },
+    {
+        "productId":  "prod-formalbridal",
+        "productName":  "Women\u0027s Formal \u0026 Semi-Bridal Wear",
+        "dept":  "dept-clothing",
+        "variantId":  "var-fbw-m-mrn",
+        "color":  "Maroon",
+        "images":  "/images/clothing/womens-formal-semi-bridal-wear-maroon.jpg|/images/clothing/womens-formal-semi-bridal-wear-maroon.jpg|/images/clothing/womens-formal-semi-bridal-wear-maroon.jpg|/images/clothing/womens-formal-semi-bridal-wear-maroon.jpg"
+    },
+    {
+        "productId":  "prod-boysset",
+        "productName":  "Boys\u0027 Shirt \u0026 Pant Set",
+        "dept":  "dept-clothing",
+        "variantId":  "var-bys-4y",
+        "color":  "Navy + Khaki",
+        "images":  "/images/clothing/boys-shirt-pant-set-navy--khaki.jpg|/images/clothing/boys-shirt-pant-set-navy--khaki.jpg|/images/clothing/boys-shirt-pant-set-navy--khaki.jpg|/images/clothing/boys-shirt-pant-set-navy--khaki.jpg"
+    },
+    {
+        "productId":  "prod-boysset",
+        "productName":  "Boys\u0027 Shirt \u0026 Pant Set",
+        "dept":  "dept-clothing",
+        "variantId":  "var-bys-6y",
+        "color":  "Navy + Khaki",
+        "images":  "/images/clothing/boys-shirt-pant-set-navy--khaki.jpg|/images/clothing/boys-shirt-pant-set-navy--khaki.jpg|/images/clothing/boys-shirt-pant-set-navy--khaki.jpg|/images/clothing/boys-shirt-pant-set-navy--khaki.jpg"
+    },
+    {
+        "productId":  "prod-boysset",
+        "productName":  "Boys\u0027 Shirt \u0026 Pant Set",
+        "dept":  "dept-clothing",
+        "variantId":  "var-bys-8y",
+        "color":  "Blue + Grey",
+        "images":  "/images/clothing/boys-shirt-pant-set-blue--grey.jpg|/images/clothing/boys-shirt-pant-set-blue--grey.jpg|/images/clothing/boys-shirt-pant-set-blue--grey.jpg|/images/clothing/boys-shirt-pant-set-blue--grey.jpg"
+    },
+    {
+        "productId":  "prod-boysset",
+        "productName":  "Boys\u0027 Shirt \u0026 Pant Set",
+        "dept":  "dept-clothing",
+        "variantId":  "prod-boysset-sz-6y-blue + grey",
+        "color":  "Blue + Grey",
+        "images":  "/images/clothing/boys-shirt-pant-set-blue--grey.jpg|/images/clothing/boys-shirt-pant-set-blue--grey.jpg|/images/clothing/boys-shirt-pant-set-blue--grey.jpg|/images/clothing/boys-shirt-pant-set-blue--grey.jpg"
+    },
+    {
+        "productId":  "prod-boysset",
+        "productName":  "Boys\u0027 Shirt \u0026 Pant Set",
+        "dept":  "dept-clothing",
+        "variantId":  "prod-boysset-sz-8y-navy + khaki",
+        "color":  "Navy + Khaki",
+        "images":  "/images/clothing/boys-shirt-pant-set-navy--khaki.jpg|/images/clothing/boys-shirt-pant-set-navy--khaki.jpg|/images/clothing/boys-shirt-pant-set-navy--khaki.jpg|/images/clothing/boys-shirt-pant-set-navy--khaki.jpg"
+    },
+    {
+        "productId":  "prod-girlsfrock",
+        "productName":  "Girls\u0027 Printed Frock",
+        "dept":  "dept-clothing",
+        "variantId":  "var-gfr-4y",
+        "color":  "Floral",
+        "images":  "/images/clothing/girls-printed-frock-floral.jpg|/images/clothing/girls-printed-frock-floral.jpg|/images/clothing/girls-printed-frock-floral.jpg|/images/clothing/girls-printed-frock-floral.jpg"
+    },
+    {
+        "productId":  "prod-girlsfrock",
+        "productName":  "Girls\u0027 Printed Frock",
+        "dept":  "dept-clothing",
+        "variantId":  "var-gfr-6y",
+        "color":  "Floral",
+        "images":  "/images/clothing/girls-printed-frock-floral.jpg|/images/clothing/girls-printed-frock-floral.jpg|/images/clothing/girls-printed-frock-floral.jpg|/images/clothing/girls-printed-frock-floral.jpg"
+    },
+    {
+        "productId":  "prod-kidsskm",
+        "productName":  "Kids\u0027 Shalwar Kameez",
+        "dept":  "dept-clothing",
+        "variantId":  "var-ksk-4y",
+        "color":  "White",
+        "images":  "/images/clothing/kids-shalwar-kameez-white.jpg|/images/clothing/kids-shalwar-kameez-white.jpg|/images/clothing/kids-shalwar-kameez-white.jpg|/images/clothing/kids-shalwar-kameez-white.jpg"
+    },
+    {
+        "productId":  "prod-kidsskm",
+        "productName":  "Kids\u0027 Shalwar Kameez",
+        "dept":  "dept-clothing",
+        "variantId":  "var-ksk-6y",
+        "color":  "White",
+        "images":  "/images/clothing/kids-shalwar-kameez-white.jpg|/images/clothing/kids-shalwar-kameez-white.jpg|/images/clothing/kids-shalwar-kameez-white.jpg|/images/clothing/kids-shalwar-kameez-white.jpg"
+    },
+    {
+        "productId":  "prod-schooluniform",
+        "productName":  "School Uniform Set (Shirt + Pant/Shalwar)",
+        "dept":  "dept-clothing",
+        "variantId":  "var-scu-6y",
+        "color":  "White/Navy",
+        "images":  "/images/clothing/school-uniform-set-whitenavy.jpg|/images/clothing/school-uniform-set-whitenavy.jpg|/images/clothing/school-uniform-set-whitenavy.jpg|/images/clothing/school-uniform-set-whitenavy.jpg"
+    },
+    {
+        "productId":  "prod-schooluniform",
+        "productName":  "School Uniform Set (Shirt + Pant/Shalwar)",
+        "dept":  "dept-clothing",
+        "variantId":  "var-scu-8y",
+        "color":  "White/Navy",
+        "images":  "/images/clothing/school-uniform-set-whitenavy.jpg|/images/clothing/school-uniform-set-whitenavy.jpg|/images/clothing/school-uniform-set-whitenavy.jpg|/images/clothing/school-uniform-set-whitenavy.jpg"
+    },
+    {
+        "productId":  "prod-schooluniform",
+        "productName":  "School Uniform Set (Shirt + Pant/Shalwar)",
+        "dept":  "dept-clothing",
+        "variantId":  "var-scu-10y",
+        "color":  "White/Navy",
+        "images":  "/images/clothing/school-uniform-set-whitenavy.jpg|/images/clothing/school-uniform-set-whitenavy.jpg|/images/clothing/school-uniform-set-whitenavy.jpg|/images/clothing/school-uniform-set-whitenavy.jpg"
+    },
+    {
+        "productId":  "prod-babyromper",
+        "productName":  "Baby Romper \u0026 Onesie Set",
+        "dept":  "dept-clothing",
+        "variantId":  "var-byr-nb",
+        "color":  "Pastel Mix",
+        "images":  "/images/clothing/baby-romper-onesie-set-pastel-mix.jpg|/images/clothing/baby-romper-onesie-set-pastel-mix.jpg|/images/clothing/baby-romper-onesie-set-pastel-mix.jpg|/images/clothing/baby-romper-onesie-set-pastel-mix.jpg"
+    },
+    {
+        "productId":  "prod-babyromper",
+        "productName":  "Baby Romper \u0026 Onesie Set",
+        "dept":  "dept-clothing",
+        "variantId":  "var-byr-6m",
+        "color":  "Pastel Mix",
+        "images":  "/images/clothing/baby-romper-onesie-set-pastel-mix.jpg|/images/clothing/baby-romper-onesie-set-pastel-mix.jpg|/images/clothing/baby-romper-onesie-set-pastel-mix.jpg|/images/clothing/baby-romper-onesie-set-pastel-mix.jpg"
+    },
+    {
+        "productId":  "prod-sweater",
+        "productName":  "Wool-Blend Crew-Neck Sweater",
+        "dept":  "dept-clothing",
+        "variantId":  "var-swt-m-grn",
+        "color":  "Forest Green",
+        "images":  "/images/clothing/wool-blend-crew-neck-sweater-forest-green.jpg|/images/clothing/wool-blend-crew-neck-sweater-forest-green.jpg|/images/clothing/wool-blend-crew-neck-sweater-forest-green.jpg|/images/clothing/wool-blend-crew-neck-sweater-forest-green.jpg"
+    },
+    {
+        "productId":  "prod-sweater",
+        "productName":  "Wool-Blend Crew-Neck Sweater",
+        "dept":  "dept-clothing",
+        "variantId":  "var-swt-l-nvy",
+        "color":  "Navy",
+        "images":  "/images/clothing/wool-blend-crew-neck-sweater-navy.jpg|/images/clothing/wool-blend-crew-neck-sweater-navy.jpg|/images/clothing/wool-blend-crew-neck-sweater-navy.jpg|/images/clothing/wool-blend-crew-neck-sweater-navy.jpg"
+    },
+    {
+        "productId":  "prod-hoodie",
+        "productName":  "Fleece-Lined Zip-Up Hoodie",
+        "dept":  "dept-clothing",
+        "variantId":  "var-hdi-m-blk",
+        "color":  "Black",
+        "images":  "/images/clothing/fleece-lined-zip-up-hoodie-black.jpg|/images/clothing/fleece-lined-zip-up-hoodie-black.jpg|/images/clothing/fleece-lined-zip-up-hoodie-black.jpg|/images/clothing/fleece-lined-zip-up-hoodie-black.jpg"
+    },
+    {
+        "productId":  "prod-hoodie",
+        "productName":  "Fleece-Lined Zip-Up Hoodie",
+        "dept":  "dept-clothing",
+        "variantId":  "var-hdi-l-gry",
+        "color":  "Charcoal",
+        "images":  "/images/clothing/fleece-lined-zip-up-hoodie-charcoal.jpg|/images/clothing/fleece-lined-zip-up-hoodie-charcoal.jpg|/images/clothing/fleece-lined-zip-up-hoodie-charcoal.jpg|/images/clothing/fleece-lined-zip-up-hoodie-charcoal.jpg"
+    },
+    {
+        "productId":  "prod-hoodie",
+        "productName":  "Fleece-Lined Zip-Up Hoodie",
+        "dept":  "dept-clothing",
+        "variantId":  "var-hdi-xl-nvy",
+        "color":  "Navy",
+        "images":  "/images/clothing/fleece-lined-zip-up-hoodie-navy.jpg|/images/clothing/fleece-lined-zip-up-hoodie-navy.jpg|/images/clothing/fleece-lined-zip-up-hoodie-navy.jpg|/images/clothing/fleece-lined-zip-up-hoodie-navy.jpg"
+    },
+    {
+        "productId":  "prod-coat",
+        "productName":  "Men\u0027s Wool-Blend Overcoat",
+        "dept":  "dept-clothing",
+        "variantId":  "var-cot-m-blk",
+        "color":  "Charcoal",
+        "images":  "/images/clothing/mens-wool-blend-overcoat-charcoal.jpg|/images/clothing/mens-wool-blend-overcoat-charcoal.jpg|/images/clothing/mens-wool-blend-overcoat-charcoal.jpg|/images/clothing/mens-wool-blend-overcoat-charcoal.jpg"
+    },
+    {
+        "productId":  "prod-coat",
+        "productName":  "Men\u0027s Wool-Blend Overcoat",
+        "dept":  "dept-clothing",
+        "variantId":  "var-cot-l-cam",
+        "color":  "Camel",
+        "images":  "/images/clothing/mens-wool-blend-overcoat-camel.jpg|/images/clothing/mens-wool-blend-overcoat-camel.jpg|/images/clothing/mens-wool-blend-overcoat-camel.jpg|/images/clothing/mens-wool-blend-overcoat-camel.jpg"
+    },
+    {
+        "productId":  "prod-pufferjacket",
+        "productName":  "Puffer Down Jacket (Unisex)",
+        "dept":  "dept-clothing",
+        "variantId":  "var-pfj-s-blk",
+        "color":  "Black",
+        "images":  "/images/clothing/puffer-down-jacket-unisex-black.jpg|/images/clothing/puffer-down-jacket-unisex-black.jpg|/images/clothing/puffer-down-jacket-unisex-black.jpg|/images/clothing/puffer-down-jacket-unisex-black.jpg"
+    },
+    {
+        "productId":  "prod-pufferjacket",
+        "productName":  "Puffer Down Jacket (Unisex)",
+        "dept":  "dept-clothing",
+        "variantId":  "var-pfj-m-nvy",
+        "color":  "Navy",
+        "images":  "/images/clothing/puffer-down-jacket-unisex-navy.jpg|/images/clothing/puffer-down-jacket-unisex-navy.jpg|/images/clothing/puffer-down-jacket-unisex-navy.jpg|/images/clothing/puffer-down-jacket-unisex-navy.jpg"
+    },
+    {
+        "productId":  "prod-woolenshawl",
+        "productName":  "Woolen Shawl / Blanket Wrap",
+        "dept":  "dept-clothing",
+        "variantId":  "var-wsl-chk",
+        "color":  "Brown Check",
+        "images":  "/images/clothing/woolen-shawl-blanket-wrap-brown-check.jpg|/images/clothing/woolen-shawl-blanket-wrap-brown-check.jpg|/images/clothing/woolen-shawl-blanket-wrap-brown-check.jpg|/images/clothing/woolen-shawl-blanket-wrap-brown-check.jpg"
+    },
+    {
+        "productId":  "prod-woolenshawl",
+        "productName":  "Woolen Shawl / Blanket Wrap",
+        "dept":  "dept-clothing",
+        "variantId":  "var-wsl-gry",
+        "color":  "Grey",
+        "images":  "/images/clothing/woolen-shawl-blanket-wrap-grey.jpg|/images/clothing/woolen-shawl-blanket-wrap-grey.jpg|/images/clothing/woolen-shawl-blanket-wrap-grey.jpg|/images/clothing/woolen-shawl-blanket-wrap-grey.jpg"
+    },
+    {
+        "productId":  "prod-vestunderwear",
+        "productName":  "Men\u0027s Vest \u0026 Underwear Pack",
+        "dept":  "dept-clothing",
+        "variantId":  "var-vun-m",
+        "color":  "White/Multi",
+        "images":  "/images/clothing/mens-vest-underwear-pack-white.jpg"
+    },
+    {
+        "productId":  "prod-vestunderwear",
+        "productName":  "Men\u0027s Vest \u0026 Underwear Pack",
+        "dept":  "dept-clothing",
+        "variantId":  "var-vun-l",
+        "color":  "White/Multi",
+        "images":  "/images/clothing/mens-vest-underwear-pack-white.jpg"
+    },
+    {
+        "productId":  "prod-socks",
+        "productName":  "Cotton Socks Pack (6 Pairs)",
+        "dept":  "dept-clothing",
+        "variantId":  "var-sok-m-6pr",
+        "color":  "Multi",
+        "images":  "/images/clothing/cotton-socks-pack-multi.jpg"
+    },
+    {
+        "productId":  "prod-socks",
+        "productName":  "Cotton Socks Pack (6 Pairs)",
+        "dept":  "dept-clothing",
+        "variantId":  "var-sok-w-6pr",
+        "color":  "Multi",
+        "images":  "/images/clothing/cotton-socks-pack-multi.jpg"
+    },
+    {
+        "productId":  "prod-nightsuit",
+        "productName":  "Cotton Night Suit (Top + Pyjama)",
+        "dept":  "dept-clothing",
+        "variantId":  "var-ngt-m-plaid",
+        "color":  "Navy Plaid",
+        "images":  "/images/clothing/cotton-night-suit-navy-plaid.jpg"
+    },
+    {
+        "productId":  "prod-nightsuit",
+        "productName":  "Cotton Night Suit (Top + Pyjama)",
+        "dept":  "dept-clothing",
+        "variantId":  "var-ngt-l-flrl",
+        "color":  "Floral Pink",
+        "images":  "/images/clothing/cotton-night-suit-floral-pink.jpg"
+    },
+    {
+        "productId":  "prod-thermal",
+        "productName":  "Thermal Underwear Set (Top + Bottom)",
+        "dept":  "dept-clothing",
+        "variantId":  "var-thm-m-wht",
+        "color":  "White",
+        "images":  "/images/clothing/thermal-underwear-set-white.jpg"
+    },
+    {
+        "productId":  "prod-thermal",
+        "productName":  "Thermal Underwear Set (Top + Bottom)",
+        "dept":  "dept-clothing",
+        "variantId":  "var-thm-l-blk",
+        "color":  "Black",
+        "images":  "/images/clothing/thermal-underwear-set-black.jpg"
+    },
+    {
+        "productId":  "prod-tracksuit",
+        "productName":  "Sports Track Suit (Jacket + Trouser)",
+        "dept":  "dept-clothing",
+        "variantId":  "var-trk-m-blk",
+        "color":  "Black",
+        "images":  "/images/clothing/sports-track-suit-black.jpg|/images/clothing/sports-track-suit-black.jpg|/images/clothing/sports-track-suit-black.jpg|/images/clothing/sports-track-suit-black.jpg"
+    },
+    {
+        "productId":  "prod-tracksuit",
+        "productName":  "Sports Track Suit (Jacket + Trouser)",
+        "dept":  "dept-clothing",
+        "variantId":  "var-trk-l-nvy",
+        "color":  "Navy Blue",
+        "images":  "/images/clothing/sports-track-suit-navy-blue.jpg|/images/clothing/sports-track-suit-navy-blue.jpg|/images/clothing/sports-track-suit-navy-blue.jpg|/images/clothing/sports-track-suit-navy-blue.jpg"
+    },
+    {
+        "productId":  "prod-sportstshirt",
+        "productName":  "Sports Dri-Fit T-Shirt \u0026 Shorts Set",
+        "dept":  "dept-clothing",
+        "variantId":  "var-spt-m-blk",
+        "color":  "Black",
+        "images":  "/images/clothing/sports-dri-fit-tshirt-shorts-set-black.jpg"
+    },
+    {
+        "productId":  "prod-sportstshirt",
+        "productName":  "Sports Dri-Fit T-Shirt \u0026 Shorts Set",
+        "dept":  "dept-clothing",
+        "variantId":  "var-spt-l-red",
+        "color":  "Red/Black",
+        "images":  "/images/clothing/sports-dri-fit-tshirt-shorts-set-red-black.jpg"
+    },
+    {
+        "productId":  "prod-gymleggings",
+        "productName":  "Women\u0027s High-Waist Gym Leggings",
+        "dept":  "dept-clothing",
+        "variantId":  "var-gyl-s-blk",
+        "color":  "Black",
+        "images":  "/images/clothing/womens-high-waist-gym-leggings-black.jpg|/images/clothing/womens-high-waist-gym-leggings-black.jpg|/images/clothing/womens-high-waist-gym-leggings-black.jpg|/images/clothing/womens-high-waist-gym-leggings-black.jpg"
+    },
+    {
+        "productId":  "prod-gymleggings",
+        "productName":  "Women\u0027s High-Waist Gym Leggings",
+        "dept":  "dept-clothing",
+        "variantId":  "var-gyl-m-nvy",
+        "color":  "Navy",
+        "images":  "/images/clothing/womens-high-waist-gym-leggings-navy.jpg|/images/clothing/womens-high-waist-gym-leggings-navy.jpg|/images/clothing/womens-high-waist-gym-leggings-navy.jpg|/images/clothing/womens-high-waist-gym-leggings-navy.jpg"
+    },
+    {
+        "productId":  "prod-scarfmuffler",
+        "productName":  "Wool Scarf \u0026 Muffler Set",
+        "dept":  "dept-clothing",
+        "variantId":  "var-scf-chk",
+        "color":  "Brown Check",
+        "images":  "/images/clothing/wool-scarf-muffler-set-brown-check.jpg"
+    },
+    {
+        "productId":  "prod-scarfmuffler",
+        "productName":  "Wool Scarf \u0026 Muffler Set",
+        "dept":  "dept-clothing",
+        "variantId":  "var-scf-nvy",
+        "color":  "Navy",
+        "images":  "/images/clothing/wool-scarf-muffler-set-navy.jpg"
+    },
+    {
+        "productId":  "prod-caphat",
+        "productName":  "Cap \u0026 Hat Collection",
+        "dept":  "dept-clothing",
+        "variantId":  "var-cph-base-blk",
+        "color":  "Black",
+        "images":  "/images/clothing/cap-hat-collection-black.jpg"
+    },
+    {
+        "productId":  "prod-caphat",
+        "productName":  "Cap \u0026 Hat Collection",
+        "dept":  "dept-clothing",
+        "variantId":  "var-cph-bean-gry",
+        "color":  "Grey",
+        "images":  "/images/clothing/cap-hat-collection-grey.jpg"
+    },
+    {
+        "productId":  "prod-belttie",
+        "productName":  "Leather Belt \u0026 Formal Tie Set",
+        "dept":  "dept-clothing",
+        "variantId":  "var-blt-blk-set",
+        "color":  "Black/Navy",
+        "images":  "/images/clothing/leather-belt-formal-tie-set-black-navy.jpg"
+    },
+    {
+        "productId":  "prod-belttie",
+        "productName":  "Leather Belt \u0026 Formal Tie Set",
+        "dept":  "dept-clothing",
+        "variantId":  "var-blt-brn-set",
+        "color":  "Brown/Maroon",
+        "images":  "/images/clothing/leather-belt-formal-tie-set-brown-maroon.jpg"
+    },
+    {
+        "productId":  "prod-oxford",
+        "productName":  "Tailored Cotton Oxford Shirt",
+        "dept":  "dept-clothing",
+        "variantId":  "var-oxf-m-wht",
+        "color":  "White",
+        "images":  "/images/clothing/tailored-cotton-oxford-shirt-white.jpg|/images/clothing/tailored-cotton-oxford-shirt-white.jpg|/images/clothing/tailored-cotton-oxford-shirt-white.jpg|/images/clothing/tailored-cotton-oxford-shirt-white.jpg"
+    },
+    {
+        "productId":  "prod-oxford",
+        "productName":  "Tailored Cotton Oxford Shirt",
+        "dept":  "dept-clothing",
+        "variantId":  "var-oxf-l-wht",
+        "color":  "White",
+        "images":  "/images/clothing/tailored-cotton-oxford-shirt-white.jpg|/images/clothing/tailored-cotton-oxford-shirt-white.jpg|/images/clothing/tailored-cotton-oxford-shirt-white.jpg|/images/clothing/tailored-cotton-oxford-shirt-white.jpg"
+    },
+    {
+        "productId":  "prod-oxford",
+        "productName":  "Tailored Cotton Oxford Shirt",
+        "dept":  "dept-clothing",
+        "variantId":  "var-oxf-m-nvy",
+        "color":  "Navy",
+        "images":  "/images/clothing/tailored-cotton-oxford-shirt-navy.jpg|/images/clothing/tailored-cotton-oxford-shirt-navy.jpg|/images/clothing/tailored-cotton-oxford-shirt-navy.jpg|/images/clothing/tailored-cotton-oxford-shirt-navy.jpg"
+    },
+    {
+        "productId":  "prod-oxford",
+        "productName":  "Tailored Cotton Oxford Shirt",
+        "dept":  "dept-clothing",
+        "variantId":  "var-oxf-l-nvy",
+        "color":  "Navy",
+        "images":  "/images/clothing/tailored-cotton-oxford-shirt-navy.jpg|/images/clothing/tailored-cotton-oxford-shirt-navy.jpg|/images/clothing/tailored-cotton-oxford-shirt-navy.jpg|/images/clothing/tailored-cotton-oxford-shirt-navy.jpg"
+    },
+    {
+        "productId":  "prod-heavyweight-hoodie",
+        "productName":  "Heavyweight Fleece Pullover Hoodie",
+        "dept":  "dept-clothing",
+        "variantId":  "var-hood-m-chr",
+        "color":  "Charcoal",
+        "images":  "/images/clothing/heavyweight-fleece-pullover-hoodie-charcoal.jpg|/images/clothing/heavyweight-fleece-pullover-hoodie-charcoal.jpg|/images/clothing/heavyweight-fleece-pullover-hoodie-charcoal.jpg|/images/clothing/heavyweight-fleece-pullover-hoodie-charcoal.jpg"
+    },
+    {
+        "productId":  "prod-heavyweight-hoodie",
+        "productName":  "Heavyweight Fleece Pullover Hoodie",
+        "dept":  "dept-clothing",
+        "variantId":  "var-hood-l-oli",
+        "color":  "Olive",
+        "images":  "/images/clothing/heavyweight-fleece-pullover-hoodie-olive.jpg|/images/clothing/heavyweight-fleece-pullover-hoodie-olive.jpg|/images/clothing/heavyweight-fleece-pullover-hoodie-olive.jpg|/images/clothing/heavyweight-fleece-pullover-hoodie-olive.jpg"
+    },
+    {
+        "productId":  "prod-runner",
+        "productName":  "StridePro Air-Mesh Runners",
+        "dept":  "dept-footwear",
+        "variantId":  "var-run-41-blk",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-runner",
+        "productName":  "StridePro Air-Mesh Runners",
+        "dept":  "dept-footwear",
+        "variantId":  "var-run-42-blk",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-runner",
+        "productName":  "StridePro Air-Mesh Runners",
+        "dept":  "dept-footwear",
+        "variantId":  "var-run-43-red",
+        "color":  "Red",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-runner",
+        "productName":  "StridePro Air-Mesh Runners",
+        "dept":  "dept-footwear",
+        "variantId":  "var-run-42-blu",
+        "color":  "Blue",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-runner",
+        "productName":  "StridePro Air-Mesh Runners",
+        "dept":  "dept-footwear",
+        "variantId":  "var-run-41-grn",
+        "color":  "Green",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-runner",
+        "productName":  "StridePro Air-Mesh Runners",
+        "dept":  "dept-footwear",
+        "variantId":  "prod-runner-sz-42-red",
+        "color":  "Red",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-runner",
+        "productName":  "StridePro Air-Mesh Runners",
+        "dept":  "dept-footwear",
+        "variantId":  "prod-runner-sz-43-blue",
+        "color":  "Blue",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-casual-shoe",
+        "productName":  "ClassicStep Casual Leather Shoes",
+        "dept":  "dept-footwear",
+        "variantId":  "var-cas-40",
+        "color":  "Brown",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-casual-shoe",
+        "productName":  "ClassicStep Casual Leather Shoes",
+        "dept":  "dept-footwear",
+        "variantId":  "var-cas-41",
+        "color":  "Brown",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-casual-shoe",
+        "productName":  "ClassicStep Casual Leather Shoes",
+        "dept":  "dept-footwear",
+        "variantId":  "var-cas-42",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-casual-shoe",
+        "productName":  "ClassicStep Casual Leather Shoes",
+        "dept":  "dept-footwear",
+        "variantId":  "var-cas-43",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-casual-shoe",
+        "productName":  "ClassicStep Casual Leather Shoes",
+        "dept":  "dept-footwear",
+        "variantId":  "prod-casual-shoe-sz-41-black",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-casual-shoe",
+        "productName":  "ClassicStep Casual Leather Shoes",
+        "dept":  "dept-footwear",
+        "variantId":  "prod-casual-shoe-sz-42-brown",
+        "color":  "Brown",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-sneaker",
+        "productName":  "UrbanKick Classic Sneakers",
+        "dept":  "dept-footwear",
+        "variantId":  "var-snk-40-wht",
+        "color":  "White",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-sneaker",
+        "productName":  "UrbanKick Classic Sneakers",
+        "dept":  "dept-footwear",
+        "variantId":  "var-snk-41-wht",
+        "color":  "White",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-sneaker",
+        "productName":  "UrbanKick Classic Sneakers",
+        "dept":  "dept-footwear",
+        "variantId":  "var-snk-42-blk",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-sneaker",
+        "productName":  "UrbanKick Classic Sneakers",
+        "dept":  "dept-footwear",
+        "variantId":  "var-snk-43-blk",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-sneaker",
+        "productName":  "UrbanKick Classic Sneakers",
+        "dept":  "dept-footwear",
+        "variantId":  "prod-sneaker-sz-41-black",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-sneaker",
+        "productName":  "UrbanKick Classic Sneakers",
+        "dept":  "dept-footwear",
+        "variantId":  "prod-sneaker-sz-42-white",
+        "color":  "White",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-loafer",
+        "productName":  "SlipEase Penny Loafers",
+        "dept":  "dept-footwear",
+        "variantId":  "var-loa-40",
+        "color":  "Tan",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-loafer",
+        "productName":  "SlipEase Penny Loafers",
+        "dept":  "dept-footwear",
+        "variantId":  "var-loa-41",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-loafer",
+        "productName":  "SlipEase Penny Loafers",
+        "dept":  "dept-footwear",
+        "variantId":  "var-loa-42",
+        "color":  "Brown",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-mens-sandal",
+        "productName":  "Men\u0027s Comfort Leather Sandals",
+        "dept":  "dept-footwear",
+        "variantId":  "var-snd-m-41",
+        "color":  "Tan",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-mens-sandal",
+        "productName":  "Men\u0027s Comfort Leather Sandals",
+        "dept":  "dept-footwear",
+        "variantId":  "var-snd-m-42",
+        "color":  "Brown",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-mens-sandal",
+        "productName":  "Men\u0027s Comfort Leather Sandals",
+        "dept":  "dept-footwear",
+        "variantId":  "var-snd-m-43",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-peshawari",
+        "productName":  "Peshawari Chappal (Pure Leather)",
+        "dept":  "dept-footwear",
+        "variantId":  "var-psh-40",
+        "color":  "Tan",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-peshawari",
+        "productName":  "Peshawari Chappal (Pure Leather)",
+        "dept":  "dept-footwear",
+        "variantId":  "var-psh-41",
+        "color":  "Tan",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-peshawari",
+        "productName":  "Peshawari Chappal (Pure Leather)",
+        "dept":  "dept-footwear",
+        "variantId":  "var-psh-42",
+        "color":  "Brown",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-peshawari",
+        "productName":  "Peshawari Chappal (Pure Leather)",
+        "dept":  "dept-footwear",
+        "variantId":  "var-psh-43",
+        "color":  "Brown",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-peshawari",
+        "productName":  "Peshawari Chappal (Pure Leather)",
+        "dept":  "dept-footwear",
+        "variantId":  "prod-peshawari-sz-41-brown",
+        "color":  "Brown",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-peshawari",
+        "productName":  "Peshawari Chappal (Pure Leather)",
+        "dept":  "dept-footwear",
+        "variantId":  "prod-peshawari-sz-42-tan",
+        "color":  "Tan",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-khussa-men",
+        "productName":  "Men\u0027s Embroidered Khussa",
+        "dept":  "dept-footwear",
+        "variantId":  "var-khu-m-40",
+        "color":  "Gold",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-khussa-men",
+        "productName":  "Men\u0027s Embroidered Khussa",
+        "dept":  "dept-footwear",
+        "variantId":  "var-khu-m-41",
+        "color":  "Maroon",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-khussa-men",
+        "productName":  "Men\u0027s Embroidered Khussa",
+        "dept":  "dept-footwear",
+        "variantId":  "var-khu-m-42",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-heels",
+        "productName":  "Women\u0027s Block Heels",
+        "dept":  "dept-footwear",
+        "variantId":  "var-hel-37-blk",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-heels",
+        "productName":  "Women\u0027s Block Heels",
+        "dept":  "dept-footwear",
+        "variantId":  "var-hel-38-nde",
+        "color":  "Nude",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-heels",
+        "productName":  "Women\u0027s Block Heels",
+        "dept":  "dept-footwear",
+        "variantId":  "var-hel-39-red",
+        "color":  "Red",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-heels",
+        "productName":  "Women\u0027s Block Heels",
+        "dept":  "dept-footwear",
+        "variantId":  "var-hel-40-blk",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-flats",
+        "productName":  "Women\u0027s Ballet Flats",
+        "dept":  "dept-footwear",
+        "variantId":  "var-flt-36",
+        "color":  "Nude",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-flats",
+        "productName":  "Women\u0027s Ballet Flats",
+        "dept":  "dept-footwear",
+        "variantId":  "var-flt-37",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-flats",
+        "productName":  "Women\u0027s Ballet Flats",
+        "dept":  "dept-footwear",
+        "variantId":  "var-flt-38",
+        "color":  "Pink",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-flats",
+        "productName":  "Women\u0027s Ballet Flats",
+        "dept":  "dept-footwear",
+        "variantId":  "var-flt-39",
+        "color":  "Nude",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-womens-sandal",
+        "productName":  "Women\u0027s Embellished Sandals",
+        "dept":  "dept-footwear",
+        "variantId":  "var-snd-w-36",
+        "color":  "Gold",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-womens-sandal",
+        "productName":  "Women\u0027s Embellished Sandals",
+        "dept":  "dept-footwear",
+        "variantId":  "var-snd-w-37",
+        "color":  "Silver",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-womens-sandal",
+        "productName":  "Women\u0027s Embellished Sandals",
+        "dept":  "dept-footwear",
+        "variantId":  "var-snd-w-38",
+        "color":  "Pink",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-khussa-women",
+        "productName":  "Women\u0027s Bridal Khussa",
+        "dept":  "dept-footwear",
+        "variantId":  "var-khu-w-36",
+        "color":  "Gold",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-khussa-women",
+        "productName":  "Women\u0027s Bridal Khussa",
+        "dept":  "dept-footwear",
+        "variantId":  "var-khu-w-37",
+        "color":  "Maroon",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-khussa-women",
+        "productName":  "Women\u0027s Bridal Khussa",
+        "dept":  "dept-footwear",
+        "variantId":  "var-khu-w-38",
+        "color":  "Pink",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-womens-boots",
+        "productName":  "Women\u0027s Ankle Boots",
+        "dept":  "dept-footwear",
+        "variantId":  "var-bot-w-37",
+        "color":  "Camel",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-womens-boots",
+        "productName":  "Women\u0027s Ankle Boots",
+        "dept":  "dept-footwear",
+        "variantId":  "var-bot-w-38",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-womens-boots",
+        "productName":  "Women\u0027s Ankle Boots",
+        "dept":  "dept-footwear",
+        "variantId":  "var-bot-w-39",
+        "color":  "Brown",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-school-shoes",
+        "productName":  "Kids\u0027 School Shoes (Black Leather)",
+        "dept":  "dept-footwear",
+        "variantId":  "var-sch-30",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-school-shoes",
+        "productName":  "Kids\u0027 School Shoes (Black Leather)",
+        "dept":  "dept-footwear",
+        "variantId":  "var-sch-32",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-school-shoes",
+        "productName":  "Kids\u0027 School Shoes (Black Leather)",
+        "dept":  "dept-footwear",
+        "variantId":  "var-sch-34",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-school-shoes",
+        "productName":  "Kids\u0027 School Shoes (Black Leather)",
+        "dept":  "dept-footwear",
+        "variantId":  "var-sch-36",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-kids-sneaker",
+        "productName":  "Kids\u0027 Colourful Sneakers",
+        "dept":  "dept-footwear",
+        "variantId":  "var-ksn-28-blu",
+        "color":  "Blue",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-kids-sneaker",
+        "productName":  "Kids\u0027 Colourful Sneakers",
+        "dept":  "dept-footwear",
+        "variantId":  "var-ksn-30-red",
+        "color":  "Red",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-kids-sneaker",
+        "productName":  "Kids\u0027 Colourful Sneakers",
+        "dept":  "dept-footwear",
+        "variantId":  "var-ksn-32-grn",
+        "color":  "Green",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-kids-sneaker",
+        "productName":  "Kids\u0027 Colourful Sneakers",
+        "dept":  "dept-footwear",
+        "variantId":  "var-ksn-34-pnk",
+        "color":  "Pink",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-kids-sandal",
+        "productName":  "Kids\u0027 Summer Sandals",
+        "dept":  "dept-footwear",
+        "variantId":  "var-ksd-26",
+        "color":  "Blue",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-kids-sandal",
+        "productName":  "Kids\u0027 Summer Sandals",
+        "dept":  "dept-footwear",
+        "variantId":  "var-ksd-28",
+        "color":  "Pink",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-kids-sandal",
+        "productName":  "Kids\u0027 Summer Sandals",
+        "dept":  "dept-footwear",
+        "variantId":  "var-ksd-30",
+        "color":  "Orange",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-cricket-shoes",
+        "productName":  "FieldPro Cricket \u0026 Football Studs",
+        "dept":  "dept-footwear",
+        "variantId":  "var-crs-40",
+        "color":  "White",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-cricket-shoes",
+        "productName":  "FieldPro Cricket \u0026 Football Studs",
+        "dept":  "dept-footwear",
+        "variantId":  "var-crs-41",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-cricket-shoes",
+        "productName":  "FieldPro Cricket \u0026 Football Studs",
+        "dept":  "dept-footwear",
+        "variantId":  "var-crs-42",
+        "color":  "Blue",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-cricket-shoes",
+        "productName":  "FieldPro Cricket \u0026 Football Studs",
+        "dept":  "dept-footwear",
+        "variantId":  "var-crs-43",
+        "color":  "White",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-slippers",
+        "productName":  "ComfyHome Indoor Slippers",
+        "dept":  "dept-footwear",
+        "variantId":  "var-slp-sm",
+        "color":  "Grey",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-slippers",
+        "productName":  "ComfyHome Indoor Slippers",
+        "dept":  "dept-footwear",
+        "variantId":  "var-slp-md",
+        "color":  "Blue",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-slippers",
+        "productName":  "ComfyHome Indoor Slippers",
+        "dept":  "dept-footwear",
+        "variantId":  "var-slp-lg",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-flipflops",
+        "productName":  "BreezeStep EVA Flip-Flops",
+        "dept":  "dept-footwear",
+        "variantId":  "var-flp-s",
+        "color":  "Blue",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-flipflops",
+        "productName":  "BreezeStep EVA Flip-Flops",
+        "dept":  "dept-footwear",
+        "variantId":  "var-flp-m",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-flipflops",
+        "productName":  "BreezeStep EVA Flip-Flops",
+        "dept":  "dept-footwear",
+        "variantId":  "var-flp-l",
+        "color":  "Navy",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-gumboots",
+        "productName":  "RainGuard Wellington Gumboots",
+        "dept":  "dept-footwear",
+        "variantId":  "var-gum-40",
+        "color":  "Yellow",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-gumboots",
+        "productName":  "RainGuard Wellington Gumboots",
+        "dept":  "dept-footwear",
+        "variantId":  "var-gum-41",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-gumboots",
+        "productName":  "RainGuard Wellington Gumboots",
+        "dept":  "dept-footwear",
+        "variantId":  "var-gum-42",
+        "color":  "Green",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-gumboots",
+        "productName":  "RainGuard Wellington Gumboots",
+        "dept":  "dept-footwear",
+        "variantId":  "var-gum-43",
+        "color":  "Yellow",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-frypan",
+        "productName":  "Granite Ceramic Non-Stick Frypan",
+        "dept":  "dept-home",
+        "variantId":  "var-pan-28",
+        "color":  "Grey",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-earbuds",
+        "productName":  "SoundWave ANC Wireless Earbuds",
+        "dept":  "dept-electronics",
+        "variantId":  "var-ear-blk",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-earbuds",
+        "productName":  "SoundWave ANC Wireless Earbuds",
+        "dept":  "dept-electronics",
+        "variantId":  "var-ear-wht",
+        "color":  "White",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-smartphone",
+        "productName":  "Smartphone 128GB",
+        "dept":  "dept-electronics",
+        "variantId":  "var-phn-blk",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-smartphone",
+        "productName":  "Smartphone 128GB",
+        "dept":  "dept-electronics",
+        "variantId":  "var-phn-blu",
+        "color":  "Blue",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-tablet",
+        "productName":  "Android Tablet 10-inch",
+        "dept":  "dept-electronics",
+        "variantId":  "var-tab-64",
+        "color":  "Grey",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-smartwatch",
+        "productName":  "Smart Watch Fitness Tracker",
+        "dept":  "dept-electronics",
+        "variantId":  "var-swt-blk",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-earbuds",
+        "productName":  "Wireless Bluetooth Earbuds",
+        "dept":  "dept-electronics",
+        "variantId":  "var-wbe-wht",
+        "color":  "White",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-headphones",
+        "productName":  "Over-Ear Wireless Headphones",
+        "dept":  "dept-electronics",
+        "variantId":  "var-oep-blk",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-speaker",
+        "productName":  "Portable Bluetooth Speaker",
+        "dept":  "dept-electronics",
+        "variantId":  "var-spk-blk",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-powerbank",
+        "productName":  "Power Bank 20000mAh",
+        "dept":  "dept-electronics",
+        "variantId":  "var-pwb-20k",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-charger",
+        "productName":  "Fast Charger 33W",
+        "dept":  "dept-electronics",
+        "variantId":  "var-chg-33w",
+        "color":  "White",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-usbc",
+        "productName":  "USB Type-C Data Cable",
+        "dept":  "dept-electronics",
+        "variantId":  "var-cbl-1.5m",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-gaming-laptop",
+        "productName":  "Gaming Laptop 15.6-inch",
+        "dept":  "dept-electronics",
+        "variantId":  "var-glp-512",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-business-laptop",
+        "productName":  "Business Laptop Core i5",
+        "dept":  "dept-electronics",
+        "variantId":  "var-blp-i5",
+        "color":  "Silver",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-desktop",
+        "productName":  "Desktop Computer Set",
+        "dept":  "dept-electronics",
+        "variantId":  "var-dsk-set",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-monitor",
+        "productName":  "LED Monitor 24-inch",
+        "dept":  "dept-electronics",
+        "variantId":  "var-mon-24",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-kb-mouse",
+        "productName":  "Wireless Keyboard and Mouse Combo",
+        "dept":  "dept-electronics",
+        "variantId":  "var-kbm-blk",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-mech-kb",
+        "productName":  "Mechanical Gaming Keyboard",
+        "dept":  "dept-electronics",
+        "variantId":  "var-mkb-rgb",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-printer",
+        "productName":  "Inkjet Printer All-in-One",
+        "dept":  "dept-electronics",
+        "variantId":  "var-prt-aio",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-scanner",
+        "productName":  "Document Scanner",
+        "dept":  "dept-electronics",
+        "variantId":  "var-scn-a4",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-usb-flash",
+        "productName":  "USB Flash Drive 64GB",
+        "dept":  "dept-electronics",
+        "variantId":  "var-usb-64gb",
+        "color":  "Silver",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-hdd",
+        "productName":  "External Hard Drive 1TB",
+        "dept":  "dept-electronics",
+        "variantId":  "var-hdd-1tb",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-router",
+        "productName":  "WiFi Router Dual Band",
+        "dept":  "dept-electronics",
+        "variantId":  "var-rtr-ac1200",
+        "color":  "White",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-tv",
+        "productName":  "Smart LED TV 43-inch",
+        "dept":  "dept-electronics",
+        "variantId":  "var-tv-43",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-camera",
+        "productName":  "Digital Camera 24MP",
+        "dept":  "dept-electronics",
+        "variantId":  "var-cam-kit",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-cctv",
+        "productName":  "Security CCTV Camera",
+        "dept":  "dept-electronics",
+        "variantId":  "var-cct-1080",
+        "color":  "White",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-ac",
+        "productName":  "Inverter AC 1.5 Ton",
+        "dept":  "dept-electronics",
+        "variantId":  "var-ac-15t",
+        "color":  "White",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-fridge",
+        "productName":  "Refrigerator Double Door",
+        "dept":  "dept-electronics",
+        "variantId":  "var-frg-slv",
+        "color":  "Silver",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-washer",
+        "productName":  "Automatic Washing Machine",
+        "dept":  "dept-electronics",
+        "variantId":  "var-wsh-8kg",
+        "color":  "Grey",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-microwave",
+        "productName":  "Microwave Oven 25L",
+        "dept":  "dept-electronics",
+        "variantId":  "var-mwv-25l",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-fan",
+        "productName":  "Rechargeable Electric Fan",
+        "dept":  "dept-electronics",
+        "variantId":  "var-fan-16",
+        "color":  "White",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-led-bulb",
+        "productName":  "LED Bulb 12W (Pack of 4)",
+        "dept":  "dept-electronics",
+        "variantId":  "var-blb-4pk",
+        "color":  "White",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-elec-ups",
+        "productName":  "UPS 1000VA",
+        "dept":  "dept-electronics",
+        "variantId":  "var-ups-1000",
+        "color":  "Black",
+        "images":  ""
+    },
+    {
+        "productId":  "prod-electronics-sample-1",
+        "productName":  "Wireless Bluetooth Earbuds",
+        "dept":  "dept-electronics",
+        "variantId":  "prod-electronics-sample-1-variant",
+        "color":  "White",
+        "images":  "/images/products/elec-earbuds.jpg|/images/products/elec-earbuds.jpg|/images/products/elec-earbuds.jpg|/images/products/elec-earbuds.jpg"
+    },
+    {
+        "productId":  "prod-electronics-sample-2",
+        "productName":  "Power Bank 10000mAh",
+        "dept":  "dept-electronics",
+        "variantId":  "prod-electronics-sample-2-variant",
+        "color":  "Black",
+        "images":  "/images/products/elec-powerbank.jpg|/images/products/elec-powerbank.jpg|/images/products/elec-powerbank.jpg|/images/products/elec-powerbank.jpg"
+    },
+    {
+        "productId":  "prod-electronics-sample-3",
+        "productName":  "Smart Watch",
+        "dept":  "dept-electronics",
+        "variantId":  "prod-electronics-sample-3-variant",
+        "color":  "Black",
+        "images":  "/images/products/elec-smartwatch.jpg|/images/products/elec-smartwatch.jpg|/images/products/elec-smartwatch.jpg|/images/products/elec-smartwatch.jpg"
+    },
+    {
+        "productId":  "prod-electronics-sample-4",
+        "productName":  "Bluetooth Speaker",
+        "dept":  "dept-electronics",
+        "variantId":  "prod-electronics-sample-4-variant",
+        "color":  "Black",
+        "images":  "/images/products/elec-speaker.jpg|/images/products/elec-speaker.jpg|/images/products/elec-speaker.jpg|/images/products/elec-speaker.jpg"
+    },
+    {
+        "productId":  "prod-electronics-sample-5",
+        "productName":  "Fast Charger 20W",
+        "dept":  "dept-electronics",
+        "variantId":  "prod-electronics-sample-5-variant",
+        "color":  "White",
+        "images":  "/images/products/elec-charger.jpg|/images/products/elec-charger.jpg|/images/products/elec-charger.jpg|/images/products/elec-charger.jpg"
+    },
+    {
+        "productId":  "prod-electronics-sample-6",
+        "productName":  "USB-C Cable",
+        "dept":  "dept-electronics",
+        "variantId":  "prod-electronics-sample-6-variant",
+        "color":  "Black",
+        "images":  "/images/products/elec-usbc.jpg|/images/products/elec-usbc.jpg|/images/products/elec-usbc.jpg|/images/products/elec-usbc.jpg"
+    },
+    {
+        "productId":  "prod-electronics-sample-7",
+        "productName":  "Wireless Mouse",
+        "dept":  "dept-electronics",
+        "variantId":  "prod-electronics-sample-7-variant",
+        "color":  "Black",
+        "images":  "/images/products/elec-kb-mouse.jpg|/images/products/elec-kb-mouse.jpg|/images/products/elec-kb-mouse.jpg|/images/products/elec-kb-mouse.jpg"
+    },
+    {
+        "productId":  "prod-electronics-sample-8",
+        "productName":  "Phone Stand",
+        "dept":  "dept-electronics",
+        "variantId":  "prod-electronics-sample-8-variant",
+        "color":  "Silver",
+        "images":  "/images/products/electronics-phone-stand.svg|/images/products/electronics-phone-stand.svg|/images/products/electronics-phone-stand.svg|/images/products/electronics-phone-stand.svg"
+    }
+]

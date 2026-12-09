@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="800" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Plush Teddy Bear 60cm Super Soft">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6f5f2"/>
+      <stop offset="1" stop-color="#e4e1dc"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect width="800" height="800" fill="url(#sheen)"/>
+  <ellipse cx="400" cy="470" rx="240" ry="34" fill="#1a1713" opacity="0.07"/>
+  <g transform="translate(400 430) ">
+        <rect x="-88.99698119028471" y="-147.430413197726" width="177.99396238056943" height="147.430413197726" rx="10" fill="#b78352"/>
+        <rect x="-88.99698119028471" y="-147.430413197726" width="177.99396238056943" height="41.280515695363285" rx="10" fill="#e1ad7c"/>
+        <rect x="-80.99698119028471" y="-87.715206598863" width="161.99396238056943" height="34" rx="6" fill="#ffffff" opacity="0.92"/>
+        <rect x="-44.49849059514236" y="-79.715206598863" width="88.99698119028471" height="8" rx="4" fill="#956130" opacity="0.8"/>
+        <rect x="62.996981190284714" y="-163.430413197726" width="10" height="10" rx="2" fill="#956130"/></g>
+  <text x="48" y="66" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="3" fill="#1a1713" opacity="0.75">CUDDLECO</text>
+  <text x="400" y="620" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#1a1713" text-anchor="middle">Plush Teddy Bear 60cm Super Soft</text>
+  <text x="400" y="660" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#5f5a52" text-anchor="middle">Toys &amp; Games &#183; Action, Dolls &amp; RC</text>
+  <text x="400" y="695" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#5f5a52" text-anchor="middle">Colorway: Honey Brown</text>
+  <rect x="48" y="736" width="200" height="36" rx="18" fill="#1a1713" opacity="0.85"/>
+  <text x="148" y="760" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#faf7f1" text-anchor="middle">Front View</text>
+  <text x="752" y="760" font-family="Consolas, monospace" font-size="16" fill="#9a938a" text-anchor="end">REF 3726</text>
+  <rect x="16" y="16" width="768" height="768" rx="14" fill="none" stroke="#1a1713" stroke-opacity="0.08" stroke-width="2"/>
+</svg>

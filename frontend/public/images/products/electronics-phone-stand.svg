@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Silver aluminium phone stand">
+  <rect width="800" height="600" fill="#f4f1ea"/>
+  <path d="M330 135h140v250H330z" rx="12" fill="#cbd5e1" stroke="#64748b" stroke-width="8"/>
+  <path d="M330 385 245 500h310l-85-115z" fill="#94a3b8" stroke="#64748b" stroke-width="8"/>
+  <path d="M390 385v65" stroke="#64748b" stroke-width="8"/>
+  <path d="M275 500h250" stroke="#475569" stroke-width="12" stroke-linecap="round"/>
+</svg>

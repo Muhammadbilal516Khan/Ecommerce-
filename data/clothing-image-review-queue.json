@@ -1,0 +1,254 @@
+[
+  {
+    "productId": "prod-tshirt",
+    "productName": "Men's Round-Neck T-Shirt",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.359Z"
+  },
+  {
+    "productId": "prod-polo",
+    "productName": "Men's Polo Shirt",
+    "image": "https://images.unsplash.com/photo-1586363104862-3a5e2ab60d99?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-casualshirt",
+    "productName": "Men's Casual Linen Shirt",
+    "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-formalshirt",
+    "productName": "Men's Formal Dress Shirt",
+    "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-jeans",
+    "productName": "Men's Slim-Fit Jeans",
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-trousers",
+    "productName": "Men's Chino Trousers",
+    "image": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-shalwarkameez",
+    "productName": "Men's Lawn Shalwar Kameez",
+    "image": "https://images.unsplash.com/photo-1629367494173-c78a56567877?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-kurta",
+    "productName": "Men's Embroidered Kurta",
+    "image": "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-waistcoat",
+    "productName": "Men's Waistcoat (Nehru / Prince Coat Style)",
+    "image": "/images/products/photo-1620799139834-6151a6329db3.jpg",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-jacket",
+    "productName": "Men's Casual Bomber Jacket",
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-kurti",
+    "productName": "Women's Printed Kurti",
+    "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-womsk",
+    "productName": "Women's Stitched Shalwar Kameez",
+    "image": "/images/products/photo-1518851994-67fbf1bb4b25.jpg",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-unstitched",
+    "productName": "Women's Unstitched Lawn Suit (3-Piece)",
+    "image": "/images/products/photo-1619603364853-56bf0dce9cd0.jpg",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-abaya",
+    "productName": "Women's Open-Front Abaya",
+    "image": "https://images.unsplash.com/photo-1517760444937-f6397edcbbcd?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-dupatta",
+    "productName": "Embroidered Dupatta & Shawl Set",
+    "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-topblouse",
+    "productName": "Women's Casual Top & Blouse",
+    "image": "https://images.unsplash.com/photo-1485462537746-965f33f7f6a7?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-skirt",
+    "productName": "Women's A-Line Skirt",
+    "image": "https://images.unsplash.com/photo-1590735213920-68192a487bc2?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-palazzo",
+    "productName": "Women's Palazzo & Wide-Leg Trousers",
+    "image": "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-dress",
+    "productName": "Women's Casual Wrap Dress",
+    "image": "https://images.unsplash.com/photo-1467043153537-a4fba2cd39ef?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-formalbridal",
+    "productName": "Women's Formal & Semi-Bridal Wear",
+    "image": "/images/products/photo-1519657831217-1b3f5b2a2667.jpg",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-boysset",
+    "productName": "Boys' Shirt & Pant Set",
+    "image": "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-girlsfrock",
+    "productName": "Girls' Printed Frock",
+    "image": "/images/products/photo-1518882174711-7851e14f5b77.jpg",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-kidsskm",
+    "productName": "Kids' Shalwar Kameez",
+    "image": "https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-schooluniform",
+    "productName": "School Uniform Set (Shirt + Pant/Shalwar)",
+    "image": "/images/products/photo-1529923766572-8c8c7f41fe5f.jpg",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-babyromper",
+    "productName": "Baby Romper & Onesie Set",
+    "image": "https://images.unsplash.com/photo-1522771930-78848d9293e8?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-sweater",
+    "productName": "Wool-Blend Crew-Neck Sweater",
+    "image": "https://images.unsplash.com/photo-1576871337622-98d48d1cf531?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-hoodie",
+    "productName": "Fleece-Lined Zip-Up Hoodie",
+    "image": "/images/products/photo-1556821840-3a63f15732ce.jpg",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-coat",
+    "productName": "Men's Wool-Blend Overcoat",
+    "image": "https://images.unsplash.com/photo-1544923246-77307dd654cb?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-pufferjacket",
+    "productName": "Puffer Down Jacket (Unisex)",
+    "image": "https://images.unsplash.com/photo-1547624643-3bf761b09502?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-woolenshawl",
+    "productName": "Woolen Shawl / Blanket Wrap",
+    "image": "https://images.unsplash.com/photo-1479064555552-3ef4979f8908?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-vestunderwear",
+    "productName": "Men's Vest & Underwear Pack",
+    "image": "/images/products/photo-1551232864-3f0890e1777e.jpg",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-socks",
+    "productName": "Cotton Socks Pack (6 Pairs)",
+    "image": "https://images.unsplash.com/photo-1586350977771-b3b0abd50c82?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-nightsuit",
+    "productName": "Cotton Night Suit (Top + Pyjama)",
+    "image": "https://images.unsplash.com/photo-1584738766473-61c083514bf4?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-thermal",
+    "productName": "Thermal Underwear Set (Top + Bottom)",
+    "image": "https://images.unsplash.com/photo-1434682881908-b43d0467b798?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-tracksuit",
+    "productName": "Sports Track Suit (Jacket + Trouser)",
+    "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-sportstshirt",
+    "productName": "Sports Dri-Fit T-Shirt & Shorts Set",
+    "image": "/images/products/photo-1521805492803-e001ac8f3e13.jpg",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-gymleggings",
+    "productName": "Women's High-Waist Gym Leggings",
+    "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-scarfmuffler",
+    "productName": "Wool Scarf & Muffler Set",
+    "image": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-caphat",
+    "productName": "Cap & Hat Collection",
+    "image": "https://images.unsplash.com/photo-1521369909029-2afed882baee?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-belttie",
+    "productName": "Leather Belt & Formal Tie Set",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-oxford",
+    "productName": "Tailored Cotton Oxford Shirt",
+    "image": "https://images.unsplash.com/photo-1598032895397-b9472444bf93?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  },
+  {
+    "productId": "prod-hoodie",
+    "productName": "Heavyweight Fleece Pullover Hoodie",
+    "image": "https://images.unsplash.com/photo-1548126032-079a0fb0099d?auto=format&fit=crop&w=800&q=80",
+    "queuedAt": "2026-11-30T11:01:58.360Z"
+  }
+]

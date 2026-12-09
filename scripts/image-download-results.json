@@ -1,0 +1,192 @@
+[
+  {
+    "file": "embroidered-dupatta-shawl-set-pink.jpg",
+    "status": "downloaded",
+    "size": 112756
+  },
+  {
+    "file": "fleece-lined-zip-up-hoodie-black.jpg",
+    "status": "downloaded",
+    "size": 99653
+  },
+  {
+    "file": "fleece-lined-zip-up-hoodie-navy.jpg",
+    "status": "downloaded",
+    "size": 128076
+  },
+  {
+    "file": "mens-casual-linen-shirt-off-white.jpg",
+    "status": "downloaded",
+    "size": 76760
+  },
+  {
+    "file": "mens-embroidered-kurta-cream.jpg",
+    "status": "downloaded",
+    "size": 171665
+  },
+  {
+    "file": "mens-embroidered-kurta-gold-beige.jpg",
+    "status": "downloaded",
+    "size": 69013
+  },
+  {
+    "file": "mens-formal-dress-shirt-light-blue.jpg",
+    "status": "downloaded",
+    "size": 111860
+  },
+  {
+    "file": "mens-lawn-shalwar-kameez-white.jpg",
+    "status": "downloaded",
+    "size": 84277
+  },
+  {
+    "file": "puffer-down-jacket-unisex-navy.jpg",
+    "status": "downloaded",
+    "size": 119554
+  },
+  {
+    "file": "womens-formal-semi-bridal-wear-maroon.jpg",
+    "status": "downloaded",
+    "size": 60190
+  },
+  {
+    "file": "womens-stitched-shalwar-kameez-cream.jpg",
+    "status": "downloaded",
+    "size": 80760
+  },
+  {
+    "file": "kids-shalwar-kameez-white.jpg",
+    "status": "skipped",
+    "size": 144622
+  },
+  {
+    "file": "school-uniform-set-whitenavy.jpg",
+    "status": "skipped",
+    "size": 144622
+  },
+  {
+    "file": "mens-formal-dress-shirt-white.jpg",
+    "status": "skipped",
+    "size": 165549
+  },
+  {
+    "file": "tailored-cotton-oxford-shirt-navy.jpg",
+    "status": "skipped",
+    "size": 165549
+  },
+  {
+    "file": "mens-wool-blend-overcoat-camel.jpg",
+    "status": "skipped",
+    "size": 123588
+  },
+  {
+    "file": "puffer-down-jacket-unisex-black.jpg",
+    "status": "skipped",
+    "size": 169867
+  },
+  {
+    "file": "womens-palazzo-wide-leg-trousers-black.jpg",
+    "status": "skipped",
+    "size": 50647
+  },
+  {
+    "file": "womens-printed-kurti-teal.jpg",
+    "status": "skipped",
+    "size": 179498
+  },
+  {
+    "file": "womens-stitched-shalwar-kameez-multicolour.jpg",
+    "status": "skipped",
+    "size": 111765
+  },
+  {
+    "file": "womens-unstitched-lawn-suit-3-piece-sage-green.jpg",
+    "status": "skipped",
+    "size": 179498
+  },
+  {
+    "file": "wool-blend-crew-neck-sweater-forest-green.jpg",
+    "status": "skipped",
+    "size": 72406
+  },
+  {
+    "file": "womens-high-waist-gym-leggings-navy.jpg",
+    "status": "skipped",
+    "size": 104434
+  },
+  {
+    "file": "mens-vest-underwear-pack-white.jpg",
+    "status": "downloaded",
+    "size": 80237
+  },
+  {
+    "file": "cotton-socks-pack-multi.jpg",
+    "status": "downloaded",
+    "size": 105487
+  },
+  {
+    "file": "cotton-night-suit-navy-plaid.jpg",
+    "status": "downloaded",
+    "size": 117202
+  },
+  {
+    "file": "cotton-night-suit-floral-pink.jpg",
+    "status": "downloaded",
+    "size": 113958
+  },
+  {
+    "file": "thermal-underwear-set-white.jpg",
+    "status": "failed",
+    "error": "HTTP 404 for https://images.pexels.com/photos/8285500/pexels-photo-8285500.jpeg?auto=compress&cs=tinysrgb&w=800&h=1000&fit=crop"
+  },
+  {
+    "file": "thermal-underwear-set-black.jpg",
+    "status": "failed",
+    "error": "HTTP 404 for https://images.pexels.com/photos/8285501/pexels-photo-8285501.jpeg?auto=compress&cs=tinysrgb&w=800&h=1000&fit=crop"
+  },
+  {
+    "file": "sports-dri-fit-tshirt-shorts-set-black.jpg",
+    "status": "downloaded",
+    "size": 187169
+  },
+  {
+    "file": "sports-dri-fit-tshirt-shorts-set-red-black.jpg",
+    "status": "downloaded",
+    "size": 78354
+  },
+  {
+    "file": "wool-scarf-muffler-set-brown-check.jpg",
+    "status": "downloaded",
+    "size": 75155
+  },
+  {
+    "file": "wool-scarf-muffler-set-navy.jpg",
+    "status": "downloaded",
+    "size": 57131
+  },
+  {
+    "file": "cap-hat-collection-black.jpg",
+    "status": "downloaded",
+    "size": 64237
+  },
+  {
+    "file": "cap-hat-collection-grey.jpg",
+    "status": "downloaded",
+    "size": 80888
+  },
+  {
+    "file": "leather-belt-formal-tie-set-black-navy.jpg",
+    "status": "downloaded",
+    "size": 75171
+  },
+  {
+    "file": "leather-belt-formal-tie-set-brown-maroon.jpg",
+    "status": "downloaded",
+    "size": 72107
+  },
+  {
+    "file": "womens-a-line-skirt-multicolour.jpg",
+    "status": "downloaded",
+    "size": 146525
+  }
+]

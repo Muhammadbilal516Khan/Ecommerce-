@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="800" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Boxing Hand Wraps 180 inch Pair">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6f5f2"/>
+      <stop offset="1" stop-color="#e4e1dc"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect width="800" height="800" fill="url(#sheen)"/>
+  <ellipse cx="400" cy="470" rx="240" ry="34" fill="#1a1713" opacity="0.07"/>
+  <g transform="translate(400 430) ">
+        <rect x="-115.36744318436831" y="-168.39807166717947" width="230.73488636873662" height="168.39807166717947" rx="8" fill="#c0392b"/>
+        <rect x="-115.36744318436831" y="-168.39807166717947" width="26" height="168.39807166717947" rx="8" fill="#9e1709"/>
+        <rect x="-73.36744318436831" y="-146.39807166717947" width="115.36744318436831" height="12" rx="5" fill="#ffffff" opacity="0.9"/>
+        <rect x="-73.36744318436831" y="-124.39807166717947" width="83.06455909274518" height="9" rx="4" fill="#ffffff" opacity="0.6"/>
+        <circle cx="75.36744318436831" cy="-128.39807166717947" r="14" fill="#ea6355"/></g>
+  <text x="48" y="66" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="3" fill="#1a1713" opacity="0.75">VENUM</text>
+  <text x="400" y="620" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#1a1713" text-anchor="middle">Boxing Hand Wraps 180 inch Pair</text>
+  <text x="400" y="660" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#5f5a52" text-anchor="middle">Sports &amp; Fitness &#183; Fitness Equipment</text>
+  <text x="400" y="695" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#5f5a52" text-anchor="middle">Colorway: Red</text>
+  <rect x="48" y="736" width="200" height="36" rx="18" fill="#1a1713" opacity="0.85"/>
+  <text x="148" y="760" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#faf7f1" text-anchor="middle">Front View</text>
+  <text x="752" y="760" font-family="Consolas, monospace" font-size="16" fill="#9a938a" text-anchor="end">REF 9605</text>
+  <rect x="16" y="16" width="768" height="768" rx="14" fill="none" stroke="#1a1713" stroke-opacity="0.08" stroke-width="2"/>
+</svg>

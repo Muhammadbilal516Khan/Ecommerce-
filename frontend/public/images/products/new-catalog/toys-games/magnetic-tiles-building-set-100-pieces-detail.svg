@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="800" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Magnetic Tiles Building Set 100 Pieces">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6f5f2"/>
+      <stop offset="1" stop-color="#e4e1dc"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect width="800" height="800" fill="url(#sheen)"/>
+  <ellipse cx="400" cy="470" rx="240" ry="34" fill="#1a1713" opacity="0.07"/>
+  <g transform="translate(400 430) scale(1.75) translate(-40 30)">
+        <rect x="-78.40301918331534" y="-130" width="156.80603836663067" height="150" rx="20" fill="#a3453f"/>
+        <rect x="-70.40301918331534" y="-152" width="140.80603836663067" height="26" rx="8" fill="#81231d"/>
+        <rect x="-70.40301918331534" y="-80" width="140.80603836663067" height="34" rx="6" fill="#ffffff" opacity="0.92"/>
+        <rect x="-39.20150959165767" y="-72" width="78.40301918331534" height="9" rx="4" fill="#81231d" opacity="0.75"/>
+        <rect x="-33.20150959165767" y="-58" width="66.40301918331534" height="6" rx="3" fill="#81231d" opacity="0.45"/></g>
+  <text x="48" y="66" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="3" fill="#1a1713" opacity="0.75">MAGNAPLAY</text>
+  <text x="400" y="620" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#1a1713" text-anchor="middle">Magnetic Tiles Building Set 100 Pieces</text>
+  <text x="400" y="660" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#5f5a52" text-anchor="middle">Toys &amp; Games &#183; Learning Toys</text>
+  
+  <rect x="48" y="736" width="200" height="36" rx="18" fill="#1a1713" opacity="0.85"/>
+  <text x="148" y="760" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#faf7f1" text-anchor="middle">Detail View</text>
+  <text x="752" y="760" font-family="Consolas, monospace" font-size="16" fill="#9a938a" text-anchor="end">REF 4189</text>
+  <rect x="16" y="16" width="768" height="768" rx="14" fill="none" stroke="#1a1713" stroke-opacity="0.08" stroke-width="2"/>
+</svg>

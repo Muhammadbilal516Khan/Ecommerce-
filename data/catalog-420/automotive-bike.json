@@ -1,0 +1,307 @@
+{
+  "departmentId": "dept-automotive",
+  "categorySlug": "automotive-bike",
+  "categoryName": "Automotive & Bike",
+  "products": [
+    {
+      "name": "Car Seat Covers",
+      "productSlug": "car-seat-covers",
+      "categoryId": "cat-car-care",
+      "brand": "DrivePro",
+      "price": 7850,
+      "stock": 24,
+      "unit": "pack",
+      "description": "Universal 5-seat breathable PU leatherette car seat cover set with airbag-safe stitching."
+    },
+    {
+      "name": "Car Floor Mats",
+      "productSlug": "car-floor-mats",
+      "categoryId": "cat-car-care",
+      "brand": "DrivePro",
+      "price": 4250,
+      "stock": 32,
+      "unit": "pack",
+      "description": "All-weather 4-piece heavy-duty anti-slip waterproof rubber car floor mat set."
+    },
+    {
+      "name": "Car Phone Holder",
+      "productSlug": "car-phone-holder",
+      "categoryId": "cat-car-care",
+      "brand": "DrivePro",
+      "price": 1350,
+      "stock": 50,
+      "unit": "piece",
+      "description": "360-degree dashboard and windshield suction car phone mount with telescopic arm."
+    },
+    {
+      "name": "Car Charger",
+      "productSlug": "car-charger",
+      "categoryId": "cat-car-care",
+      "brand": "DrivePro",
+      "price": 1450,
+      "stock": 55,
+      "unit": "piece",
+      "description": "45W dual-port PD USB-C and QC 3.0 aluminum fast car cigarette-lighter charger."
+    },
+    {
+      "name": "Car Air Freshener",
+      "productSlug": "car-air-freshener",
+      "categoryId": "cat-car-care",
+      "brand": "DrivePro",
+      "price": 650,
+      "stock": 70,
+      "unit": "piece",
+      "description": "Long-lasting oceanic vent-clip and dashboard gel car air freshener eliminating odors."
+    },
+    {
+      "name": "Car Vacuum Cleaner",
+      "productSlug": "car-vacuum-cleaner",
+      "categoryId": "cat-car-care",
+      "brand": "DrivePro",
+      "price": 3850,
+      "stock": 30,
+      "unit": "piece",
+      "description": "High-suction portable 12V/cordless handheld car vacuum with HEPA filter and crevice nozzle."
+    },
+    {
+      "name": "Car Cleaning Kit",
+      "productSlug": "car-cleaning-kit",
+      "categoryId": "cat-car-care",
+      "brand": "DrivePro",
+      "price": 2450,
+      "stock": 36,
+      "unit": "pack",
+      "description": "7-piece exterior and interior car wash kit with microfiber mitt, brushes, and drying towel."
+    },
+    {
+      "name": "Car Polish",
+      "productSlug": "car-polish",
+      "categoryId": "cat-car-care",
+      "brand": "DrivePro",
+      "price": 1250,
+      "stock": 48,
+      "unit": "bottle",
+      "description": "High-gloss swirl-removing liquid car body polish restoring showroom paint shine."
+    },
+    {
+      "name": "Car Wax",
+      "productSlug": "car-wax",
+      "categoryId": "cat-car-care",
+      "brand": "DrivePro",
+      "price": 1550,
+      "stock": 44,
+      "unit": "piece",
+      "description": "Carnauba paste protective car wax providing hydrophobic water beading and UV shield."
+    },
+    {
+      "name": "Car Dashboard Cover",
+      "productSlug": "car-dashboard-cover",
+      "categoryId": "cat-car-care",
+      "brand": "DrivePro",
+      "price": 1950,
+      "stock": 34,
+      "unit": "piece",
+      "description": "Anti-glare UV-protective non-slip suede-felt car dashboard mat cover."
+    },
+    {
+      "name": "Car Sunshade",
+      "productSlug": "car-sunshade",
+      "categoryId": "cat-car-care",
+      "brand": "DrivePro",
+      "price": 1150,
+      "stock": 56,
+      "unit": "piece",
+      "description": "Foldable reflective silver UV-blocking front windshield umbrella sunshade."
+    },
+    {
+      "name": "Car Steering Cover",
+      "productSlug": "car-steering-cover",
+      "categoryId": "cat-car-care",
+      "brand": "DrivePro",
+      "price": 1350,
+      "stock": 46,
+      "unit": "piece",
+      "description": "Breathable micro-perforated non-slip leatherette 15-inch car steering wheel cover."
+    },
+    {
+      "name": "Car LED Lights",
+      "productSlug": "car-led-lights",
+      "categoryId": "cat-car-care",
+      "brand": "DrivePro",
+      "price": 2250,
+      "stock": 40,
+      "unit": "pack",
+      "description": "Interior ambient multi-color USB-powered car footwell LED strip lighting kit."
+    },
+    {
+      "name": "Car Headlight Bulbs",
+      "productSlug": "car-headlight-bulbs",
+      "categoryId": "cat-car-care",
+      "brand": "DrivePro",
+      "price": 4450,
+      "stock": 32,
+      "unit": "pack",
+      "description": "Pair of 6000K cool-white high-lumen H4/H7 LED automotive headlight conversion bulbs."
+    },
+    {
+      "name": "Car Backup Camera",
+      "productSlug": "car-backup-camera",
+      "categoryId": "cat-car-care",
+      "brand": "DrivePro",
+      "price": 3650,
+      "stock": 26,
+      "unit": "piece",
+      "description": "IP68 waterproof 170-degree wide-angle night-vision rear parking backup camera."
+    },
+    {
+      "name": "Car Dash Camera",
+      "productSlug": "car-dash-camera",
+      "categoryId": "cat-car-care",
+      "brand": "DrivePro",
+      "price": 8950,
+      "stock": 22,
+      "unit": "piece",
+      "description": "Full HD 1080p loop-recording windshield dash cam with G-sensor and night vision."
+    },
+    {
+      "name": "Car Tire Inflator",
+      "productSlug": "car-tire-inflator",
+      "categoryId": "cat-car-care",
+      "brand": "DrivePro",
+      "price": 5450,
+      "stock": 28,
+      "unit": "piece",
+      "description": "Digital 150 PSI portable 12V air compressor car tire inflator with auto shut-off and LED light."
+    },
+    {
+      "name": "Car Battery Charger",
+      "productSlug": "car-battery-charger",
+      "categoryId": "cat-car-care",
+      "brand": "DrivePro",
+      "price": 4950,
+      "stock": 20,
+      "unit": "piece",
+      "description": "Smart 12V/6A automatic pulse-repair car and motorcycle battery trickle charger."
+    },
+    {
+      "name": "Jumper Cables",
+      "productSlug": "jumper-cables",
+      "categoryId": "cat-car-care",
+      "brand": "DrivePro",
+      "price": 2650,
+      "stock": 34,
+      "unit": "piece",
+      "description": "Heavy-duty 3m copper-clad insulated alligator-clamp emergency car booster jumper cables."
+    },
+    {
+      "name": "Motorcycle Helmet",
+      "productSlug": "motorcycle-helmet",
+      "categoryId": "cat-helmets",
+      "brand": "DrivePro",
+      "price": 6850,
+      "stock": 26,
+      "unit": "piece",
+      "description": "DOT-certified full-face aerodynamic motorcycle helmet with anti-scratch clear visor."
+    },
+    {
+      "name": "Bike Gloves",
+      "productSlug": "bike-gloves",
+      "categoryId": "cat-bike-accessories",
+      "brand": "DrivePro",
+      "price": 1650,
+      "stock": 44,
+      "unit": "pack",
+      "description": "Hard-knuckle breathable touchscreen-compatible motorcycle riding gloves."
+    },
+    {
+      "name": "Bike Seat Cover",
+      "productSlug": "bike-seat-cover",
+      "categoryId": "cat-bike-accessories",
+      "brand": "DrivePro",
+      "price": 950,
+      "stock": 52,
+      "unit": "piece",
+      "description": "3D breathable honeycomb mesh heat-insulating universal motorcycle seat cover."
+    },
+    {
+      "name": "Motorcycle Side Mirrors",
+      "productSlug": "motorcycle-side-mirrors",
+      "categoryId": "cat-bike-accessories",
+      "brand": "DrivePro",
+      "price": 1450,
+      "stock": 40,
+      "unit": "pack",
+      "description": "Pair of wide-view anti-glare universal handlebar motorcycle rearview side mirrors."
+    },
+    {
+      "name": "Bike LED Indicators",
+      "productSlug": "bike-led-indicators",
+      "categoryId": "cat-bike-accessories",
+      "brand": "DrivePro",
+      "price": 1250,
+      "stock": 46,
+      "unit": "pack",
+      "description": "Set of 4 waterproof sequential amber LED motorcycle turn-signal indicator lights."
+    },
+    {
+      "name": "Motorcycle Phone Holder",
+      "productSlug": "motorcycle-phone-holder",
+      "categoryId": "cat-bike-accessories",
+      "brand": "DrivePro",
+      "price": 1550,
+      "stock": 48,
+      "unit": "piece",
+      "description": "Vibration-dampening handlebar alloy clamp motorcycle and bicycle phone mount."
+    },
+    {
+      "name": "Bike Chain Lubricant",
+      "productSlug": "bike-chain-lubricant",
+      "categoryId": "cat-bike-accessories",
+      "brand": "DrivePro",
+      "price": 890,
+      "stock": 58,
+      "unit": "bottle",
+      "description": "All-weather anti-rust synthetic aerosol motorcycle and bicycle chain lube spray."
+    },
+    {
+      "name": "Motorcycle Lock",
+      "productSlug": "motorcycle-lock",
+      "categoryId": "cat-bike-accessories",
+      "brand": "DrivePro",
+      "price": 2450,
+      "stock": 36,
+      "unit": "piece",
+      "description": "Hardened alloy anti-theft disc brake alarm lock with reminder cable and 2 keys."
+    },
+    {
+      "name": "Bicycle Pump",
+      "productSlug": "bicycle-pump",
+      "categoryId": "cat-bike-accessories",
+      "brand": "DrivePro",
+      "price": 1650,
+      "stock": 42,
+      "unit": "piece",
+      "description": "High-pressure floor bicycle air pump with built-in PSI gauge and Presta/Schrader valve."
+    },
+    {
+      "name": "Bicycle Repair Kit",
+      "productSlug": "bicycle-repair-kit",
+      "categoryId": "cat-bike-accessories",
+      "brand": "DrivePro",
+      "price": 1450,
+      "stock": 46,
+      "unit": "pack",
+      "description": "Compact 16-in-1 multi-tool, tire levers, and glueless puncture patch bicycle repair kit."
+    },
+    {
+      "name": "Motorcycle Cover",
+      "productSlug": "motorcycle-cover",
+      "categoryId": "cat-bike-accessories",
+      "brand": "DrivePro",
+      "price": 1950,
+      "stock": 38,
+      "unit": "piece",
+      "description": "Waterproof UV-resistant silver-coated all-season motorcycle dust and rain cover."
+    }
+  ]
+}

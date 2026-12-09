@@ -1,0 +1,1929 @@
+﻿[
+    {
+        "id":  "prod-atta",
+        "name":  "Flour (Atta)",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-rice",
+        "name":  "Basmati Rice",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-daal",
+        "name":  "Lentils and Pulses (Daal)",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "/images/products/photo-1585996939205-dab01529e050.png"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-sugar",
+        "name":  "Sugar (Cheeni)",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "/images/products/photo-1550411294-098c282e5a6a.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-salt",
+        "name":  "Salt (Namak)",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "/images/products/photo-1518110925495-5fe2c8dcf2fb.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-oil",
+        "name":  "Cooking Oil",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "/images/products/photo-1474979266404-7eaabdf50494.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-ghee",
+        "name":  "Desi Ghee",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "/images/products/photo-1631118802320-7f1cfa83e3a9.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-tea",
+        "name":  "Tea Leaves (Chai Patti)",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-milk",
+        "name":  "Milk (Doodh)",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-yogurt",
+        "name":  "Yogurt (Dahi)",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-eggs",
+        "name":  "Eggs (Anday)",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-roti",
+        "name":  "Roti and Naan",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-bread",
+        "name":  "Bread and Buns",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-ground-spices",
+        "name":  "Ground Spices (Turmeric, Chili, Coriander)",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "/images/products/photo-1596040033229-a9821eec7c36.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-whole-spices",
+        "name":  "Whole Spices (Cumin, Garam Masala)",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "/images/products/photo-1532336414036-cf5c87897202.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-masala-mix",
+        "name":  "Ready Masala Mixes",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-ginger-garlic",
+        "name":  "Ginger-Garlic Paste",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-pot-onion-tom",
+        "name":  "Potatoes, Onions, Tomatoes",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-leafy-greens",
+        "name":  "Leafy Green Vegetables",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-seasonal-fruits",
+        "name":  "Seasonal Fruits",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-chicken",
+        "name":  "Chicken (Murgi)",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1604503468506-a8da13d82791?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-meat",
+        "name":  "Meat (Beef / Mutton)",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1603048297172-c92544798d5a?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-chili-coriander-mint",
+        "name":  "Green Chilies, Coriander, Mint",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1583119022894-919a68a3d0e3?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-biscuits",
+        "name":  "Biscuits",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-rusk",
+        "name":  "Rusk (Toast)",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1619535860434-ba1d8fa12536?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-namkeen-chips",
+        "name":  "Namkeen and Chips",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1566478989037-eec170784d0b?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-jam-honey",
+        "name":  "Jam and Honey",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-butter-cheese",
+        "name":  "Butter and Cheese",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-cornflakes",
+        "name":  "Cornflakes and Oats",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1517456793572-1d8efd6dc135?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-noodles",
+        "name":  "Noodles",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-water",
+        "name":  "Mineral Water",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-cold-drinks",
+        "name":  "Cold Drinks (Soft Drinks)",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1581006852262-e4307cf6283a?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-juices",
+        "name":  "Juices",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1534353473418-4cfa6c56fd38?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-rooh-afza",
+        "name":  "Rooh Afza and Squash",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-coffee",
+        "name":  "Coffee",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-sauces",
+        "name":  "Sauces and Ketchup",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-pickles",
+        "name":  "Pickles and Chutney (Achaar)",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "/images/products/photo-1612254730399-9f4a69e45c80.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-besan-maida",
+        "name":  "Gram Flour and Refined Flour (Besan \u0026 Maida)",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "/images/products/photo-1627485937980-221c8bc2b3fe.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-baking",
+        "name":  "Baking Powder and Baking Soda",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "/images/products/photo-1556217256-bb0919235685.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-tissue",
+        "name":  "Tissue Paper and Kitchen Rolls",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1584556812952-905ffd0c611a?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-detergent",
+        "name":  "Laundry Detergent",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1582735689369-4fe89db7114c?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-dishwash",
+        "name":  "Dish Wash",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-floor-cleaner",
+        "name":  "Floor Cleaner",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-toilet-cleaner",
+        "name":  "Toilet Cleaner",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-garbage-bags",
+        "name":  "Garbage Bags",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "/images/products/photo-1610806658879-9db09a1c76fc.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-soap",
+        "name":  "Soap",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1600857062241-98e5dba7f214?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-shampoo",
+        "name":  "Shampoo",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-toothpaste",
+        "name":  "Toothpaste and Toothbrush",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "/images/products/photo-1559650702-7a92c0a3f979.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-razor",
+        "name":  "Razor and Shaving Cream",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1585751119414-ef2636f8aede?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-sanitary",
+        "name":  "Sanitary Pads and Baby Diapers",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "/images/products/photo-1612532275473-02ab4f1ab21f.JPG"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-panadol",
+        "name":  "Fever and Pain Medicine (Panadol)",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-firstaid",
+        "name":  "First Aid (Bandages, Dettol, Savlon)",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1603398938378-e54eab446dde?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-vitamins",
+        "name":  "Vitamins and Supplements",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "/images/products/photo-1550572017-edd951aa8f72.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-sanitizer",
+        "name":  "Hand Sanitizer and Masks",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1584483766114-2cea6facdf57?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-matches-candles",
+        "name":  "Matches and Candles",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "/images/products/photo-1602523961358-f9e2f4bfb797.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-batteries-bulbs",
+        "name":  "Batteries and Bulbs",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "/images/products/photo-1619641805634-985870d2f31c.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-mosquito",
+        "name":  "Mosquito Coil and Spray",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "/images/products/photo-1585237672814-8922d7ecdf8f.JPG"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-phenyl",
+        "name":  "Phenyl and Naphthalene Balls",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-air-freshener",
+        "name":  "Air Freshener",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-laundry-whitener",
+        "name":  "Laundry Whitener and Fabric Color Care",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1610557892470-55d9e80c0bce?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-hair-oil",
+        "name":  "Hair Oils (Mustard, Olive, Almond)",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-facewash",
+        "name":  "Face Wash and Cream",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-deodorant",
+        "name":  "Deodorant and Perfume",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "/images/products/photo-1594035910387-fea081ba665b.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-combs",
+        "name":  "Combs and Hair Accessories",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-surma-miswak",
+        "name":  "Kohl (Surma) and Miswak",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "/images/products/photo-1517433456624-23e1f1506b5e.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-baby-care",
+        "name":  "Baby Soap and Baby Powder",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-stationery",
+        "name":  "Notebooks, Pencils and Stationery",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1456735190827-d1262f71b8a3?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-pet-food",
+        "name":  "Pet Food (Cat and Dog)",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-dryfruits",
+        "name":  "Dry Fruits (Almonds, Raisins, Dates)",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1608797178974-15b35a64ede9?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-vermicelli",
+        "name":  "Vermicelli (Sewaiyan) and Broken Wheat (Dalia)",
+        "departmentId":  "dept-grocery",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-fryingpan",
+        "name":  "Non-Stick Frying Pan",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "/images/products/photo-1584489519951-b3f2ef3ec98b.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-cookingpot",
+        "name":  "Stainless Steel Cooking Pot",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-pressurecooker",
+        "name":  "Aluminium Pressure Cooker",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1575318634028-6a0cfcb60c59?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-wok",
+        "name":  "Cast Iron Karahi (Wok)",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "/images/products/karahi_Karahi.jpg",
+                       "/images/products/karahi_Wok.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-tawa",
+        "name":  "Flat Tawa (Griddle)",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1570741066052-817c6de995c8?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-kettle",
+        "name":  "Stovetop Whistling Kettle",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-knifeset",
+        "name":  "Professional Knife Set (5-Piece)",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1593618998160-e34014e67546?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-choppingboard",
+        "name":  "Wooden \u0026 Plastic Chopping Board Set",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1540914124281-342587941389?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-peelergrater",
+        "name":  "Peeler \u0026 Grater Set",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-spatulaset",
+        "name":  "Spatula \u0026 Ladle Set (6-Piece)",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-rollingpin",
+        "name":  "Rolling Pin \u0026 Board (Belan Set)",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-measuringcups",
+        "name":  "Measuring Cups \u0026 Spoons Set",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "/images/products/photo-1518860971886-2f03c26f8cc2.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-colander",
+        "name":  "Colander \u0026 Mesh Strainer Set",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-canopener",
+        "name":  "Can \u0026 Bottle Opener Set",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1595348020949-87cdfbb44174?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-dinnerset",
+        "name":  "Ceramic Dinner Set (24-Piece)",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-platesbowls",
+        "name":  "Melamine Plates \u0026 Bowls Set",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "/images/products/photo-1577187612878-5f7e7e2eddd1.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-glassesmugs",
+        "name":  "Glasses \u0026 Mugs Set",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-cutleryset",
+        "name":  "Stainless Steel Cutlery Set (24-Piece)",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "/images/products/photo-1584652868574-a07a2f9ea278.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-servingtray",
+        "name":  "Wooden \u0026 Steel Serving Tray Set",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "/images/products/photo-1577003833619-76bbd7f3948a.JPG"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-teaset",
+        "name":  "Ceramic Tea Set (12-Piece)",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1565538810643-b5bdb714032a?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-foodcontainers",
+        "name":  "Airtight Food Storage Containers (8-Set)",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-lunchbox",
+        "name":  "Insulated Steel Lunch Box",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "/images/products/photo-1565814329452-e1efa11ef102.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-waterbottle",
+        "name":  "Insulated Water Bottle (Thermos Style)",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-spicerack",
+        "name":  "Spice Rack with 12 Glass Jars",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "/images/products/photo-1472476443507-c7dcae5338c7.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-kitchenracks",
+        "name":  "Kitchen Rack \u0026 Organizer Set",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "/images/products/photo-1569637721779-11b5df7958ae.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-blender",
+        "name":  "Multi-Function Blender (600W)",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1570197788417-0e82375c9371?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-electrickettle",
+        "name":  "Electric Cordless Kettle (1.7L)",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-toaster",
+        "name":  "Pop-Up Bread Toaster (2-Slice)",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-microwave",
+        "name":  "Solo Microwave Oven (20L)",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-airfryer",
+        "name":  "Digital Air Fryer (4L)",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "/images/products/photo-1612966809117-dfb74d3fb100.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-foodchopper",
+        "name":  "Electric Food Chopper / Mini Processor",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-bedsheets",
+        "name":  "Cotton Bed Sheet \u0026 Pillow Cover Set",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-towels",
+        "name":  "Premium Bath Towel Set (4-Piece)",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-curtains",
+        "name":  "Blackout Curtains (Pair)",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-floormats",
+        "name":  "Anti-Slip Floor Mats \u0026 Rugs Set",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-cushions",
+        "name":  "Decorative Cushion Set (5-Piece)",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-mopbucket",
+        "name":  "Spin Mop \u0026 Bucket Set",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-broom",
+        "name":  "Broom \u0026 Dustpan Set",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1601524909162-ae8725290836?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-dustbin",
+        "name":  "Swing-Lid Dustbin Set (3 Sizes)",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-cleaningcloths",
+        "name":  "Microfibre Cloths \u0026 Scrub Sponges Set",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1583947581924-860bda6a26df?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-tshirt",
+        "name":  "Men\u0027s Round-Neck T-Shirt",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/mens-round-neck-tshirt-white.jpg"
+    },
+    {
+        "id":  "prod-polo",
+        "name":  "Men\u0027s Polo Shirt",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/mens-polo-shirt-navy.jpg"
+    },
+    {
+        "id":  "prod-casualshirt",
+        "name":  "Men\u0027s Casual Linen Shirt",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/mens-casual-linen-shirt-off-white.jpg"
+    },
+    {
+        "id":  "prod-formalshirt",
+        "name":  "Men\u0027s Formal Dress Shirt",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/mens-formal-dress-shirt-white.jpg"
+    },
+    {
+        "id":  "prod-jeans",
+        "name":  "Men\u0027s Slim-Fit Jeans",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/mens-slim-fit-jeans-dark-blue.jpg"
+    },
+    {
+        "id":  "prod-trousers",
+        "name":  "Men\u0027s Chino Trousers",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/mens-chino-trousers-khaki.jpg"
+    },
+    {
+        "id":  "prod-shalwarkameez",
+        "name":  "Men\u0027s Lawn Shalwar Kameez",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/mens-lawn-shalwar-kameez-white.jpg"
+    },
+    {
+        "id":  "prod-kurta",
+        "name":  "Men\u0027s Embroidered Kurta",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/mens-embroidered-kurta-cream.jpg"
+    },
+    {
+        "id":  "prod-waistcoat",
+        "name":  "Men\u0027s Waistcoat (Nehru / Prince Coat Style)",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/mens-waistcoat-nehru-black.jpg"
+    },
+    {
+        "id":  "prod-jacket",
+        "name":  "Men\u0027s Casual Bomber Jacket",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/mens-casual-bomber-jacket-black.jpg"
+    },
+    {
+        "id":  "prod-kurti",
+        "name":  "Women\u0027s Printed Kurti",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/womens-printed-kurti-floral-pink.jpg"
+    },
+    {
+        "id":  "prod-womsk",
+        "name":  "Women\u0027s Stitched Shalwar Kameez",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/womens-stitched-shalwar-kameez-multicolour.jpg"
+    },
+    {
+        "id":  "prod-unstitched",
+        "name":  "Women\u0027s Unstitched Lawn Suit (3-Piece)",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/womens-unstitched-lawn-suit-3-piece-rose-pink.jpg"
+    },
+    {
+        "id":  "prod-abaya",
+        "name":  "Women\u0027s Open-Front Abaya",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/womens-open-front-abaya-black.jpg"
+    },
+    {
+        "id":  "prod-dupatta",
+        "name":  "Embroidered Dupatta \u0026 Shawl Set",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/embroidered-dupatta-shawl-set-pink.jpg"
+    },
+    {
+        "id":  "prod-topblouse",
+        "name":  "Women\u0027s Casual Top \u0026 Blouse",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/womens-casual-top-blouse-white.jpg"
+    },
+    {
+        "id":  "prod-skirt",
+        "name":  "Women\u0027s A-Line Skirt",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/womens-a-line-skirt-black.jpg"
+    },
+    {
+        "id":  "prod-palazzo",
+        "name":  "Women\u0027s Palazzo \u0026 Wide-Leg Trousers",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/womens-palazzo-wide-leg-trousers-black.jpg"
+    },
+    {
+        "id":  "prod-dress",
+        "name":  "Women\u0027s Casual Wrap Dress",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/womens-casual-wrap-dress-black.jpg"
+    },
+    {
+        "id":  "prod-formalbridal",
+        "name":  "Women\u0027s Formal \u0026 Semi-Bridal Wear",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/womens-formal-semi-bridal-wear-emerald-green.jpg"
+    },
+    {
+        "id":  "prod-boysset",
+        "name":  "Boys\u0027 Shirt \u0026 Pant Set",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/boys-shirt-pant-set-navy--khaki.jpg"
+    },
+    {
+        "id":  "prod-girlsfrock",
+        "name":  "Girls\u0027 Printed Frock",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/girls-printed-frock-floral.jpg"
+    },
+    {
+        "id":  "prod-kidsskm",
+        "name":  "Kids\u0027 Shalwar Kameez",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/kids-shalwar-kameez-white.jpg"
+    },
+    {
+        "id":  "prod-schooluniform",
+        "name":  "School Uniform Set (Shirt + Pant/Shalwar)",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/school-uniform-set-whitenavy.jpg"
+    },
+    {
+        "id":  "prod-babyromper",
+        "name":  "Baby Romper \u0026 Onesie Set",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/baby-romper-onesie-set-pastel-mix.jpg"
+    },
+    {
+        "id":  "prod-sweater",
+        "name":  "Wool-Blend Crew-Neck Sweater",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/wool-blend-crew-neck-sweater-forest-green.jpg"
+    },
+    {
+        "id":  "prod-hoodie",
+        "name":  "Fleece-Lined Zip-Up Hoodie",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/fleece-lined-zip-up-hoodie-black.jpg"
+    },
+    {
+        "id":  "prod-coat",
+        "name":  "Men\u0027s Wool-Blend Overcoat",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/mens-wool-blend-overcoat-charcoal.jpg"
+    },
+    {
+        "id":  "prod-pufferjacket",
+        "name":  "Puffer Down Jacket (Unisex)",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/puffer-down-jacket-unisex-black.jpg"
+    },
+    {
+        "id":  "prod-woolenshawl",
+        "name":  "Woolen Shawl / Blanket Wrap",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/woolen-shawl-blanket-wrap-brown-check.jpg"
+    },
+    {
+        "id":  "prod-vestunderwear",
+        "name":  "Men\u0027s Vest \u0026 Underwear Pack",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/mens-vest-underwear-pack-white.jpg"
+    },
+    {
+        "id":  "prod-socks",
+        "name":  "Cotton Socks Pack (6 Pairs)",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/cotton-socks-pack-multi.jpg"
+    },
+    {
+        "id":  "prod-nightsuit",
+        "name":  "Cotton Night Suit (Top + Pyjama)",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/cotton-night-suit-navy-plaid.jpg"
+    },
+    {
+        "id":  "prod-thermal",
+        "name":  "Thermal Underwear Set (Top + Bottom)",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/thermal-underwear-set-white.jpg"
+    },
+    {
+        "id":  "prod-tracksuit",
+        "name":  "Sports Track Suit (Jacket + Trouser)",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/sports-track-suit-black.jpg"
+    },
+    {
+        "id":  "prod-sportstshirt",
+        "name":  "Sports Dri-Fit T-Shirt \u0026 Shorts Set",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/sports-dri-fit-tshirt-shorts-set-black.jpg"
+    },
+    {
+        "id":  "prod-gymleggings",
+        "name":  "Women\u0027s High-Waist Gym Leggings",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/womens-high-waist-gym-leggings-black.jpg"
+    },
+    {
+        "id":  "prod-scarfmuffler",
+        "name":  "Wool Scarf \u0026 Muffler Set",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/wool-scarf-muffler-set-brown-check.jpg"
+    },
+    {
+        "id":  "prod-caphat",
+        "name":  "Cap \u0026 Hat Collection",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/cap-hat-collection-black.jpg"
+    },
+    {
+        "id":  "prod-belttie",
+        "name":  "Leather Belt \u0026 Formal Tie Set",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/leather-belt-formal-tie-set-black-navy.jpg"
+    },
+    {
+        "id":  "prod-oxford",
+        "name":  "Tailored Cotton Oxford Shirt",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/tailored-cotton-oxford-shirt-white.jpg"
+    },
+    {
+        "id":  "prod-heavyweight-hoodie",
+        "name":  "Heavyweight Fleece Pullover Hoodie",
+        "departmentId":  "dept-clothing",
+        "photos":  [
+
+                   ],
+        "thumbnail":  "/images/clothing/heavyweight-fleece-pullover-hoodie-charcoal.jpg"
+    },
+    {
+        "id":  "prod-runner",
+        "name":  "StridePro Air-Mesh Runners",
+        "departmentId":  "dept-footwear",
+        "photos":  [
+                       "/images/products/stridepro-black.jpg",
+                       "/images/products/stridepro-red.jpg",
+                       "/images/products/stridepro-blue.jpg",
+                       "/images/products/stridepro-green.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-casual-shoe",
+        "name":  "ClassicStep Casual Leather Shoes",
+        "departmentId":  "dept-footwear",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-sneaker",
+        "name":  "UrbanKick Classic Sneakers",
+        "departmentId":  "dept-footwear",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-loafer",
+        "name":  "SlipEase Penny Loafers",
+        "departmentId":  "dept-footwear",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-mens-sandal",
+        "name":  "Men\u0027s Comfort Leather Sandals",
+        "departmentId":  "dept-footwear",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-peshawari",
+        "name":  "Peshawari Chappal (Pure Leather)",
+        "departmentId":  "dept-footwear",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1519415943484-9fa1873496d4?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-khussa-men",
+        "name":  "Men\u0027s Embroidered Khussa",
+        "departmentId":  "dept-footwear",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-heels",
+        "name":  "Women\u0027s Block Heels",
+        "departmentId":  "dept-footwear",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-flats",
+        "name":  "Women\u0027s Ballet Flats",
+        "departmentId":  "dept-footwear",
+        "photos":  [
+                       "/images/products/photo-1559567297-9e9fb28e5adf.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-womens-sandal",
+        "name":  "Women\u0027s Embellished Sandals",
+        "departmentId":  "dept-footwear",
+        "photos":  [
+                       "/images/products/photo-1483189527571-af5fd484caaa.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-khussa-women",
+        "name":  "Women\u0027s Bridal Khussa",
+        "departmentId":  "dept-footwear",
+        "photos":  [
+                       "/images/products/photo-1507680434567-f9f26285d49d.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-womens-boots",
+        "name":  "Women\u0027s Ankle Boots",
+        "departmentId":  "dept-footwear",
+        "photos":  [
+                       "/images/products/photo-1612032011011-b991b583b1f3.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-school-shoes",
+        "name":  "Kids\u0027 School Shoes (Black Leather)",
+        "departmentId":  "dept-footwear",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1476234251651-f353703a034d?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-kids-sneaker",
+        "name":  "Kids\u0027 Colourful Sneakers",
+        "departmentId":  "dept-footwear",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1555274175-6cbf6f3b137b?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-kids-sandal",
+        "name":  "Kids\u0027 Summer Sandals",
+        "departmentId":  "dept-footwear",
+        "photos":  [
+                       "/images/products/photo-1555581563-93e5cfcd7c4e.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-cricket-shoes",
+        "name":  "FieldPro Cricket \u0026 Football Studs",
+        "departmentId":  "dept-footwear",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-slippers",
+        "name":  "ComfyHome Indoor Slippers",
+        "departmentId":  "dept-footwear",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1587467512961-120760940315?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-flipflops",
+        "name":  "BreezeStep EVA Flip-Flops",
+        "departmentId":  "dept-footwear",
+        "photos":  [
+                       "/images/products/photo-1570897765048-c8d7e68f6413.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-gumboots",
+        "name":  "RainGuard Wellington Gumboots",
+        "departmentId":  "dept-footwear",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1515658323406-25d61c141a6e?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-frypan",
+        "name":  "Granite Ceramic Non-Stick Frypan",
+        "departmentId":  "dept-home",
+        "photos":  [
+                       "/images/products/photo-1584990347449-a5d9f800a783.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-earbuds",
+        "name":  "SoundWave ANC Wireless Earbuds",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format\u0026fit=crop\u0026w=800\u0026q=80"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-smartphone",
+        "name":  "Smartphone 128GB",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-smartphone.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-tablet",
+        "name":  "Android Tablet 10-inch",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-tablet.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-smartwatch",
+        "name":  "Smart Watch Fitness Tracker",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-smartwatch.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-earbuds",
+        "name":  "Wireless Bluetooth Earbuds",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-earbuds.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-headphones",
+        "name":  "Over-Ear Wireless Headphones",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-headphones.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-speaker",
+        "name":  "Portable Bluetooth Speaker",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-speaker.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-powerbank",
+        "name":  "Power Bank 20000mAh",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-powerbank.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-charger",
+        "name":  "Fast Charger 33W",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-charger.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-usbc",
+        "name":  "USB Type-C Data Cable",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-usbc.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-gaming-laptop",
+        "name":  "Gaming Laptop 15.6-inch",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-gaming-laptop.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-business-laptop",
+        "name":  "Business Laptop Core i5",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-business-laptop.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-desktop",
+        "name":  "Desktop Computer Set",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-desktop.png"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-monitor",
+        "name":  "LED Monitor 24-inch",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-monitor.png"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-kb-mouse",
+        "name":  "Wireless Keyboard and Mouse Combo",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-kb-mouse.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-mech-kb",
+        "name":  "Mechanical Gaming Keyboard",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-mech-kb.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-printer",
+        "name":  "Inkjet Printer All-in-One",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-printer.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-scanner",
+        "name":  "Document Scanner",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-scanner.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-usb-flash",
+        "name":  "USB Flash Drive 64GB",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-usb-flash.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-hdd",
+        "name":  "External Hard Drive 1TB",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-hdd.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-router",
+        "name":  "WiFi Router Dual Band",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-router.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-tv",
+        "name":  "Smart LED TV 43-inch",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-tv.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-camera",
+        "name":  "Digital Camera 24MP",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-camera.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-cctv",
+        "name":  "Security CCTV Camera",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-cctv.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-ac",
+        "name":  "Inverter AC 1.5 Ton",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-ac.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-fridge",
+        "name":  "Refrigerator Double Door",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-fridge.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-washer",
+        "name":  "Automatic Washing Machine",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-washer.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-microwave",
+        "name":  "Microwave Oven 25L",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-microwave.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-fan",
+        "name":  "Rechargeable Electric Fan",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-fan.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-led-bulb",
+        "name":  "LED Bulb 12W (Pack of 4)",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-led-bulb.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-elec-ups",
+        "name":  "UPS 1000VA",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-ups.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-electronics-sample-1",
+        "name":  "Wireless Bluetooth Earbuds",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-earbuds.jpg",
+                       "/images/products/elec-earbuds.jpg",
+                       "/images/products/elec-earbuds.jpg",
+                       "/images/products/elec-earbuds.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-electronics-sample-2",
+        "name":  "Power Bank 10000mAh",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-powerbank.jpg",
+                       "/images/products/elec-powerbank.jpg",
+                       "/images/products/elec-powerbank.jpg",
+                       "/images/products/elec-powerbank.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-electronics-sample-3",
+        "name":  "Smart Watch",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-smartwatch.jpg",
+                       "/images/products/elec-smartwatch.jpg",
+                       "/images/products/elec-smartwatch.jpg",
+                       "/images/products/elec-smartwatch.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-electronics-sample-4",
+        "name":  "Bluetooth Speaker",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-speaker.jpg",
+                       "/images/products/elec-speaker.jpg",
+                       "/images/products/elec-speaker.jpg",
+                       "/images/products/elec-speaker.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-electronics-sample-5",
+        "name":  "Fast Charger 20W",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-charger.jpg",
+                       "/images/products/elec-charger.jpg",
+                       "/images/products/elec-charger.jpg",
+                       "/images/products/elec-charger.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-electronics-sample-6",
+        "name":  "USB-C Cable",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-usbc.jpg",
+                       "/images/products/elec-usbc.jpg",
+                       "/images/products/elec-usbc.jpg",
+                       "/images/products/elec-usbc.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-electronics-sample-7",
+        "name":  "Wireless Mouse",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/elec-kb-mouse.jpg",
+                       "/images/products/elec-kb-mouse.jpg",
+                       "/images/products/elec-kb-mouse.jpg",
+                       "/images/products/elec-kb-mouse.jpg"
+                   ],
+        "thumbnail":  null
+    },
+    {
+        "id":  "prod-electronics-sample-8",
+        "name":  "Phone Stand",
+        "departmentId":  "dept-electronics",
+        "photos":  [
+                       "/images/products/electronics-phone-stand.svg",
+                       "/images/products/electronics-phone-stand.svg",
+                       "/images/products/electronics-phone-stand.svg",
+                       "/images/products/electronics-phone-stand.svg"
+                   ],
+        "thumbnail":  null
+    }
+]

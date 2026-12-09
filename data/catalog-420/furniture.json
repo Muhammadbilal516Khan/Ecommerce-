@@ -1,0 +1,307 @@
+{
+  "departmentId": "dept-furniture",
+  "categorySlug": "furniture",
+  "categoryName": "Furniture",
+  "products": [
+    {
+      "name": "Sofa Set",
+      "productSlug": "sofa-set",
+      "categoryId": "cat-chairs",
+      "brand": "HavenCraft",
+      "price": 125000,
+      "stock": 5,
+      "unit": "pack",
+      "description": "Modern 5-seater upholstered linen-fabric living room sofa set with solid wood legs."
+    },
+    {
+      "name": "Single Sofa",
+      "productSlug": "single-sofa",
+      "categoryId": "cat-chairs",
+      "brand": "HavenCraft",
+      "price": 32500,
+      "stock": 10,
+      "unit": "piece",
+      "description": "Plush tufted accent single-seater armchair sofa crafted for living rooms and lounges."
+    },
+    {
+      "name": "Office Chair",
+      "productSlug": "office-chair",
+      "categoryId": "cat-chairs",
+      "brand": "HavenCraft",
+      "price": 18500,
+      "stock": 18,
+      "unit": "piece",
+      "description": "Ergonomic breathable mesh swivel office chair with lumbar support and adjustable height."
+    },
+    {
+      "name": "Gaming Chair",
+      "productSlug": "gaming-chair",
+      "categoryId": "cat-chairs",
+      "brand": "HavenCraft",
+      "price": 29500,
+      "stock": 14,
+      "unit": "piece",
+      "description": "High-back reclining PU leather gaming chair with memory-foam neck and lumbar pillows."
+    },
+    {
+      "name": "Dining Table",
+      "productSlug": "dining-table",
+      "categoryId": "cat-tables",
+      "brand": "HavenCraft",
+      "price": 54000,
+      "stock": 7,
+      "unit": "piece",
+      "description": "6-seater solid sheesham-finish rectangular dining table with smooth chamfered edges."
+    },
+    {
+      "name": "Dining Chair",
+      "productSlug": "dining-chair",
+      "categoryId": "cat-chairs",
+      "brand": "HavenCraft",
+      "price": 8900,
+      "stock": 24,
+      "unit": "piece",
+      "description": "Mid-century modern wooden dining chair with cushioned ergonomic fabric seat."
+    },
+    {
+      "name": "Coffee Table",
+      "productSlug": "coffee-table",
+      "categoryId": "cat-tables",
+      "brand": "HavenCraft",
+      "price": 16500,
+      "stock": 14,
+      "unit": "piece",
+      "description": "Minimalist oak-finish living room coffee table with lower magazine storage shelf."
+    },
+    {
+      "name": "Center Table",
+      "productSlug": "center-table",
+      "categoryId": "cat-tables",
+      "brand": "HavenCraft",
+      "price": 19500,
+      "stock": 12,
+      "unit": "piece",
+      "description": "Modern tempered-glass and matte-black metal frame rectangular lounge center table."
+    },
+    {
+      "name": "TV Stand",
+      "productSlug": "tv-stand",
+      "categoryId": "cat-shelves-storage",
+      "brand": "HavenCraft",
+      "price": 21500,
+      "stock": 14,
+      "unit": "piece",
+      "description": "Sleek media TV stand supporting up to 65-inch TVs with open console shelves and cable cutout."
+    },
+    {
+      "name": "TV Cabinet",
+      "productSlug": "tv-cabinet",
+      "categoryId": "cat-shelves-storage",
+      "brand": "HavenCraft",
+      "price": 28500,
+      "stock": 10,
+      "unit": "piece",
+      "description": "Closed-door wooden entertainment TV cabinet with soft-close hinges and storage drawers."
+    },
+    {
+      "name": "Computer Desk",
+      "productSlug": "computer-desk",
+      "categoryId": "cat-tables",
+      "brand": "HavenCraft",
+      "price": 17500,
+      "stock": 16,
+      "unit": "piece",
+      "description": "Sturdy steel-frame computer workstation desk with wide scratch-resistant oak tabletop."
+    },
+    {
+      "name": "Study Table",
+      "productSlug": "study-table",
+      "categoryId": "cat-tables",
+      "brand": "HavenCraft",
+      "price": 14500,
+      "stock": 18,
+      "unit": "piece",
+      "description": "Compact student study table featuring built-in side bookshelves and smooth keyboard drawer."
+    },
+    {
+      "name": "Office Desk",
+      "productSlug": "office-desk",
+      "categoryId": "cat-tables",
+      "brand": "HavenCraft",
+      "price": 26500,
+      "stock": 12,
+      "unit": "piece",
+      "description": "Executive home-office desk with lockable 3-drawer pedestal and cable grommet."
+    },
+    {
+      "name": "Bookshelf",
+      "productSlug": "bookshelf",
+      "categoryId": "cat-shelves-storage",
+      "brand": "HavenCraft",
+      "price": 13500,
+      "stock": 20,
+      "unit": "piece",
+      "description": "5-tier industrial wood-and-steel standing bookshelf for books, decor, and storage bins."
+    },
+    {
+      "name": "Shoe Rack",
+      "productSlug": "shoe-rack",
+      "categoryId": "cat-shelves-storage",
+      "brand": "HavenCraft",
+      "price": 6450,
+      "stock": 28,
+      "unit": "piece",
+      "description": "4-tier entryway wooden and metal shoe rack organizer holding up to 16 pairs neatly."
+    },
+    {
+      "name": "Wardrobe",
+      "productSlug": "wardrobe",
+      "categoryId": "cat-shelves-storage",
+      "brand": "HavenCraft",
+      "price": 58000,
+      "stock": 6,
+      "unit": "piece",
+      "description": "3-door laminated bedroom wardrobe with full-length hanging rail, shelves, and mirror panel."
+    },
+    {
+      "name": "Bed Frame",
+      "productSlug": "bed-frame",
+      "categoryId": "cat-shelves-storage",
+      "brand": "HavenCraft",
+      "price": 38500,
+      "stock": 10,
+      "unit": "piece",
+      "description": "Minimalist slatted solid-wood platform bed frame with sturdy center support beams."
+    },
+    {
+      "name": "King Size Bed",
+      "productSlug": "king-size-bed",
+      "categoryId": "cat-shelves-storage",
+      "brand": "HavenCraft",
+      "price": 72000,
+      "stock": 6,
+      "unit": "piece",
+      "description": "Upholstered velvet-headboard king-size bedroom frame with reinforced wooden slats."
+    },
+    {
+      "name": "Queen Size Bed",
+      "productSlug": "queen-size-bed",
+      "categoryId": "cat-shelves-storage",
+      "brand": "HavenCraft",
+      "price": 59000,
+      "stock": 8,
+      "unit": "piece",
+      "description": "Classic walnut-finish queen-size bed frame with clean paneled headboard."
+    },
+    {
+      "name": "Bedside Table",
+      "productSlug": "bedside-table",
+      "categoryId": "cat-tables",
+      "brand": "HavenCraft",
+      "price": 8950,
+      "stock": 22,
+      "unit": "piece",
+      "description": "2-drawer modern nightstand bedside table with smooth metal runners and oak finish."
+    },
+    {
+      "name": "Dressing Table",
+      "productSlug": "dressing-table",
+      "categoryId": "cat-tables",
+      "brand": "HavenCraft",
+      "price": 27500,
+      "stock": 10,
+      "unit": "piece",
+      "description": "Bedroom vanity dressing table with large mirror, organizer drawers, and cushioned stool."
+    },
+    {
+      "name": "Chest of Drawers",
+      "productSlug": "chest-of-drawers",
+      "categoryId": "cat-shelves-storage",
+      "brand": "HavenCraft",
+      "price": 24500,
+      "stock": 12,
+      "unit": "piece",
+      "description": "4-drawer tall bedroom chest of drawers offering generous folded-clothing storage."
+    },
+    {
+      "name": "Storage Cabinet",
+      "productSlug": "storage-cabinet",
+      "categoryId": "cat-shelves-storage",
+      "brand": "HavenCraft",
+      "price": 19500,
+      "stock": 14,
+      "unit": "piece",
+      "description": "Multi-purpose 2-door hallway and living room storage cabinet with adjustable inner shelves."
+    },
+    {
+      "name": "Kitchen Cabinet",
+      "productSlug": "kitchen-cabinet",
+      "categoryId": "cat-shelves-storage",
+      "brand": "HavenCraft",
+      "price": 22500,
+      "stock": 11,
+      "unit": "piece",
+      "description": "Freestanding kitchen pantry utility cabinet with microwave shelf and closed lower doors."
+    },
+    {
+      "name": "Folding Chair",
+      "productSlug": "folding-chair",
+      "categoryId": "cat-chairs",
+      "brand": "HavenCraft",
+      "price": 3450,
+      "stock": 36,
+      "unit": "piece",
+      "description": "Heavy-duty steel-frame padded portable folding chair for guests and events."
+    },
+    {
+      "name": "Folding Table",
+      "productSlug": "folding-table",
+      "categoryId": "cat-tables",
+      "brand": "HavenCraft",
+      "price": 6950,
+      "stock": 24,
+      "unit": "piece",
+      "description": "4-ft blow-molded HDPE portable folding utility table with carry handle and locking legs."
+    },
+    {
+      "name": "Outdoor Furniture Set",
+      "productSlug": "outdoor-furniture-set",
+      "categoryId": "cat-chairs",
+      "brand": "HavenCraft",
+      "price": 48500,
+      "stock": 7,
+      "unit": "pack",
+      "description": "Weather-resistant 3-piece woven rattan patio bistro table and 2 cushioned chairs set."
+    },
+    {
+      "name": "Recliner Chair",
+      "productSlug": "recliner-chair",
+      "categoryId": "cat-chairs",
+      "brand": "HavenCraft",
+      "price": 44500,
+      "stock": 8,
+      "unit": "piece",
+      "description": "Plush manual-pull lounge recliner armchair with padded footrest and soft suede upholstery."
+    },
+    {
+      "name": "Kids Study Desk",
+      "productSlug": "kids-study-desk",
+      "categoryId": "cat-tables",
+      "brand": "HavenCraft",
+      "price": 12500,
+      "stock": 16,
+      "unit": "piece",
+      "description": "Height-adjustable ergonomic kids study desk and chair set with tiltable reading surface."
+    },
+    {
+      "name": "Wall Shelf",
+      "productSlug": "wall-shelf",
+      "categoryId": "cat-shelves-storage",
+      "brand": "HavenCraft",
+      "price": 3250,
+      "stock": 34,
+      "unit": "pack",
+      "description": "Set of 3 minimalist floating wooden wall shelves with concealed mounting brackets."
+    }
+  ]
+}

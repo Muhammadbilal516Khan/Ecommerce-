@@ -1,0 +1,307 @@
+{
+  "departmentId": "dept-bags",
+  "categorySlug": "bags-luggage",
+  "categoryName": "Bags & Luggage",
+  "products": [
+    {
+      "name": "School Backpack",
+      "productSlug": "school-backpack",
+      "categoryId": "cat-school-bags",
+      "brand": "NomadGear",
+      "price": 2750,
+      "stock": 44,
+      "unit": "piece",
+      "description": "Durable water-repellent 22L school backpack with dual main compartments and padded back."
+    },
+    {
+      "name": "Laptop Backpack",
+      "productSlug": "laptop-backpack",
+      "categoryId": "cat-school-bags",
+      "brand": "NomadGear",
+      "price": 4250,
+      "stock": 38,
+      "unit": "piece",
+      "description": "Anti-theft 15.6-inch business laptop backpack with external USB charging port and trolley strap."
+    },
+    {
+      "name": "Travel Backpack",
+      "productSlug": "travel-backpack",
+      "categoryId": "cat-suitcases",
+      "brand": "NomadGear",
+      "price": 5650,
+      "stock": 28,
+      "unit": "piece",
+      "description": "40L cabin-approved expandable carry-on travel backpack with clamshell packing layout."
+    },
+    {
+      "name": "College Bag",
+      "productSlug": "college-bag",
+      "categoryId": "cat-school-bags",
+      "brand": "NomadGear",
+      "price": 2950,
+      "stock": 42,
+      "unit": "piece",
+      "description": "Minimalist canvas everyday university backpack with padded tablet sleeve and front organizer."
+    },
+    {
+      "name": "Ladies Handbag",
+      "productSlug": "ladies-handbag",
+      "categoryId": "cat-handbags",
+      "brand": "NomadGear",
+      "price": 4450,
+      "stock": 34,
+      "unit": "piece",
+      "description": "Structured faux-leather top-handle ladies handbag with gold-tone hardware and zip dividers."
+    },
+    {
+      "name": "Shoulder Bag",
+      "productSlug": "shoulder-bag",
+      "categoryId": "cat-handbags",
+      "brand": "NomadGear",
+      "price": 3250,
+      "stock": 36,
+      "unit": "piece",
+      "description": "Chic everyday pebbled-leather shoulder bag with roomy interior and magnetic snap closure."
+    },
+    {
+      "name": "Crossbody Bag",
+      "productSlug": "crossbody-bag",
+      "categoryId": "cat-handbags",
+      "brand": "NomadGear",
+      "price": 2650,
+      "stock": 42,
+      "unit": "piece",
+      "description": "Compact hands-free crossbody bag with adjustable strap and quick-access exterior zip pocket."
+    },
+    {
+      "name": "Messenger Bag",
+      "productSlug": "messenger-bag",
+      "categoryId": "cat-school-bags",
+      "brand": "NomadGear",
+      "price": 3850,
+      "stock": 30,
+      "unit": "piece",
+      "description": "Vintage-style waxed canvas and leather flap messenger satchel fitting 14-inch laptops."
+    },
+    {
+      "name": "Tote Bag",
+      "productSlug": "tote-bag",
+      "categoryId": "cat-handbags",
+      "brand": "NomadGear",
+      "price": 2150,
+      "stock": 48,
+      "unit": "piece",
+      "description": "Spacious structured everyday work and shopping tote bag with reinforced shoulder straps."
+    },
+    {
+      "name": "Duffel Bag",
+      "productSlug": "duffel-bag",
+      "categoryId": "cat-suitcases",
+      "brand": "NomadGear",
+      "price": 3950,
+      "stock": 32,
+      "unit": "piece",
+      "description": "45L weekender travel duffel bag with detachable padded shoulder strap and bottom studs."
+    },
+    {
+      "name": "Gym Bag",
+      "productSlug": "gym-bag",
+      "categoryId": "cat-suitcases",
+      "brand": "NomadGear",
+      "price": 2750,
+      "stock": 40,
+      "unit": "piece",
+      "description": "Lightweight gym duffel with wet-dry separation pocket and dedicated sneaker tunnel."
+    },
+    {
+      "name": "Sports Bag",
+      "productSlug": "sports-bag",
+      "categoryId": "cat-suitcases",
+      "brand": "NomadGear",
+      "price": 3150,
+      "stock": 35,
+      "unit": "piece",
+      "description": "Rugged multi-pocket team sports gear bag made from tear-resistant ripstop polyester."
+    },
+    {
+      "name": "Travel Suitcase",
+      "productSlug": "travel-suitcase",
+      "categoryId": "cat-suitcases",
+      "brand": "NomadGear",
+      "price": 14500,
+      "stock": 16,
+      "unit": "piece",
+      "description": "24-inch scratch-resistant ABS+PC hard-shell spinner suitcase with TSA combination lock."
+    },
+    {
+      "name": "Cabin Luggage",
+      "productSlug": "cabin-luggage",
+      "categoryId": "cat-suitcases",
+      "brand": "NomadGear",
+      "price": 11500,
+      "stock": 20,
+      "unit": "piece",
+      "description": "20-inch overhead-bin carry-on spinner luggage with 360° silent dual wheels."
+    },
+    {
+      "name": "Large Travel Luggage",
+      "productSlug": "large-travel-luggage",
+      "categoryId": "cat-suitcases",
+      "brand": "NomadGear",
+      "price": 18500,
+      "stock": 12,
+      "unit": "piece",
+      "description": "28-inch expandable check-in hard-shell family travel suitcase with telescopic aluminum handle."
+    },
+    {
+      "name": "Luggage Set",
+      "productSlug": "luggage-set",
+      "categoryId": "cat-suitcases",
+      "brand": "NomadGear",
+      "price": 39500,
+      "stock": 8,
+      "unit": "pack",
+      "description": "3-piece nested hard-shell spinner luggage set (20, 24, and 28-inch) with TSA locks."
+    },
+    {
+      "name": "Laptop Sleeve",
+      "productSlug": "laptop-sleeve",
+      "categoryId": "cat-school-bags",
+      "brand": "NomadGear",
+      "price": 1550,
+      "stock": 50,
+      "unit": "piece",
+      "description": "Water-resistant quilted protective laptop sleeve with front charger pouch."
+    },
+    {
+      "name": "Briefcase",
+      "productSlug": "briefcase",
+      "categoryId": "cat-school-bags",
+      "brand": "NomadGear",
+      "price": 5450,
+      "stock": 22,
+      "unit": "piece",
+      "description": "Executive slim leatherette office briefcase with padded laptop bay and document dividers."
+    },
+    {
+      "name": "Wallet",
+      "productSlug": "wallet",
+      "categoryId": "cat-handbags",
+      "brand": "NomadGear",
+      "price": 1650,
+      "stock": 58,
+      "unit": "piece",
+      "description": "Genuine full-grain leather RFID-blocking bifold wallet with 8 card slots and note divider."
+    },
+    {
+      "name": "Passport Holder",
+      "productSlug": "passport-holder",
+      "categoryId": "cat-suitcases",
+      "brand": "NomadGear",
+      "price": 950,
+      "stock": 62,
+      "unit": "piece",
+      "description": "Slim faux-leather RFID travel passport wallet with boarding pass and SIM card slots."
+    },
+    {
+      "name": "Travel Organizer",
+      "productSlug": "travel-organizer",
+      "categoryId": "cat-suitcases",
+      "brand": "NomadGear",
+      "price": 1750,
+      "stock": 46,
+      "unit": "pack",
+      "description": "6-piece breathable mesh packing cubes and shoe pouch set for tidy suitcase organization."
+    },
+    {
+      "name": "Makeup Bag",
+      "productSlug": "makeup-bag",
+      "categoryId": "cat-handbags",
+      "brand": "NomadGear",
+      "price": 1450,
+      "stock": 48,
+      "unit": "piece",
+      "description": "Wide-open waterproof travel makeup organizer bag with brush slots and wipe-clean lining."
+    },
+    {
+      "name": "Cosmetic Pouch",
+      "productSlug": "cosmetic-pouch",
+      "categoryId": "cat-handbags",
+      "brand": "NomadGear",
+      "price": 890,
+      "stock": 56,
+      "unit": "piece",
+      "description": "Compact quilted zippered cosmetic pouch for daily handbag essentials."
+    },
+    {
+      "name": "Camera Bag",
+      "productSlug": "camera-bag",
+      "categoryId": "cat-suitcases",
+      "brand": "NomadGear",
+      "price": 4650,
+      "stock": 24,
+      "unit": "piece",
+      "description": "Shockproof padded DSLR camera sling bag with customizable Velcro dividers and rain cover."
+    },
+    {
+      "name": "Hiking Backpack",
+      "productSlug": "hiking-backpack",
+      "categoryId": "cat-suitcases",
+      "brand": "NomadGear",
+      "price": 6850,
+      "stock": 20,
+      "unit": "piece",
+      "description": "50L ergonomic trekking rucksack with ventilated back frame, hip belt, and rain cover."
+    },
+    {
+      "name": "Waist Bag",
+      "productSlug": "waist-bag",
+      "categoryId": "cat-handbags",
+      "brand": "NomadGear",
+      "price": 1350,
+      "stock": 52,
+      "unit": "piece",
+      "description": "Water-resistant multi-zip waist fanny pack for travel, running, and daily carry."
+    },
+    {
+      "name": "Sling Bag",
+      "productSlug": "sling-bag",
+      "categoryId": "cat-handbags",
+      "brand": "NomadGear",
+      "price": 2250,
+      "stock": 44,
+      "unit": "piece",
+      "description": "Modern anti-theft chest crossbody sling bag with quick-release buckle and USB pass-through."
+    },
+    {
+      "name": "Kids Backpack",
+      "productSlug": "kids-backpack",
+      "categoryId": "cat-school-bags",
+      "brand": "NomadGear",
+      "price": 1850,
+      "stock": 46,
+      "unit": "piece",
+      "description": "Lightweight cute padded preschool and primary kids backpack with chest clip."
+    },
+    {
+      "name": "Shopping Bag",
+      "productSlug": "shopping-bag",
+      "categoryId": "cat-handbags",
+      "brand": "NomadGear",
+      "price": 490,
+      "stock": 80,
+      "unit": "piece",
+      "description": "Foldable heavy-duty reusable eco-canvas grocery and everyday shopping tote."
+    },
+    {
+      "name": "Luggage Tags",
+      "productSlug": "luggage-tags",
+      "categoryId": "cat-suitcases",
+      "brand": "NomadGear",
+      "price": 450,
+      "stock": 75,
+      "unit": "pack",
+      "description": "Set of 2 durable silicone privacy-flap luggage ID tags with stainless steel loops."
+    }
+  ]
+}

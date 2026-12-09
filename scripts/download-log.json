@@ -1,0 +1,100 @@
+[
+  {
+    "file": "mens-round-neck-tshirt-black.jpg",
+    "id": "3622608",
+    "size": 119554,
+    "need": "man plain black round-neck t-shirt no logo",
+    "status": "downloaded"
+  },
+  {
+    "file": "mens-polo-shirt-navy.jpg",
+    "id": "1300550",
+    "size": 97731,
+    "need": "man wearing navy polo shirt",
+    "status": "downloaded"
+  },
+  {
+    "file": "mens-polo-shirt-maroon.jpg",
+    "id": "2897534",
+    "size": 92839,
+    "need": "man wearing maroon polo shirt",
+    "status": "downloaded"
+  },
+  {
+    "file": "mens-casual-linen-shirt-sky-blue.jpg",
+    "id": "2897533",
+    "size": 111860,
+    "need": "man in sky blue linen casual shirt",
+    "status": "downloaded"
+  },
+  {
+    "file": "mens-formal-dress-shirt-light-blue.jpg",
+    "id": "2897532",
+    "size": 130589,
+    "need": "man in light blue formal dress shirt",
+    "status": "downloaded"
+  },
+  {
+    "file": "mens-lawn-shalwar-kameez-white.jpg",
+    "id": "39299445",
+    "size": 86879,
+    "need": "man in white shalwar kameez full body",
+    "status": "downloaded"
+  },
+  {
+    "file": "mens-lawn-shalwar-kameez-grey.jpg",
+    "id": "30124921",
+    "size": 46047,
+    "need": "man in grey shalwar kameez",
+    "status": "downloaded"
+  },
+  {
+    "file": "mens-embroidered-kurta-cream.jpg",
+    "id": "8285467",
+    "size": 171665,
+    "need": "man in cream embroidered kurta",
+    "status": "downloaded"
+  },
+  {
+    "file": "mens-embroidered-kurta-gold-beige.jpg",
+    "id": "34121563",
+    "size": 144413,
+    "need": "man in gold beige embroidered kurta sherwani",
+    "status": "downloaded"
+  },
+  {
+    "file": "mens-waistcoat-nehru-black.jpg",
+    "id": "8727340",
+    "size": 42766,
+    "need": "man in black Nehru waistcoat no sunglasses",
+    "status": "downloaded"
+  },
+  {
+    "file": "mens-waistcoat-nehru-navy.jpg",
+    "id": "26820703",
+    "size": 79111,
+    "need": "man in navy waistcoat vest formal wear",
+    "status": "downloaded"
+  },
+  {
+    "file": "mens-casual-bomber-jacket-black.jpg",
+    "id": "1183266",
+    "size": 99653,
+    "need": "man wearing black casual bomber jacket",
+    "status": "downloaded"
+  },
+  {
+    "file": "mens-casual-bomber-jacket-olive.jpg",
+    "id": "9266466",
+    "size": 43314,
+    "need": "man in olive green bomber jacket no sunglasses",
+    "status": "downloaded"
+  },
+  {
+    "file": "womens-stitched-shalwar-kameez-cream.jpg",
+    "id": "25184993",
+    "size": 82961,
+    "need": "woman in cream stitched shalwar kameez",
+    "status": "downloaded"
+  }
+]

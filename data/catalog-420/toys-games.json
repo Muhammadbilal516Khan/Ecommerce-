@@ -1,0 +1,307 @@
+{
+  "departmentId": "dept-toys",
+  "categorySlug": "toys-games",
+  "categoryName": "Toys & Games",
+  "products": [
+    {
+      "name": "Remote Control Car",
+      "productSlug": "remote-control-car",
+      "categoryId": "cat-kids-toys",
+      "brand": "PlaySpark",
+      "price": 3450,
+      "stock": 34,
+      "unit": "piece",
+      "description": "High-speed 2.4GHz rechargeable RC stunt racing car with all-terrain rubber tires."
+    },
+    {
+      "name": "Building Blocks",
+      "productSlug": "building-blocks",
+      "categoryId": "cat-kids-toys",
+      "brand": "PlaySpark",
+      "price": 1850,
+      "stock": 45,
+      "unit": "pack",
+      "description": "60-piece colorful smooth wooden and ABS creative building blocks with storage tub."
+    },
+    {
+      "name": "Lego Style Building Set",
+      "productSlug": "lego-style-building-set",
+      "categoryId": "cat-kids-toys",
+      "brand": "PlaySpark",
+      "price": 2650,
+      "stock": 38,
+      "unit": "pack",
+      "description": "500-piece interlocking classic creative brick building set for imaginative STEM play."
+    },
+    {
+      "name": "Toy Train",
+      "productSlug": "toy-train",
+      "categoryId": "cat-kids-toys",
+      "brand": "PlaySpark",
+      "price": 2950,
+      "stock": 30,
+      "unit": "pack",
+      "description": "Battery-operated classic locomotive toy train set with curved tracks, lights, and sound."
+    },
+    {
+      "name": "Toy Truck",
+      "productSlug": "toy-truck",
+      "categoryId": "cat-kids-toys",
+      "brand": "PlaySpark",
+      "price": 1650,
+      "stock": 42,
+      "unit": "piece",
+      "description": "Heavy-duty friction-powered construction dump toy truck with movable tipping bed."
+    },
+    {
+      "name": "Doll House",
+      "productSlug": "doll-house",
+      "categoryId": "cat-kids-toys",
+      "brand": "PlaySpark",
+      "price": 7850,
+      "stock": 16,
+      "unit": "piece",
+      "description": "Multi-story wooden miniature doll house with detailed room furniture accessories."
+    },
+    {
+      "name": "Fashion Doll",
+      "productSlug": "fashion-doll",
+      "categoryId": "cat-kids-toys",
+      "brand": "PlaySpark",
+      "price": 1550,
+      "stock": 46,
+      "unit": "piece",
+      "description": "Posable fashion doll with stylish removable outfit, brushable hair, and mini accessories."
+    },
+    {
+      "name": "Teddy Bear",
+      "productSlug": "teddy-bear",
+      "categoryId": "cat-kids-toys",
+      "brand": "PlaySpark",
+      "price": 1950,
+      "stock": 40,
+      "unit": "piece",
+      "description": "Super-soft huggable plush classic brown teddy bear with stitched safety eyes."
+    },
+    {
+      "name": "Stuffed Animal",
+      "productSlug": "stuffed-animal",
+      "categoryId": "cat-kids-toys",
+      "brand": "PlaySpark",
+      "price": 1450,
+      "stock": 44,
+      "unit": "piece",
+      "description": "Cuddly hypoallergenic plush animal companion crafted from velvety soft fabric."
+    },
+    {
+      "name": "Puzzle Board",
+      "productSlug": "puzzle-board",
+      "categoryId": "cat-board-games",
+      "brand": "PlaySpark",
+      "price": 950,
+      "stock": 52,
+      "unit": "piece",
+      "description": "Montessori wooden shape, alphabet, and animal peg learning puzzle board for toddlers."
+    },
+    {
+      "name": "Rubik's Cube",
+      "productSlug": "rubiks-cube",
+      "categoryId": "cat-board-games",
+      "brand": "PlaySpark",
+      "price": 650,
+      "stock": 65,
+      "unit": "piece",
+      "description": "Smooth-turning stickerless 3x3 speed cube puzzle engineered for fast corner cutting."
+    },
+    {
+      "name": "Chess Set",
+      "productSlug": "chess-set",
+      "categoryId": "cat-board-games",
+      "brand": "PlaySpark",
+      "price": 2450,
+      "stock": 32,
+      "unit": "piece",
+      "description": "Folding magnetic wooden tournament chess set with felted carved Staunton pieces."
+    },
+    {
+      "name": "Ludo Board Game",
+      "productSlug": "ludo-board-game",
+      "categoryId": "cat-board-games",
+      "brand": "PlaySpark",
+      "price": 890,
+      "stock": 58,
+      "unit": "piece",
+      "description": "Classic family Ludo board game with durable laminated board, dice, and colored tokens."
+    },
+    {
+      "name": "Monopoly Board Game",
+      "productSlug": "monopoly-board-game",
+      "categoryId": "cat-board-games",
+      "brand": "PlaySpark",
+      "price": 2250,
+      "stock": 35,
+      "unit": "piece",
+      "description": "Classic property-trading strategy family board game for 2 to 6 players."
+    },
+    {
+      "name": "Playing Cards",
+      "productSlug": "playing-cards",
+      "categoryId": "cat-board-games",
+      "brand": "PlaySpark",
+      "price": 390,
+      "stock": 85,
+      "unit": "pack",
+      "description": "Waterproof smooth-shuffle plastic-coated standard 54-card deck."
+    },
+    {
+      "name": "Jigsaw Puzzle",
+      "productSlug": "jigsaw-puzzle",
+      "categoryId": "cat-board-games",
+      "brand": "PlaySpark",
+      "price": 1250,
+      "stock": 44,
+      "unit": "pack",
+      "description": "500-piece precision-cut vibrant scenic cardboard jigsaw puzzle for kids and adults."
+    },
+    {
+      "name": "Kids Drawing Board",
+      "productSlug": "kids-drawing-board",
+      "categoryId": "cat-kids-toys",
+      "brand": "PlaySpark",
+      "price": 1350,
+      "stock": 46,
+      "unit": "piece",
+      "description": "Reusable 10-inch LCD erasable magnetic doodle and writing tablet for kids."
+    },
+    {
+      "name": "Toy Kitchen Set",
+      "productSlug": "toy-kitchen-set",
+      "categoryId": "cat-kids-toys",
+      "brand": "PlaySpark",
+      "price": 4650,
+      "stock": 22,
+      "unit": "pack",
+      "description": "Interactive pretend-play kids kitchen set with stove lights, pots, utensils, and play food."
+    },
+    {
+      "name": "Toy Doctor Kit",
+      "productSlug": "toy-doctor-kit",
+      "categoryId": "cat-kids-toys",
+      "brand": "PlaySpark",
+      "price": 1650,
+      "stock": 38,
+      "unit": "pack",
+      "description": "18-piece pretend medical doctor playset with toy stethoscope, thermometer, and carry case."
+    },
+    {
+      "name": "Toy Tool Set",
+      "productSlug": "toy-tool-set",
+      "categoryId": "cat-kids-toys",
+      "brand": "PlaySpark",
+      "price": 1890,
+      "stock": 36,
+      "unit": "pack",
+      "description": "Kids workshop pretend tool box with safe plastic hammer, wrench, bolts, and toy drill."
+    },
+    {
+      "name": "Water Gun Toy",
+      "productSlug": "water-gun-toy",
+      "categoryId": "cat-outdoor-toys",
+      "brand": "PlaySpark",
+      "price": 1150,
+      "stock": 48,
+      "unit": "piece",
+      "description": "High-capacity pump-action summer water blaster squirt gun for outdoor fun."
+    },
+    {
+      "name": "Bubble Machine",
+      "productSlug": "bubble-machine",
+      "categoryId": "cat-outdoor-toys",
+      "brand": "PlaySpark",
+      "price": 1750,
+      "stock": 38,
+      "unit": "piece",
+      "description": "Automatic battery-powered bubble blower machine producing hundreds of bubbles per minute."
+    },
+    {
+      "name": "Kids Bicycle",
+      "productSlug": "kids-bicycle",
+      "categoryId": "cat-outdoor-toys",
+      "brand": "PlaySpark",
+      "price": 16500,
+      "stock": 12,
+      "unit": "piece",
+      "description": "16-inch steel-frame kids bicycle with removable training wheels, basket, and chain guard."
+    },
+    {
+      "name": "Kids Scooter",
+      "productSlug": "kids-scooter",
+      "categoryId": "cat-outdoor-toys",
+      "brand": "PlaySpark",
+      "price": 5400,
+      "stock": 22,
+      "unit": "piece",
+      "description": "3-wheel lean-to-steer foldable kids kick scooter with LED light-up PU wheels."
+    },
+    {
+      "name": "Toy Robot",
+      "productSlug": "toy-robot",
+      "categoryId": "cat-kids-toys",
+      "brand": "PlaySpark",
+      "price": 3250,
+      "stock": 28,
+      "unit": "piece",
+      "description": "Interactive walking and dancing smart toy robot with LED eyes and music modes."
+    },
+    {
+      "name": "Musical Toy",
+      "productSlug": "musical-toy",
+      "categoryId": "cat-kids-toys",
+      "brand": "PlaySpark",
+      "price": 1950,
+      "stock": 36,
+      "unit": "piece",
+      "description": "Colorful kids mini electronic piano xylophone musical learning toy with demo melodies."
+    },
+    {
+      "name": "Finger Painting Set",
+      "productSlug": "finger-painting-set",
+      "categoryId": "cat-kids-toys",
+      "brand": "PlaySpark",
+      "price": 990,
+      "stock": 50,
+      "unit": "pack",
+      "description": "Washable non-toxic 12-color kids finger paint set with sponge stamps and activity pad."
+    },
+    {
+      "name": "Kids Play Tent",
+      "productSlug": "kids-play-tent",
+      "categoryId": "cat-outdoor-toys",
+      "brand": "PlaySpark",
+      "price": 3650,
+      "stock": 24,
+      "unit": "piece",
+      "description": "Pop-up breathable indoor and outdoor kids playhouse tent with carry bag."
+    },
+    {
+      "name": "Science Experiment Kit",
+      "productSlug": "science-experiment-kit",
+      "categoryId": "cat-board-games",
+      "brand": "PlaySpark",
+      "price": 2450,
+      "stock": 30,
+      "unit": "pack",
+      "description": "Hands-on STEM chemistry and physics discovery kit with 25 safe guided experiments."
+    },
+    {
+      "name": "Outdoor Play Set",
+      "productSlug": "outdoor-play-set",
+      "categoryId": "cat-outdoor-toys",
+      "brand": "PlaySpark",
+      "price": 2850,
+      "stock": 26,
+      "unit": "pack",
+      "description": "Backyard outdoor kids activity bundle with ring toss, scoop ball, and soft frisbee."
+    }
+  ]
+}

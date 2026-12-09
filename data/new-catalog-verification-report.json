@@ -1,0 +1,2293 @@
+{
+  "completedAt": "2026-12-03T11:01:57.486Z",
+  "newDepartments": [
+    {
+      "id": "dept-beauty",
+      "name": "Beauty & Personal Care",
+      "products": 40,
+      "subcategories": 4
+    },
+    {
+      "id": "dept-baby-kids",
+      "name": "Baby & Kids",
+      "products": 40,
+      "subcategories": 4
+    },
+    {
+      "id": "dept-sports-fitness",
+      "name": "Sports & Fitness",
+      "products": 40,
+      "subcategories": 3
+    },
+    {
+      "id": "dept-books-stationery",
+      "name": "Books & Stationery",
+      "products": 40,
+      "subcategories": 4
+    },
+    {
+      "id": "dept-toys-games",
+      "name": "Toys & Games",
+      "products": 40,
+      "subcategories": 4
+    },
+    {
+      "id": "dept-automotive",
+      "name": "Automotive Accessories",
+      "products": 40,
+      "subcategories": 3
+    },
+    {
+      "id": "dept-pets",
+      "name": "Pet Supplies",
+      "products": 40,
+      "subcategories": 4
+    },
+    {
+      "id": "dept-jewelry",
+      "name": "Jewelry & Accessories",
+      "products": 40,
+      "subcategories": 4
+    },
+    {
+      "id": "dept-office",
+      "name": "Office Supplies",
+      "products": 40,
+      "subcategories": 4
+    },
+    {
+      "id": "dept-travel",
+      "name": "Travel & Luggage",
+      "products": 40,
+      "subcategories": 3
+    }
+  ],
+  "totalNewProducts": 400,
+  "productsMissingImages": 400,
+  "imageAssignmentsUnverified": 400,
+  "missingImages": [
+    {
+      "productId": "np-travel-luggage-001",
+      "productName": "Hard Shell Suitcase 24 inch TSA Lock",
+      "categoryId": "cat-trv-suitcases"
+    },
+    {
+      "productId": "np-office-supplies-001",
+      "productName": "Bamboo Desk Organizer with Drawer",
+      "categoryId": "cat-off-organizers"
+    },
+    {
+      "productId": "np-jewelry-accessories-001",
+      "productName": "Gold Plated Kundan Bridal Necklace Set",
+      "categoryId": "cat-jwl-necklaces"
+    },
+    {
+      "productId": "np-pet-supplies-001",
+      "productName": "Adult Dog Food Chicken 20kg",
+      "categoryId": "cat-pet-dog"
+    },
+    {
+      "productId": "np-automotive-accessories-001",
+      "productName": "Magnetic Phone Mount Dashboard 360",
+      "categoryId": "cat-auto-interior"
+    },
+    {
+      "productId": "np-toys-games-001",
+      "productName": "Wooden Alphabet & Number Puzzle Board",
+      "categoryId": "cat-toy-learning"
+    },
+    {
+      "productId": "np-books-stationery-001",
+      "productName": "Urdu Short Stories Anthology (Hijv)",
+      "categoryId": "cat-bks-books"
+    },
+    {
+      "productId": "np-sports-fitness-001",
+      "productName": "Rubber Bumper Plate 10kg Pair",
+      "categoryId": "cat-spt-fitness"
+    },
+    {
+      "productId": "np-baby-kids-001",
+      "productName": "Organic Cotton Onesie Pack of 3",
+      "categoryId": "cat-bby-clothing"
+    },
+    {
+      "productId": "np-beauty-personal-care-001",
+      "productName": "Vitamin C Brightening Serum 30ml",
+      "categoryId": "cat-bty-skincare"
+    },
+    {
+      "productId": "np-travel-luggage-002",
+      "productName": "Large Check-in Trolley 28 inch Expandable",
+      "categoryId": "cat-trv-suitcases"
+    },
+    {
+      "productId": "np-office-supplies-002",
+      "productName": "Mesh Desk File Sorter 5 Tier",
+      "categoryId": "cat-off-organizers"
+    },
+    {
+      "productId": "np-jewelry-accessories-002",
+      "productName": "Oxidised Silver Charm Choker",
+      "categoryId": "cat-jwl-necklaces"
+    },
+    {
+      "productId": "np-pet-supplies-002",
+      "productName": "Puppy Dog Food Starter 3kg",
+      "categoryId": "cat-pet-dog"
+    },
+    {
+      "productId": "np-automotive-accessories-002",
+      "productName": "Car Seat Cushion Memory Foam Gel",
+      "categoryId": "cat-auto-interior"
+    },
+    {
+      "productId": "np-toys-games-002",
+      "productName": "Magnetic Tiles Building Set 100 Pieces",
+      "categoryId": "cat-toy-learning"
+    },
+    {
+      "productId": "np-books-stationery-002",
+      "productName": "The Broken Moons English Novel",
+      "categoryId": "cat-bks-books"
+    },
+    {
+      "productId": "np-sports-fitness-002",
+      "productName": "Cast Iron Kettlebell 12kg",
+      "categoryId": "cat-spt-fitness"
+    },
+    {
+      "productId": "np-baby-kids-002",
+      "productName": "Baby Romper Bear Hood",
+      "categoryId": "cat-bby-clothing"
+    },
+    {
+      "productId": "np-beauty-personal-care-002",
+      "productName": "Hyaluronic Acid Hydrating Serum",
+      "categoryId": "cat-bty-skincare"
+    },
+    {
+      "productId": "np-travel-luggage-003",
+      "productName": "Cabin Trolley 20 inch Carry-On",
+      "categoryId": "cat-trv-suitcases"
+    },
+    {
+      "productId": "np-office-supplies-003",
+      "productName": "Rotating Pen Holder 360 with 4 Cups",
+      "categoryId": "cat-off-organizers"
+    },
+    {
+      "productId": "np-jewelry-accessories-003",
+      "productName": "Pearl Strand Necklace AA Grade",
+      "categoryId": "cat-jwl-necklaces"
+    },
+    {
+      "productId": "np-pet-supplies-003",
+      "productName": "Dog Chew Bone Long-Lasting Flavor",
+      "categoryId": "cat-pet-dog"
+    },
+    {
+      "productId": "np-automotive-accessories-003",
+      "productName": "Leather Seat Cover Set Universal",
+      "categoryId": "cat-auto-interior"
+    },
+    {
+      "productId": "np-toys-games-003",
+      "productName": "Educational Busy Board Toddler Activity",
+      "categoryId": "cat-toy-learning"
+    },
+    {
+      "productId": "np-books-stationery-003",
+      "productName": "Rumi: The Book of Love (Translation)",
+      "categoryId": "cat-bks-books"
+    },
+    {
+      "productId": "np-sports-fitness-003",
+      "productName": "Neoprene Dumbbell Set 2 x 5kg",
+      "categoryId": "cat-spt-fitness"
+    },
+    {
+      "productId": "np-baby-kids-003",
+      "productName": "Kids Cotton T-Shirt Superhero Print",
+      "categoryId": "cat-bby-clothing"
+    },
+    {
+      "productId": "np-beauty-personal-care-003",
+      "productName": "Niacinamide 10% Oil Control Serum",
+      "categoryId": "cat-bty-skincare"
+    },
+    {
+      "productId": "np-travel-luggage-004",
+      "productName": "Soft Side Suitcase Trolley 26 inch",
+      "categoryId": "cat-trv-suitcases"
+    },
+    {
+      "productId": "np-office-supplies-004",
+      "productName": "Monitor Riser Stand with Storage Slot",
+      "categoryId": "cat-off-organizers"
+    },
+    {
+      "productId": "np-jewelry-accessories-004",
+      "productName": "Layered Zircon Pendant Chain 18 inch",
+      "categoryId": "cat-jwl-necklaces"
+    },
+    {
+      "productId": "np-pet-supplies-004",
+      "productName": "Dog Bed Orthopedic Memory Foam XL",
+      "categoryId": "cat-pet-dog"
+    },
+    {
+      "productId": "np-automotive-accessories-004",
+      "productName": "Steering Wheel Cover Leather Stitch",
+      "categoryId": "cat-auto-interior"
+    },
+    {
+      "productId": "np-toys-games-004",
+      "productName": "Sight Words Flash Cards 220 Words",
+      "categoryId": "cat-toy-learning"
+    },
+    {
+      "productId": "np-books-stationery-004",
+      "productName": "Sapiens: A Brief History of Humankind",
+      "categoryId": "cat-bks-books"
+    },
+    {
+      "productId": "np-sports-fitness-004",
+      "productName": "Anti-Burst Yoga Ball 65cm",
+      "categoryId": "cat-spt-fitness"
+    },
+    {
+      "productId": "np-baby-kids-004",
+      "productName": "Girls Frock Floral Party Wear",
+      "categoryId": "cat-bby-clothing"
+    },
+    {
+      "productId": "np-beauty-personal-care-004",
+      "productName": "Aloe Vera Soothing Gel 300ml",
+      "categoryId": "cat-bty-skincare"
+    },
+    {
+      "productId": "np-travel-luggage-005",
+      "productName": "Kids Suitcase Ride-On 18 inch",
+      "categoryId": "cat-trv-suitcases"
+    },
+    {
+      "productId": "np-office-supplies-005",
+      "productName": "Document Box File Carry Handle",
+      "categoryId": "cat-off-organizers"
+    },
+    {
+      "productId": "np-jewelry-accessories-005",
+      "productName": "Arabic Calligraphy Name Pendant Custom",
+      "categoryId": "cat-jwl-necklaces"
+    },
+    {
+      "productId": "np-pet-supplies-005",
+      "productName": "Dog Leash Nylon Heavy Duty 2m",
+      "categoryId": "cat-pet-dog"
+    },
+    {
+      "productId": "np-automotive-accessories-005",
+      "productName": "Car Trunk Organizer Collapsible 4 Comp",
+      "categoryId": "cat-auto-interior"
+    },
+    {
+      "productId": "np-toys-games-005",
+      "productName": "Kids Microscope Starter 100x-400x",
+      "categoryId": "cat-toy-learning"
+    },
+    {
+      "productId": "np-books-stationery-005",
+      "productName": "Atomic Habits (Urdu Translation)",
+      "categoryId": "cat-bks-books"
+    },
+    {
+      "productId": "np-sports-fitness-005",
+      "productName": "Extra Thick Yoga Mat 8mm",
+      "categoryId": "cat-spt-fitness"
+    },
+    {
+      "productId": "np-baby-kids-005",
+      "productName": "Boys Denim Dungaree Set",
+      "categoryId": "cat-bby-clothing"
+    },
+    {
+      "productId": "np-beauty-personal-care-005",
+      "productName": "Gentle Foaming Facial Cleanser",
+      "categoryId": "cat-bty-skincare"
+    },
+    {
+      "productId": "np-travel-luggage-006",
+      "productName": "Executive Trolley Business 19 inch",
+      "categoryId": "cat-trv-suitcases"
+    },
+    {
+      "productId": "np-office-supplies-006",
+      "productName": "Cable Management Tray Under Desk",
+      "categoryId": "cat-off-organizers"
+    },
+    {
+      "productId": "np-jewelry-accessories-006",
+      "productName": "Evil Eye Blue Bead Necklace",
+      "categoryId": "cat-jwl-necklaces"
+    },
+    {
+      "productId": "np-pet-supplies-006",
+      "productName": "Dog Collar Adjustable with Bell",
+      "categoryId": "cat-pet-dog"
+    },
+    {
+      "productId": "np-automotive-accessories-006",
+      "productName": "Car Backseat Organizer Tablet Pocket",
+      "categoryId": "cat-auto-interior"
+    },
+    {
+      "productId": "np-toys-games-006",
+      "productName": "Wooden Rainbow Stacking Arches",
+      "categoryId": "cat-toy-learning"
+    },
+    {
+      "productId": "np-books-stationery-006",
+      "productName": "Matric Physics Solved Past Papers 10 Years",
+      "categoryId": "cat-bks-books"
+    },
+    {
+      "productId": "np-sports-fitness-006",
+      "productName": "Resistance Bands Set of 5",
+      "categoryId": "cat-spt-fitness"
+    },
+    {
+      "productId": "np-baby-kids-006",
+      "productName": "Thermal Baby Booties Socks Pack of 3",
+      "categoryId": "cat-bby-clothing"
+    },
+    {
+      "productId": "np-beauty-personal-care-006",
+      "productName": "Broad Spectrum SPF 50 Sunscreen",
+      "categoryId": "cat-bty-skincare"
+    },
+    {
+      "productId": "np-travel-luggage-007",
+      "productName": "Wheeled Duffel Trolley 30 inch",
+      "categoryId": "cat-trv-suitcases"
+    },
+    {
+      "productId": "np-office-supplies-007",
+      "productName": "A4 Letter Tray Stackable 3 Pack",
+      "categoryId": "cat-off-organizers"
+    },
+    {
+      "productId": "np-jewelry-accessories-007",
+      "productName": "Gold Plated Chain Adjustable Necklace",
+      "categoryId": "cat-jwl-necklaces"
+    },
+    {
+      "productId": "np-pet-supplies-007",
+      "productName": "Dog Bowl Stainless Anti-Skid 1.5L",
+      "categoryId": "cat-pet-dog"
+    },
+    {
+      "productId": "np-automotive-accessories-007",
+      "productName": "All-Weather Car Floor Mats 5 Piece",
+      "categoryId": "cat-auto-interior"
+    },
+    {
+      "productId": "np-toys-games-007",
+      "productName": "Arabic Letter Blocks with Bag",
+      "categoryId": "cat-toy-learning"
+    },
+    {
+      "productId": "np-books-stationery-007",
+      "productName": "CSS Complete Guide PMS Edition",
+      "categoryId": "cat-bks-books"
+    },
+    {
+      "productId": "np-sports-fitness-007",
+      "productName": "Speed Skipping Rope Ball Bearing",
+      "categoryId": "cat-spt-fitness"
+    },
+    {
+      "productId": "np-baby-kids-007",
+      "productName": "Baby Muslin Swaddle Blankets 2 Pack",
+      "categoryId": "cat-bby-clothing"
+    },
+    {
+      "productId": "np-beauty-personal-care-007",
+      "productName": "Rose Water Facial Toner",
+      "categoryId": "cat-bty-skincare"
+    },
+    {
+      "productId": "np-travel-luggage-008",
+      "productName": "Luggage Set 3-Piece Nesting",
+      "categoryId": "cat-trv-suitcases"
+    },
+    {
+      "productId": "np-office-supplies-008",
+      "productName": "Desk Pad Leather Protector 80x40",
+      "categoryId": "cat-off-organizers"
+    },
+    {
+      "productId": "np-jewelry-accessories-008",
+      "productName": "Mina Kundan Rani Haar Long",
+      "categoryId": "cat-jwl-necklaces"
+    },
+    {
+      "productId": "np-pet-supplies-008",
+      "productName": "Slow Feeder Bowl for Fast Eaters",
+      "categoryId": "cat-pet-dog"
+    },
+    {
+      "productId": "np-automotive-accessories-008",
+      "productName": "Car Sun Shade Windshield Foldable",
+      "categoryId": "cat-auto-interior"
+    },
+    {
+      "productId": "np-toys-games-008",
+      "productName": "Interactive Alphabet Robot Speaker",
+      "categoryId": "cat-toy-learning"
+    },
+    {
+      "productId": "np-books-stationery-008",
+      "productName": "IELTS Preparation Band 7+ Guide",
+      "categoryId": "cat-bks-books"
+    },
+    {
+      "productId": "np-sports-fitness-008",
+      "productName": "Foldable Treadmill Motorized 2HP",
+      "categoryId": "cat-spt-fitness"
+    },
+    {
+      "productId": "np-baby-kids-008",
+      "productName": "Anti-Colic Feeding Bottle 260ml",
+      "categoryId": "cat-bby-feeding"
+    },
+    {
+      "productId": "np-beauty-personal-care-008",
+      "productName": "Retinol 0.3% Night Renewal Cream",
+      "categoryId": "cat-bty-skincare"
+    },
+    {
+      "productId": "np-travel-luggage-009",
+      "productName": "Under-Seat Cabin Bag Wheeled",
+      "categoryId": "cat-trv-suitcases"
+    },
+    {
+      "productId": "np-office-supplies-009",
+      "productName": "Business Card Holder Metal 200 Card",
+      "categoryId": "cat-off-organizers"
+    },
+    {
+      "productId": "np-jewelry-accessories-009",
+      "productName": "Diamond-Cut Tennis Necklace CZ",
+      "categoryId": "cat-jwl-necklaces"
+    },
+    {
+      "productId": "np-pet-supplies-009",
+      "productName": "Dog Toys Rope & Ball Tug Combo",
+      "categoryId": "cat-pet-dog"
+    },
+    {
+      "productId": "np-automotive-accessories-009",
+      "productName": "Car Window Sun Shades 4 Pack Static",
+      "categoryId": "cat-auto-interior"
+    },
+    {
+      "productId": "np-toys-games-009",
+      "productName": "Shape Sorter Cube Wooden",
+      "categoryId": "cat-toy-learning"
+    },
+    {
+      "productId": "np-books-stationery-009",
+      "productName": "Kids Encyclopedia World Knowledge",
+      "categoryId": "cat-bks-books"
+    },
+    {
+      "productId": "np-sports-fitness-009",
+      "productName": "Push Up Bar Rotating Pair",
+      "categoryId": "cat-spt-fitness"
+    },
+    {
+      "productId": "np-baby-kids-009",
+      "productName": "Breast Pump Manual with Bottle",
+      "categoryId": "cat-bby-feeding"
+    },
+    {
+      "productId": "np-beauty-personal-care-009",
+      "productName": "Ubtan Face & Body Scrub",
+      "categoryId": "cat-bty-skincare"
+    },
+    {
+      "productId": "np-travel-luggage-010",
+      "productName": "Aluminum Frame Suitcase 26 inch",
+      "categoryId": "cat-trv-suitcases"
+    },
+    {
+      "productId": "np-office-supplies-010",
+      "productName": "Magazine File Rack Wall Mount",
+      "categoryId": "cat-off-organizers"
+    },
+    {
+      "productId": "np-jewelry-accessories-010",
+      "productName": "Bridal Temple Jewelry Temple Set",
+      "categoryId": "cat-jwl-necklaces"
+    },
+    {
+      "productId": "np-pet-supplies-010",
+      "productName": "Dog Raincoat Reflective Hooded",
+      "categoryId": "cat-pet-dog"
+    },
+    {
+      "productId": "np-automotive-accessories-010",
+      "productName": "Ambient LED Interior Light Kit 4pcs",
+      "categoryId": "cat-auto-interior"
+    },
+    {
+      "productId": "np-toys-games-010",
+      "productName": "Kids Abacus Wooden 10 Rows",
+      "categoryId": "cat-toy-learning"
+    },
+    {
+      "productId": "np-books-stationery-010",
+      "productName": "Quran with Translation and Tafseer (Ahsanul Bayan)",
+      "categoryId": "cat-bks-books"
+    },
+    {
+      "productId": "np-sports-fitness-010",
+      "productName": "Ab Roller Wheel with Knee Mat",
+      "categoryId": "cat-spt-fitness"
+    },
+    {
+      "productId": "np-baby-kids-010",
+      "productName": "Silicone Baby Feeding Spoon Set of 2",
+      "categoryId": "cat-bby-feeding"
+    },
+    {
+      "productId": "np-beauty-personal-care-010",
+      "productName": "Ceramide Barrier Repair Moisturizer",
+      "categoryId": "cat-bty-skincare"
+    },
+    {
+      "productId": "np-travel-luggage-011",
+      "productName": "Spinner Weight-Limit Scale Indicator",
+      "categoryId": "cat-trv-suitcases"
+    },
+    {
+      "productId": "np-office-supplies-011",
+      "productName": "Copy Paper A4 80gsm 500 Sheets",
+      "categoryId": "cat-off-paper"
+    },
+    {
+      "productId": "np-jewelry-accessories-011",
+      "productName": "Gold Plated Jhumka Earrings Bridal",
+      "categoryId": "cat-jwl-earrings"
+    },
+    {
+      "productId": "np-pet-supplies-011",
+      "productName": "Dog Harness No-Pull Front Clip",
+      "categoryId": "cat-pet-dog"
+    },
+    {
+      "productId": "np-automotive-accessories-011",
+      "productName": "Car Neck Rest Pillow Memory Foam Pair",
+      "categoryId": "cat-auto-interior"
+    },
+    {
+      "productId": "np-toys-games-011",
+      "productName": "DIY Solar Robot 6-in-1 Kit",
+      "categoryId": "cat-toy-learning"
+    },
+    {
+      "productId": "np-books-stationery-011",
+      "productName": "Poetry of Allama Iqbal (Kulliyat)",
+      "categoryId": "cat-bks-books"
+    },
+    {
+      "productId": "np-sports-fitness-011",
+      "productName": "Hand Gripper 40kg Adjustable",
+      "categoryId": "cat-spt-fitness"
+    },
+    {
+      "productId": "np-baby-kids-011",
+      "productName": "Stainless Steel Sippy Cup 200ml",
+      "categoryId": "cat-bby-feeding"
+    },
+    {
+      "productId": "np-beauty-personal-care-011",
+      "productName": "Under-Eye Dark Circle Gel",
+      "categoryId": "cat-bty-skincare"
+    },
+    {
+      "productId": "np-travel-luggage-012",
+      "productName": "Kids Upright Case 18 inch Animal Print",
+      "categoryId": "cat-trv-suitcases"
+    },
+    {
+      "productId": "np-office-supplies-012",
+      "productName": "Copy Paper A4 70gsm 500 Sheets",
+      "categoryId": "cat-off-paper"
+    },
+    {
+      "productId": "np-jewelry-accessories-012",
+      "productName": "Pearl Stud Earrings 8mm Classic",
+      "categoryId": "cat-jwl-earrings"
+    },
+    {
+      "productId": "np-pet-supplies-012",
+      "productName": "Dog Treats Training Bites 500g",
+      "categoryId": "cat-pet-dog"
+    },
+    {
+      "productId": "np-automotive-accessories-012",
+      "productName": "Car Seat Gap Filler Leather Set of 2",
+      "categoryId": "cat-auto-interior"
+    },
+    {
+      "productId": "np-toys-games-012",
+      "productName": "Touch & Feel Animal Cloth Book",
+      "categoryId": "cat-toy-learning"
+    },
+    {
+      "productId": "np-books-stationery-012",
+      "productName": "Cookbook: Desi Kitchen 100 Recipes",
+      "categoryId": "cat-bks-books"
+    },
+    {
+      "productId": "np-sports-fitness-012",
+      "productName": "Smart Body Fat Scale Bluetooth",
+      "categoryId": "cat-spt-fitness"
+    },
+    {
+      "productId": "np-baby-kids-012",
+      "productName": "Bamboo Baby Feeding Bowl with Suction",
+      "categoryId": "cat-bby-feeding"
+    },
+    {
+      "productId": "np-beauty-personal-care-012",
+      "productName": "Charcoal Detox Clay Mask",
+      "categoryId": "cat-bty-skincare"
+    },
+    {
+      "productId": "np-travel-luggage-013",
+      "productName": "Travel Backpack 45L Anti-Theft",
+      "categoryId": "cat-trv-bags"
+    },
+    {
+      "productId": "np-office-supplies-013",
+      "productName": "Art Card Sheet A4 250gsm Pack of 50",
+      "categoryId": "cat-off-paper"
+    },
+    {
+      "productId": "np-jewelry-accessories-013",
+      "productName": "Zircon Hoop Earrings Small 15mm",
+      "categoryId": "cat-jwl-earrings"
+    },
+    {
+      "productId": "np-pet-supplies-013",
+      "productName": "Dog Crate Metal Foldable Double Door",
+      "categoryId": "cat-pet-dog"
+    },
+    {
+      "productId": "np-automotive-accessories-013",
+      "productName": "Car Hook Back Seat Hanger 4 Pack",
+      "categoryId": "cat-auto-interior"
+    },
+    {
+      "productId": "np-toys-games-013",
+      "productName": "Balance Stepping Stones 6 Set",
+      "categoryId": "cat-toy-learning"
+    },
+    {
+      "productId": "np-books-stationery-013",
+      "productName": "Business Finance Basics (Local Edition)",
+      "categoryId": "cat-bks-books"
+    },
+    {
+      "productId": "np-sports-fitness-013",
+      "productName": "Weight Lifting Gloves Leather Palm",
+      "categoryId": "cat-spt-fitness"
+    },
+    {
+      "productId": "np-baby-kids-013",
+      "productName": "Baby Food Processor Steamer & Blender",
+      "categoryId": "cat-bby-feeding"
+    },
+    {
+      "productId": "np-beauty-personal-care-013",
+      "productName": "Matte Liquid Lipstick",
+      "categoryId": "cat-bty-makeup"
+    },
+    {
+      "productId": "np-travel-luggage-014",
+      "productName": "Hiking Backpack 60L Internal Frame",
+      "categoryId": "cat-trv-bags"
+    },
+    {
+      "productId": "np-office-supplies-014",
+      "productName": "Colored Paper A4 Pastel 100 Sheets",
+      "categoryId": "cat-off-paper"
+    },
+    {
+      "productId": "np-jewelry-accessories-014",
+      "productName": "Chandbali Oxidised Jhumka",
+      "categoryId": "cat-jwl-earrings"
+    },
+    {
+      "productId": "np-pet-supplies-014",
+      "productName": "Poop Bag Dispenser with 15 Rolls",
+      "categoryId": "cat-pet-dog"
+    },
+    {
+      "productId": "np-automotive-accessories-014",
+      "productName": "Dashboard Anti-Slip Pad Large",
+      "categoryId": "cat-auto-interior"
+    },
+    {
+      "productId": "np-toys-games-014",
+      "productName": "Jigsaw Puzzle 1000 Pieces Karachi Skyline",
+      "categoryId": "cat-toy-games"
+    },
+    {
+      "productId": "np-books-stationery-014",
+      "productName": "Hardcover Journal A5 Dotted 240 Pages",
+      "categoryId": "cat-bks-notebooks"
+    },
+    {
+      "productId": "np-sports-fitness-014",
+      "productName": "Foam Roller High Density 45cm",
+      "categoryId": "cat-spt-fitness"
+    },
+    {
+      "productId": "np-baby-kids-014",
+      "productName": "Nursing Cover Feeding Shawl",
+      "categoryId": "cat-bby-feeding"
+    },
+    {
+      "productId": "np-beauty-personal-care-014",
+      "productName": "Velvet Matte Foundation Stick",
+      "categoryId": "cat-bty-makeup"
+    },
+    {
+      "productId": "np-travel-luggage-015",
+      "productName": "Weekender Duffel Bag 40L Canvas",
+      "categoryId": "cat-trv-bags"
+    },
+    {
+      "productId": "np-office-supplies-015",
+      "productName": "Index File Plastic Button A4",
+      "categoryId": "cat-off-paper"
+    },
+    {
+      "productId": "np-jewelry-accessories-015",
+      "productName": "Feather Drop Dangle Earrings",
+      "categoryId": "cat-jwl-earrings"
+    },
+    {
+      "productId": "np-pet-supplies-015",
+      "productName": "Adult Cat Food Ocean Fish 7kg",
+      "categoryId": "cat-pet-cat"
+    },
+    {
+      "productId": "np-automotive-accessories-015",
+      "productName": "Car Perfume Diffuser Adjustable",
+      "categoryId": "cat-auto-interior"
+    },
+    {
+      "productId": "np-toys-games-015",
+      "productName": "Jigsaw Puzzle 500 Pieces Wildlife of Pakistan",
+      "categoryId": "cat-toy-games"
+    },
+    {
+      "productId": "np-books-stationery-015",
+      "productName": "Premium Notebook Punched 300 Pages",
+      "categoryId": "cat-bks-notebooks"
+    },
+    {
+      "productId": "np-sports-fitness-015",
+      "productName": "Weight Bench Adjustable 5-Position",
+      "categoryId": "cat-spt-fitness"
+    },
+    {
+      "productId": "np-baby-kids-015",
+      "productName": "Bottle Drying Rack & Brush Set",
+      "categoryId": "cat-bby-feeding"
+    },
+    {
+      "productId": "np-beauty-personal-care-015",
+      "productName": "Kajal Deep Black Eyeliner Pencil",
+      "categoryId": "cat-bty-makeup"
+    },
+    {
+      "productId": "np-travel-luggage-016",
+      "productName": "Ladies Travel Handbag Crossbody Leather",
+      "categoryId": "cat-trv-bags"
+    },
+    {
+      "productId": "np-office-supplies-016",
+      "productName": "Box File Hard Cover A4 Foolscap",
+      "categoryId": "cat-off-paper"
+    },
+    {
+      "productId": "np-jewelry-accessories-016",
+      "productName": "Ear Cuff No-P piercing Silver",
+      "categoryId": "cat-jwl-earrings"
+    },
+    {
+      "productId": "np-pet-supplies-016",
+      "productName": "Kitten Food Chicken 1.1kg",
+      "categoryId": "cat-pet-cat"
+    },
+    {
+      "productId": "np-automotive-accessories-016",
+      "productName": "Car Trash Bin Foldable with Lid",
+      "categoryId": "cat-auto-interior"
+    },
+    {
+      "productId": "np-toys-games-016",
+      "productName": "Wooden 3D Puzzle Ferris Wheel Kit",
+      "categoryId": "cat-toy-games"
+    },
+    {
+      "productId": "np-books-stationery-016",
+      "productName": "Spiral Registers Single Line 300 Pages Pack of 3",
+      "categoryId": "cat-bks-notebooks"
+    },
+    {
+      "productId": "np-sports-fitness-016",
+      "productName": "Suspension Trainer Full Kit",
+      "categoryId": "cat-spt-fitness"
+    },
+    {
+      "productId": "np-baby-kids-016",
+      "productName": "Formula Milk Powder Dispenser 3 Tier",
+      "categoryId": "cat-bby-feeding"
+    },
+    {
+      "productId": "np-beauty-personal-care-016",
+      "productName": "Volumizing Mascara Black",
+      "categoryId": "cat-bty-makeup"
+    },
+    {
+      "productId": "np-travel-luggage-017",
+      "productName": "Laptop Business Briefcase 15.6 inch",
+      "categoryId": "cat-trv-bags"
+    },
+    {
+      "productId": "np-office-supplies-017",
+      "productName": "Suspension Files Pack of 10 A4",
+      "categoryId": "cat-off-paper"
+    },
+    {
+      "productId": "np-jewelry-accessories-017",
+      "productName": "Kundan Stud Earrings Packet of 6",
+      "categoryId": "cat-jwl-earrings"
+    },
+    {
+      "productId": "np-pet-supplies-017",
+      "productName": "Cat Litter Clumping Bentonite 10L",
+      "categoryId": "cat-pet-cat"
+    },
+    {
+      "productId": "np-automotive-accessories-017",
+      "productName": "Waterproof Car Body Cover with Mirror Pockets",
+      "categoryId": "cat-auto-interior"
+    },
+    {
+      "productId": "np-toys-games-017",
+      "productName": "Chess Set Tournament Folding Board",
+      "categoryId": "cat-toy-games"
+    },
+    {
+      "productId": "np-books-stationery-017",
+      "productName": "PU Leather Diary 2026 Day Planner",
+      "categoryId": "cat-bks-notebooks"
+    },
+    {
+      "productId": "np-sports-fitness-017",
+      "productName": "Punching Bag Filled 4ft with Chain",
+      "categoryId": "cat-spt-fitness"
+    },
+    {
+      "productId": "np-baby-kids-017",
+      "productName": "Bite Teether Fruit Set of 3",
+      "categoryId": "cat-bby-feeding"
+    },
+    {
+      "productId": "np-beauty-personal-care-017",
+      "productName": "Nude Eyeshadow Palette 12 Shades",
+      "categoryId": "cat-bty-makeup"
+    },
+    {
+      "productId": "np-travel-luggage-018",
+      "productName": "Foldable Travel Duffel 20L Packable",
+      "categoryId": "cat-trv-bags"
+    },
+    {
+      "productId": "np-office-supplies-018",
+      "productName": "Expanding Concertina File 13 Pockets",
+      "categoryId": "cat-off-paper"
+    },
+    {
+      "productId": "np-jewelry-accessories-018",
+      "productName": "Ear Jackets Geometric Climber",
+      "categoryId": "cat-jwl-earrings"
+    },
+    {
+      "productId": "np-pet-supplies-018",
+      "productName": "Cat Litter Box Hooded with Filter",
+      "categoryId": "cat-pet-cat"
+    },
+    {
+      "productId": "np-automotive-accessories-018",
+      "productName": "Microfiber Car Cleaning Cloth 12 Pack",
+      "categoryId": "cat-auto-cleaning"
+    },
+    {
+      "productId": "np-toys-games-018",
+      "productName": "Ludo & Snakes & Ladders 2-in-1 Board",
+      "categoryId": "cat-toy-games"
+    },
+    {
+      "productId": "np-books-stationery-018",
+      "productName": "Sticky Notes Assorted Cubes 5 Pack",
+      "categoryId": "cat-bks-notebooks"
+    },
+    {
+      "productId": "np-sports-fitness-018",
+      "productName": "Boxing Hand Wraps 180 inch Pair",
+      "categoryId": "cat-spt-fitness"
+    },
+    {
+      "productId": "np-baby-kids-018",
+      "productName": "Baby Bottle Sterilizer Electric Steam",
+      "categoryId": "cat-bby-feeding"
+    },
+    {
+      "productId": "np-beauty-personal-care-018",
+      "productName": "Compact Pressed Powder",
+      "categoryId": "cat-bty-makeup"
+    },
+    {
+      "productId": "np-travel-luggage-019",
+      "productName": "Anti-Theft Mini Crossbody Sling",
+      "categoryId": "cat-trv-bags"
+    },
+    {
+      "productId": "np-office-supplies-019",
+      "productName": "Laminating Pouches A4 100 Mic Pack 50",
+      "categoryId": "cat-off-paper"
+    },
+    {
+      "productId": "np-jewelry-accessories-019",
+      "productName": "Bridal Maatha Patti with Jhumka",
+      "categoryId": "cat-jwl-earrings"
+    },
+    {
+      "productId": "np-pet-supplies-019",
+      "productName": "Cat Scratching Post Sisal 60cm",
+      "categoryId": "cat-pet-cat"
+    },
+    {
+      "productId": "np-automotive-accessories-019",
+      "productName": "Car Wash Shampoo Concentrate 1L",
+      "categoryId": "cat-auto-cleaning"
+    },
+    {
+      "productId": "np-toys-games-019",
+      "productName": "Carrom Board Pro 30x30 with Coins",
+      "categoryId": "cat-toy-games"
+    },
+    {
+      "productId": "np-books-stationery-019",
+      "productName": "A4 Dotted Grid Notebook 160 Pages",
+      "categoryId": "cat-bks-notebooks"
+    },
+    {
+      "productId": "np-sports-fitness-019",
+      "productName": "Cricket Bat Kashmir Willow Full Size",
+      "categoryId": "cat-spt-team"
+    },
+    {
+      "productId": "np-baby-kids-019",
+      "productName": "Kids Insulated Lunch Box 3 Compartment",
+      "categoryId": "cat-bby-feeding"
+    },
+    {
+      "productId": "np-beauty-personal-care-019",
+      "productName": "Cream Blush Stick",
+      "categoryId": "cat-bty-makeup"
+    },
+    {
+      "productId": "np-travel-luggage-020",
+      "productName": "Travel Toiletry Bag Hanging Water Resistant",
+      "categoryId": "cat-trv-bags"
+    },
+    {
+      "productId": "np-office-supplies-020",
+      "productName": "Labels A4 Self-Adhesive 65 per Sheet",
+      "categoryId": "cat-off-paper"
+    },
+    {
+      "productId": "np-jewelry-accessories-020",
+      "productName": "Solitaire CZ Ring Pavé Band",
+      "categoryId": "cat-jwl-rings"
+    },
+    {
+      "productId": "np-pet-supplies-020",
+      "productName": "Cat Tree Tower 3 Level",
+      "categoryId": "cat-pet-cat"
+    },
+    {
+      "productId": "np-automotive-accessories-020",
+      "productName": "Car Interior Dashboard Polish Spray",
+      "categoryId": "cat-auto-cleaning"
+    },
+    {
+      "productId": "np-toys-games-020",
+      "productName": "Playing Cards Bridge Size 2 Deck",
+      "categoryId": "cat-toy-games"
+    },
+    {
+      "productId": "np-books-stationery-020",
+      "productName": "Kids Activity Pad Mazes & Puzzles",
+      "categoryId": "cat-bks-notebooks"
+    },
+    {
+      "productId": "np-sports-fitness-020",
+      "productName": "Leather Cricket Ball 4-Piece Match",
+      "categoryId": "cat-spt-team"
+    },
+    {
+      "productId": "np-baby-kids-020",
+      "productName": "Baby High Chair Foldable 3-Position",
+      "categoryId": "cat-bby-feeding"
+    },
+    {
+      "productId": "np-beauty-personal-care-020",
+      "productName": "Precision Brow Pencil",
+      "categoryId": "cat-bty-makeup"
+    },
+    {
+      "productId": "np-travel-luggage-021",
+      "productName": "Gym-Travel Hybrid Bag 30L",
+      "categoryId": "cat-trv-bags"
+    },
+    {
+      "productId": "np-office-supplies-021",
+      "productName": "Calculator 12-Digit Solar Dual Power",
+      "categoryId": "cat-off-machines"
+    },
+    {
+      "productId": "np-jewelry-accessories-021",
+      "productName": "Oxidised Silver Adjustable Ring Trio",
+      "categoryId": "cat-jwl-rings"
+    },
+    {
+      "productId": "np-pet-supplies-021",
+      "productName": "Cat Toy Wand Feather Teaser",
+      "categoryId": "cat-pet-cat"
+    },
+    {
+      "productId": "np-automotive-accessories-021",
+      "productName": "Tyre Shine Foam Spray 650ml",
+      "categoryId": "cat-auto-cleaning"
+    },
+    {
+      "productId": "np-toys-games-021",
+      "productName": "Strategy Board Game Trade Empire",
+      "categoryId": "cat-toy-games"
+    },
+    {
+      "productId": "np-books-stationery-021",
+      "productName": "Silk Thread Bound Guest Book",
+      "categoryId": "cat-bks-notebooks"
+    },
+    {
+      "productId": "np-sports-fitness-021",
+      "productName": "Football Size 5 Match Grade",
+      "categoryId": "cat-spt-team"
+    },
+    {
+      "productId": "np-baby-kids-021",
+      "productName": "Gentle Baby Shampoo Tear-Free 500ml",
+      "categoryId": "cat-bby-care"
+    },
+    {
+      "productId": "np-beauty-personal-care-021",
+      "productName": "Makeup Brush Set 10 Pieces",
+      "categoryId": "cat-bty-makeup"
+    },
+    {
+      "productId": "np-travel-luggage-022",
+      "productName": "Camera Sling Bag Modular Dividers",
+      "categoryId": "cat-trv-bags"
+    },
+    {
+      "productId": "np-office-supplies-022",
+      "productName": "Scientific Calculator 240 Functions",
+      "categoryId": "cat-off-machines"
+    },
+    {
+      "productId": "np-jewelry-accessories-022",
+      "productName": "Kundan Bridal Ring Statement",
+      "categoryId": "cat-jwl-rings"
+    },
+    {
+      "productId": "np-pet-supplies-022",
+      "productName": "Catnip Spray Organic 60ml",
+      "categoryId": "cat-pet-cat"
+    },
+    {
+      "productId": "np-automotive-accessories-022",
+      "productName": "Glass Cleaner Streak-Free Ammonia Free",
+      "categoryId": "cat-auto-cleaning"
+    },
+    {
+      "productId": "np-toys-games-022",
+      "productName": "Card Game Family Quiz Battle",
+      "categoryId": "cat-toy-games"
+    },
+    {
+      "productId": "np-books-stationery-022",
+      "productName": "Sketch Pad A3 Cartridge 160gsm 50 Sheets",
+      "categoryId": "cat-bks-school"
+    },
+    {
+      "productId": "np-sports-fitness-022",
+      "productName": "Volleyball Soft Touch Mikasa",
+      "categoryId": "cat-spt-team"
+    },
+    {
+      "productId": "np-baby-kids-022",
+      "productName": "Baby Bath Lotion Moisturizing",
+      "categoryId": "cat-bby-care"
+    },
+    {
+      "productId": "np-beauty-personal-care-022",
+      "productName": "Makeup Remover Micellar Water",
+      "categoryId": "cat-bty-makeup"
+    },
+    {
+      "productId": "np-travel-luggage-023",
+      "productName": "Cabin Backpack 40L Cabin-Approved",
+      "categoryId": "cat-trv-bags"
+    },
+    {
+      "productId": "np-office-supplies-023",
+      "productName": "Printing Calculator 12-Digit Ribbon",
+      "categoryId": "cat-off-machines"
+    },
+    {
+      "productId": "np-jewelry-accessories-023",
+      "productName": "Couple Bands His & Hers Tungsten",
+      "categoryId": "cat-jwl-rings"
+    },
+    {
+      "productId": "np-pet-supplies-023",
+      "productName": "Cat Food Bowl Ceramic Non-Slip",
+      "categoryId": "cat-pet-cat"
+    },
+    {
+      "productId": "np-automotive-accessories-023",
+      "productName": "Car Vacuum Cleaner 12V 5kPa",
+      "categoryId": "cat-auto-cleaning"
+    },
+    {
+      "productId": "np-toys-games-023",
+      "productName": "Jenga Style Tumbling Tower 54 Blocks",
+      "categoryId": "cat-toy-games"
+    },
+    {
+      "productId": "np-books-stationery-023",
+      "productName": "Gel Pen 0.5mm Smooth Blue Pack of 5",
+      "categoryId": "cat-bks-pens"
+    },
+    {
+      "productId": "np-sports-fitness-023",
+      "productName": "Basketball Indoor/Outdoor Grip",
+      "categoryId": "cat-spt-team"
+    },
+    {
+      "productId": "np-baby-kids-023",
+      "productName": "Baby Barrier Diaper Rash Cream",
+      "categoryId": "cat-bby-care"
+    },
+    {
+      "productId": "np-beauty-personal-care-023",
+      "productName": "Setting Spray Fix & Fresh",
+      "categoryId": "cat-bty-makeup"
+    },
+    {
+      "productId": "np-travel-luggage-024",
+      "productName": "Quilted Travel Tote Checkpoint",
+      "categoryId": "cat-trv-bags"
+    },
+    {
+      "productId": "np-office-supplies-024",
+      "productName": "Stapler Heavy Duty 50 Sheets All Metal",
+      "categoryId": "cat-off-machines"
+    },
+    {
+      "productId": "np-jewelry-accessories-024",
+      "productName": "Stackable Zircon Ring Set of 5",
+      "categoryId": "cat-jwl-rings"
+    },
+    {
+      "productId": "np-pet-supplies-024",
+      "productName": "Cat Carrier Soft-Sided Airline Approved",
+      "categoryId": "cat-pet-cat"
+    },
+    {
+      "productId": "np-automotive-accessories-024",
+      "productName": "Car Detailing Brush Set 5 Soft Bristle",
+      "categoryId": "cat-auto-cleaning"
+    },
+    {
+      "productId": "np-toys-games-024",
+      "productName": "3D Puzzle Globe Political Map",
+      "categoryId": "cat-toy-games"
+    },
+    {
+      "productId": "np-books-stationery-024",
+      "productName": "Fountain Pen Medium Nib Lacquer",
+      "categoryId": "cat-bks-pens"
+    },
+    {
+      "productId": "np-sports-fitness-024",
+      "productName": "Badminton Racket Carbon Fiber Pair",
+      "categoryId": "cat-spt-team"
+    },
+    {
+      "productId": "np-baby-kids-024",
+      "productName": "Baby Powder Pure Cornstarch",
+      "categoryId": "cat-bby-care"
+    },
+    {
+      "productId": "np-beauty-personal-care-024",
+      "productName": "Argan Nourishing Shampoo",
+      "categoryId": "cat-bty-haircare"
+    },
+    {
+      "productId": "np-travel-luggage-025",
+      "productName": "Packing Cubes Set of 7 Compression",
+      "categoryId": "cat-trv-accessories"
+    },
+    {
+      "productId": "np-office-supplies-025",
+      "productName": "Electric Stapler Automatic 25 Sheets",
+      "categoryId": "cat-off-machines"
+    },
+    {
+      "productId": "np-jewelry-accessories-025",
+      "productName": "Vintage Filigree Cocktail Ring",
+      "categoryId": "cat-jwl-rings"
+    },
+    {
+      "productId": "np-pet-supplies-025",
+      "productName": "Cat Water Fountain 2L Quiet Pump",
+      "categoryId": "cat-pet-cat"
+    },
+    {
+      "productId": "np-automotive-accessories-025",
+      "productName": "Ceramic Coating Spray Wax 500ml",
+      "categoryId": "cat-auto-cleaning"
+    },
+    {
+      "productId": "np-toys-games-025",
+      "productName": "Action Figure Warrior Series 12 inch",
+      "categoryId": "cat-toy-action"
+    },
+    {
+      "productId": "np-books-stationery-025",
+      "productName": "Ballpoint Pens Stick 10 Pack",
+      "categoryId": "cat-bks-pens"
+    },
+    {
+      "productId": "np-sports-fitness-025",
+      "productName": "Shuttlecocks Feather Tournament 6s",
+      "categoryId": "cat-spt-team"
+    },
+    {
+      "productId": "np-baby-kids-025",
+      "productName": "Cradle Cap Soft Hair Brush & Comb",
+      "categoryId": "cat-bby-care"
+    },
+    {
+      "productId": "np-beauty-personal-care-025",
+      "productName": "Anti-Dandruff Ketoconazole Shampoo",
+      "categoryId": "cat-bty-haircare"
+    },
+    {
+      "productId": "np-travel-luggage-026",
+      "productName": "Universal Travel Adapter 4 USB World",
+      "categoryId": "cat-trv-accessories"
+    },
+    {
+      "productId": "np-office-supplies-026",
+      "productName": "Hole Punch Adjustable 40 Sheets",
+      "categoryId": "cat-off-machines"
+    },
+    {
+      "productId": "np-jewelry-accessories-026",
+      "productName": "Evil Eye Adjustable Ring",
+      "categoryId": "cat-jwl-rings"
+    },
+    {
+      "productId": "np-pet-supplies-026",
+      "productName": "Cat Hairball Control Paste 100g",
+      "categoryId": "cat-pet-cat"
+    },
+    {
+      "productId": "np-automotive-accessories-026",
+      "productName": "Microfiber Applicator Pads 6 Pack",
+      "categoryId": "cat-auto-cleaning"
+    },
+    {
+      "productId": "np-toys-games-026",
+      "productName": "Fashion Doll Glitter Collection",
+      "categoryId": "cat-toy-action"
+    },
+    {
+      "productId": "np-books-stationery-026",
+      "productName": "Mechanical Pencil 0.9mm with Leads",
+      "categoryId": "cat-bks-pens"
+    },
+    {
+      "productId": "np-sports-fitness-026",
+      "productName": "Table Tennis Bat Pro Carbon",
+      "categoryId": "cat-spt-team"
+    },
+    {
+      "productId": "np-baby-kids-026",
+      "productName": "Digital Baby Thermometer Flexible Tip",
+      "categoryId": "cat-bby-care"
+    },
+    {
+      "productId": "np-beauty-personal-care-026",
+      "productName": "Onion Seed Hair Growth Oil",
+      "categoryId": "cat-bty-haircare"
+    },
+    {
+      "productId": "np-travel-luggage-027",
+      "productName": "Memory Foam Travel Neck Pillow",
+      "categoryId": "cat-trv-accessories"
+    },
+    {
+      "productId": "np-office-supplies-027",
+      "productName": "Paper Shredder Cross-Cut 8 Sheets",
+      "categoryId": "cat-off-machines"
+    },
+    {
+      "productId": "np-jewelry-accessories-027",
+      "productName": "Mens Chunky Signet Ring Steel",
+      "categoryId": "cat-jwl-rings"
+    },
+    {
+      "productId": "np-pet-supplies-027",
+      "productName": "Bird Seed Mix for Parrots 1kg",
+      "categoryId": "cat-pet-small"
+    },
+    {
+      "productId": "np-automotive-accessories-027",
+      "productName": "Windshield Washer Fluid Concentrate 3 Pack",
+      "categoryId": "cat-auto-cleaning"
+    },
+    {
+      "productId": "np-toys-games-027",
+      "productName": "RC Racing Car 2.4GHz 1:16 Scale",
+      "categoryId": "cat-toy-action"
+    },
+    {
+      "productId": "np-books-stationery-027",
+      "productName": "Highlighter Pastel Chisel 6 Pack",
+      "categoryId": "cat-bks-pens"
+    },
+    {
+      "productId": "np-sports-fitness-027",
+      "productName": "Table Tennis Balls 3-Star 6 Pack",
+      "categoryId": "cat-spt-team"
+    },
+    {
+      "productId": "np-baby-kids-027",
+      "productName": "Baby Grooming Kit 6 Pieces",
+      "categoryId": "cat-bby-care"
+    },
+    {
+      "productId": "np-beauty-personal-care-027",
+      "productName": "Keratin Smooth Hair Mask",
+      "categoryId": "cat-bty-haircare"
+    },
+    {
+      "productId": "np-travel-luggage-028",
+      "productName": "Travel Eye Mask & Earplug Set 3D",
+      "categoryId": "cat-trv-accessories"
+    },
+    {
+      "productId": "np-office-supplies-028",
+      "productName": "Laminator A4 4-Minute Warmup",
+      "categoryId": "cat-off-machines"
+    },
+    {
+      "productId": "np-jewelry-accessories-028",
+      "productName": "Ruby Red Stone Ring Gold Plated",
+      "categoryId": "cat-jwl-rings"
+    },
+    {
+      "productId": "np-pet-supplies-028",
+      "productName": "Bird Cage 24 inch with Accessories",
+      "categoryId": "cat-pet-small"
+    },
+    {
+      "productId": "np-automotive-accessories-028",
+      "productName": "Car Scratch Repair Pen Clear Coat",
+      "categoryId": "cat-auto-cleaning"
+    },
+    {
+      "productId": "np-toys-games-028",
+      "productName": "RC Stunt Car 360 Flip Rechargeable",
+      "categoryId": "cat-toy-action"
+    },
+    {
+      "productId": "np-books-stationery-028",
+      "productName": "Calligraphy Set Reed Qalam & Ink",
+      "categoryId": "cat-bks-pens"
+    },
+    {
+      "productId": "np-sports-fitness-028",
+      "productName": "Hockey Stick Wooden Junior",
+      "categoryId": "cat-spt-team"
+    },
+    {
+      "productId": "np-baby-kids-028",
+      "productName": "Nasal Aspirator Snot sucker",
+      "categoryId": "cat-bby-care"
+    },
+    {
+      "productId": "np-beauty-personal-care-028",
+      "productName": "Wide Tooth Detangling Comb",
+      "categoryId": "cat-bty-haircare"
+    },
+    {
+      "productId": "np-travel-luggage-029",
+      "productName": "Quick-Dry Travel Towel Microfiber XL",
+      "categoryId": "cat-trv-accessories"
+    },
+    {
+      "productId": "np-office-supplies-029",
+      "productName": "Whiteboard Magnetic 90x60 with Markers",
+      "categoryId": "cat-off-machines"
+    },
+    {
+      "productId": "np-jewelry-accessories-029",
+      "productName": "Rose Gold Infinity Ring Twin Tone",
+      "categoryId": "cat-jwl-rings"
+    },
+    {
+      "productId": "np-pet-supplies-029",
+      "productName": "Hamster Cage Starter with Wheel",
+      "categoryId": "cat-pet-small"
+    },
+    {
+      "productId": "np-automotive-accessories-029",
+      "productName": "Tyre Inflator Portable Digital 12V",
+      "categoryId": "cat-auto-utility"
+    },
+    {
+      "productId": "np-toys-games-029",
+      "productName": "RC Helicopter Gyro 3.5 Channel",
+      "categoryId": "cat-toy-action"
+    },
+    {
+      "productId": "np-books-stationery-029",
+      "productName": "Fine Liner Drawing Pens 8 Sizes",
+      "categoryId": "cat-bks-pens"
+    },
+    {
+      "productId": "np-sports-fitness-029",
+      "productName": "Swim Goggles Anti-Fog Mirrored",
+      "categoryId": "cat-spt-team"
+    },
+    {
+      "productId": "np-baby-kids-029",
+      "productName": "Baby Sunscreen Mineral SPF 40",
+      "categoryId": "cat-bby-care"
+    },
+    {
+      "productId": "np-beauty-personal-care-029",
+      "productName": "Ionic Hair Dryer 2000W",
+      "categoryId": "cat-bty-haircare"
+    },
+    {
+      "productId": "np-travel-luggage-030",
+      "productName": "Luggage Scale Digital 50kg Portable",
+      "categoryId": "cat-trv-accessories"
+    },
+    {
+      "productId": "np-office-supplies-030",
+      "productName": "Binder Clips Assorted 36 Pack",
+      "categoryId": "cat-off-writesupplies"
+    },
+    {
+      "productId": "np-jewelry-accessories-030",
+      "productName": "Mens Steel Chain Necklace 22 inch",
+      "categoryId": "cat-jwl-bracelets"
+    },
+    {
+      "productId": "np-pet-supplies-030",
+      "productName": "Aquarium Fish Food Flakes 200g",
+      "categoryId": "cat-pet-small"
+    },
+    {
+      "productId": "np-automotive-accessories-030",
+      "productName": "Car Emergency Tool Kit 42 Pieces",
+      "categoryId": "cat-auto-utility"
+    },
+    {
+      "productId": "np-toys-games-030",
+      "productName": "Drone Camera Foldable 1080p",
+      "categoryId": "cat-toy-action"
+    },
+    {
+      "productId": "np-books-stationery-030",
+      "productName": "Executive Metal Pen Gift Boxed",
+      "categoryId": "cat-bks-pens"
+    },
+    {
+      "productId": "np-sports-fitness-030",
+      "productName": "Training Cones Set of 10",
+      "categoryId": "cat-spt-team"
+    },
+    {
+      "productId": "np-baby-kids-030",
+      "productName": "Baby Liquid Laundry Detergent 1L",
+      "categoryId": "cat-bby-care"
+    },
+    {
+      "productId": "np-beauty-personal-care-030",
+      "productName": "Hair Straightening Ceramic Flat Iron",
+      "categoryId": "cat-bty-haircare"
+    },
+    {
+      "productId": "np-travel-luggage-031",
+      "productName": "TSA-Approved Luggage Lock Combo 2 Pack",
+      "categoryId": "cat-trv-accessories"
+    },
+    {
+      "productId": "np-office-supplies-031",
+      "productName": "Staples 26/6 Galvanized 1000 Pack",
+      "categoryId": "cat-off-writesupplies"
+    },
+    {
+      "productId": "np-jewelry-accessories-031",
+      "productName": "Gold Plated Bangles Set of 6",
+      "categoryId": "cat-jwl-bracelets"
+    },
+    {
+      "productId": "np-pet-supplies-031",
+      "productName": "Aquarium Starter Kit 60L with Filter",
+      "categoryId": "cat-pet-small"
+    },
+    {
+      "productId": "np-automotive-accessories-031",
+      "productName": "Jump Starter Power Bank 12000mAh",
+      "categoryId": "cat-auto-utility"
+    },
+    {
+      "productId": "np-toys-games-031",
+      "productName": "RC Excavator Construction Vehicle",
+      "categoryId": "cat-toy-action"
+    },
+    {
+      "productId": "np-books-stationery-031",
+      "productName": "Whiteboard Marker Bullet 4 Pack",
+      "categoryId": "cat-bks-pens"
+    },
+    {
+      "productId": "np-sports-fitness-031",
+      "productName": "Sports Water Bottle 1L Time Marks",
+      "categoryId": "cat-spt-team"
+    },
+    {
+      "productId": "np-baby-kids-031",
+      "productName": "Cotton Baby Wipes Fragrance-Free 120s",
+      "categoryId": "cat-bby-care"
+    },
+    {
+      "productId": "np-beauty-personal-care-031",
+      "productName": "Boar Bristle Paddle Brush",
+      "categoryId": "cat-bty-haircare"
+    },
+    {
+      "productId": "np-travel-luggage-032",
+      "productName": "Passport & Boarding Pass Wallet RFID",
+      "categoryId": "cat-trv-accessories"
+    },
+    {
+      "productId": "np-office-supplies-032",
+      "productName": "Sticky Notes Cube Assorted 4 Pack",
+      "categoryId": "cat-off-writesupplies"
+    },
+    {
+      "productId": "np-jewelry-accessories-032",
+      "productName": "Oxidised Cuff Bracelet Adjustable",
+      "categoryId": "cat-jwl-bracelets"
+    },
+    {
+      "productId": "np-pet-supplies-032",
+      "productName": "Rabbit Hay Timothy Fresh 2kg",
+      "categoryId": "cat-pet-small"
+    },
+    {
+      "productId": "np-automotive-accessories-032",
+      "productName": "Car Tyre Repair Sealant Kit",
+      "categoryId": "cat-auto-utility"
+    },
+    {
+      "productId": "np-toys-games-032",
+      "productName": "Plush Teddy Bear 60cm Super Soft",
+      "categoryId": "cat-toy-action"
+    },
+    {
+      "productId": "np-books-stationery-032",
+      "productName": "Geometry Box Metal Compass Set",
+      "categoryId": "cat-bks-school"
+    },
+    {
+      "productId": "np-sports-fitness-032",
+      "productName": "Gym Duffel Bag 40L Wet Pocket",
+      "categoryId": "cat-spt-apparel"
+    },
+    {
+      "productId": "np-baby-kids-032",
+      "productName": "Nappy Rash Spray-On Relief",
+      "categoryId": "cat-bby-care"
+    },
+    {
+      "productId": "np-beauty-personal-care-032",
+      "productName": "Eau de Parfum Oud Royal 100ml",
+      "categoryId": "cat-bty-fragrance"
+    },
+    {
+      "productId": "np-travel-luggage-033",
+      "productName": "Inflatable Foot Rest Travel Pillow",
+      "categoryId": "cat-trv-accessories"
+    },
+    {
+      "productId": "np-office-supplies-033",
+      "productName": "Tape Dispenser Weighted Desktop",
+      "categoryId": "cat-off-writesupplies"
+    },
+    {
+      "productId": "np-jewelry-accessories-033",
+      "productName": "Bridal Polki Kada Pair",
+      "categoryId": "cat-jwl-bracelets"
+    },
+    {
+      "productId": "np-pet-supplies-033",
+      "productName": "Bird Mineral Block Calcium Iodine",
+      "categoryId": "cat-pet-small"
+    },
+    {
+      "productId": "np-automotive-accessories-033",
+      "productName": "Digital Tyre Pressure Gauge 150 PSI",
+      "categoryId": "cat-auto-utility"
+    },
+    {
+      "productId": "np-toys-games-033",
+      "productName": "Doll House Wooden with Furniture",
+      "categoryId": "cat-toy-action"
+    },
+    {
+      "productId": "np-books-stationery-033",
+      "productName": "Colored Pencils 24 Shades Tin",
+      "categoryId": "cat-bks-school"
+    },
+    {
+      "productId": "np-sports-fitness-033",
+      "productName": "Training T-Shirt Dry-Fit Crew",
+      "categoryId": "cat-spt-apparel"
+    },
+    {
+      "productId": "np-baby-kids-033",
+      "productName": "Diapers Ultra Soft Size 3 (84 Count)",
+      "categoryId": "cat-bby-gear"
+    },
+    {
+      "productId": "np-beauty-personal-care-033",
+      "productName": "Bleu Marine Eau de Toilette 90ml",
+      "categoryId": "cat-bty-fragrance"
+    },
+    {
+      "productId": "np-travel-luggage-034",
+      "productName": "Compression Socks Travel Graduated",
+      "categoryId": "cat-trv-accessories"
+    },
+    {
+      "productId": "np-office-supplies-034",
+      "productName": "Packaging Tape Brown 2 inch 65m",
+      "categoryId": "cat-off-writesupplies"
+    },
+    {
+      "productId": "np-jewelry-accessories-034",
+      "productName": "Friendship Bead Bracelets Pack of 4",
+      "categoryId": "cat-jwl-bracelets"
+    },
+    {
+      "productId": "np-pet-supplies-034",
+      "productName": "Pet Grooming Slicker Brush Self-Cleaning",
+      "categoryId": "cat-pet-grooming"
+    },
+    {
+      "productId": "np-automotive-accessories-034",
+      "productName": "Emergency Warning Triangle Foldable",
+      "categoryId": "cat-auto-utility"
+    },
+    {
+      "productId": "np-toys-games-034",
+      "productName": "Nerf-Style Blaster with 30 Darts",
+      "categoryId": "cat-toy-outdoor"
+    },
+    {
+      "productId": "np-books-stationery-034",
+      "productName": "Washable Markers Super Tips 20 Pack",
+      "categoryId": "cat-bks-school"
+    },
+    {
+      "productId": "np-sports-fitness-034",
+      "productName": "Running Shorts 2-in-1 Brief Lined",
+      "categoryId": "cat-spt-apparel"
+    },
+    {
+      "productId": "np-baby-kids-034",
+      "productName": "Reusable Cloth Diapers 6 Pack + Inserts",
+      "categoryId": "cat-bby-gear"
+    },
+    {
+      "productId": "np-beauty-personal-care-034",
+      "productName": "Rose & Musk Attar Roll-On",
+      "categoryId": "cat-bty-fragrance"
+    },
+    {
+      "productId": "np-travel-luggage-035",
+      "productName": "Travel Laundry Bag Sealable 2 Pack",
+      "categoryId": "cat-trv-accessories"
+    },
+    {
+      "productId": "np-office-supplies-035",
+      "productName": "Correction Tape 5mm x 12m Twin Pack",
+      "categoryId": "cat-off-writesupplies"
+    },
+    {
+      "productId": "np-jewelry-accessories-035",
+      "productName": "Charm Bracelet Custom Charms 5",
+      "categoryId": "cat-jwl-bracelets"
+    },
+    {
+      "productId": "np-pet-supplies-035",
+      "productName": "Pet Nail Clipper with Safety Guard",
+      "categoryId": "cat-pet-grooming"
+    },
+    {
+      "productId": "np-automotive-accessories-035",
+      "productName": "Seat Belt Cutter Window Breaker Tool",
+      "categoryId": "cat-auto-utility"
+    },
+    {
+      "productId": "np-toys-games-035",
+      "productName": "Bounce Ball Pit with 200 Balls",
+      "categoryId": "cat-toy-outdoor"
+    },
+    {
+      "productId": "np-books-stationery-035",
+      "productName": "Crayons Jumbo 16 Colors Non-Toxic",
+      "categoryId": "cat-bks-school"
+    },
+    {
+      "productId": "np-sports-fitness-035",
+      "productName": "Compression Leggings High Waist",
+      "categoryId": "cat-spt-apparel"
+    },
+    {
+      "productId": "np-baby-kids-035",
+      "productName": "Baby Changing Pad Waterproof Travel",
+      "categoryId": "cat-bby-gear"
+    },
+    {
+      "productId": "np-beauty-personal-care-035",
+      "productName": "Beard Growth Oil with Redensyl",
+      "categoryId": "cat-bty-fragrance"
+    },
+    {
+      "productId": "np-travel-luggage-036",
+      "productName": "Phone Lanyard Crossbody Adjustable",
+      "categoryId": "cat-trv-accessories"
+    },
+    {
+      "productId": "np-office-supplies-036",
+      "productName": "Sign Stand Acrylic A4 Tabletop",
+      "categoryId": "cat-off-writesupplies"
+    },
+    {
+      "productId": "np-jewelry-accessories-036",
+      "productName": "Anklet Silver Balls Pair",
+      "categoryId": "cat-jwl-bracelets"
+    },
+    {
+      "productId": "np-pet-supplies-036",
+      "productName": "Pet Shampoo Oatmeal Soothing 500ml",
+      "categoryId": "cat-pet-grooming"
+    },
+    {
+      "productId": "np-automotive-accessories-036",
+      "productName": "Car First Aid Kit 24 Pieces",
+      "categoryId": "cat-auto-utility"
+    },
+    {
+      "productId": "np-toys-games-036",
+      "productName": "Kids Scooter 3 Wheel LED Light",
+      "categoryId": "cat-toy-outdoor"
+    },
+    {
+      "productId": "np-books-stationery-036",
+      "productName": "School Pencil Case 3-Zip Large",
+      "categoryId": "cat-bks-school"
+    },
+    {
+      "productId": "np-sports-fitness-036",
+      "productName": "Sports Bra Medium Support Racer",
+      "categoryId": "cat-spt-apparel"
+    },
+    {
+      "productId": "np-baby-kids-036",
+      "productName": "Diaper Backpack with Changing Mat",
+      "categoryId": "cat-bby-gear"
+    },
+    {
+      "productId": "np-beauty-personal-care-036",
+      "productName": "Beard Trimmer 19 Lengths USB-C",
+      "categoryId": "cat-bty-fragrance"
+    },
+    {
+      "productId": "np-travel-luggage-037",
+      "productName": "Insulated Travel Bottle 750ml Steel",
+      "categoryId": "cat-trv-accessories"
+    },
+    {
+      "productId": "np-office-supplies-037",
+      "productName": "Whiteboard Markers Bullet 4 Pack",
+      "categoryId": "cat-off-writesupplies"
+    },
+    {
+      "productId": "np-jewelry-accessories-037",
+      "productName": "Men's Leather Wrap Bracelet Steel Clasp",
+      "categoryId": "cat-jwl-bracelets"
+    },
+    {
+      "productId": "np-pet-supplies-037",
+      "productName": "Pet Hair Remover Roller Reusable",
+      "categoryId": "cat-pet-grooming"
+    },
+    {
+      "productId": "np-automotive-accessories-037",
+      "productName": "Tow Rope Heavy Duty 5 Ton 5m",
+      "categoryId": "cat-auto-utility"
+    },
+    {
+      "productId": "np-toys-games-037",
+      "productName": "Ride-On Push Car with Steering Wheel",
+      "categoryId": "cat-toy-outdoor"
+    },
+    {
+      "productId": "np-books-stationery-037",
+      "productName": "Watercolor Pan Set 24 with Brush",
+      "categoryId": "cat-bks-school"
+    },
+    {
+      "productId": "np-sports-fitness-037",
+      "productName": "Gym Gloves Fingerless Leather",
+      "categoryId": "cat-spt-apparel"
+    },
+    {
+      "productId": "np-baby-kids-037",
+      "productName": "Baby Stroller Foldable Lightweight",
+      "categoryId": "cat-bby-gear"
+    },
+    {
+      "productId": "np-beauty-personal-care-037",
+      "productName": "Barber Straight Razor Kit",
+      "categoryId": "cat-bty-fragrance"
+    },
+    {
+      "productId": "np-travel-luggage-038",
+      "productName": "Luggage Cover Elastic Print S/M",
+      "categoryId": "cat-trv-accessories"
+    },
+    {
+      "productId": "np-office-supplies-038",
+      "productName": "Plastic Folders Report A4 Pack 5",
+      "categoryId": "cat-off-writesupplies"
+    },
+    {
+      "productId": "np-jewelry-accessories-038",
+      "productName": "Bridal Hair Pin Set of 6 Gold",
+      "categoryId": "cat-jwl-bracelets"
+    },
+    {
+      "productId": "np-pet-supplies-038",
+      "productName": "Dog Paw Balm Healing 60ml",
+      "categoryId": "cat-pet-grooming"
+    },
+    {
+      "productId": "np-automotive-accessories-038",
+      "productName": "Car Battery Terminal Cleaner Brush",
+      "categoryId": "cat-auto-utility"
+    },
+    {
+      "productId": "np-toys-games-038",
+      "productName": "Kids Tricycle 12 inch Adjustable Seat",
+      "categoryId": "cat-toy-outdoor"
+    },
+    {
+      "productId": "np-books-stationery-038",
+      "productName": "Acrylic Paint Set 12 x 12ml Tubes",
+      "categoryId": "cat-bks-school"
+    },
+    {
+      "productId": "np-sports-fitness-038",
+      "productName": "Weight Lifting Belt Nylon 10mm",
+      "categoryId": "cat-spt-apparel"
+    },
+    {
+      "productId": "np-baby-kids-038",
+      "productName": "Baby Walker Adjustable Height Musical",
+      "categoryId": "cat-bby-gear"
+    },
+    {
+      "productId": "np-beauty-personal-care-038",
+      "productName": "Luxury Gift Perfume Box Set of 4",
+      "categoryId": "cat-bty-fragrance"
+    },
+    {
+      "productId": "np-travel-luggage-039",
+      "productName": "Travel Sewing & Mending Mini Kit",
+      "categoryId": "cat-trv-accessories"
+    },
+    {
+      "productId": "np-office-supplies-039",
+      "productName": "Cash Box Steel Locking 8 Compartment",
+      "categoryId": "cat-off-writesupplies"
+    },
+    {
+      "productId": "np-jewelry-accessories-039",
+      "productName": "Wrist Watch Classic Leather Strap",
+      "categoryId": "cat-jwl-bracelets"
+    },
+    {
+      "productId": "np-pet-supplies-039",
+      "productName": "Tick & Flea Spot-On for Dogs 3 Dose",
+      "categoryId": "cat-pet-grooming"
+    },
+    {
+      "productId": "np-automotive-accessories-039",
+      "productName": "Dash Cam Full HD 1080p Loop Record",
+      "categoryId": "cat-auto-utility"
+    },
+    {
+      "productId": "np-toys-games-039",
+      "productName": "Garden Play Tent House Pop-Up",
+      "categoryId": "cat-toy-outdoor"
+    },
+    {
+      "productId": "np-books-stationery-039",
+      "productName": "Cotton Canvas Board Set A4 6 Pieces",
+      "categoryId": "cat-bks-school"
+    },
+    {
+      "productId": "np-sports-fitness-039",
+      "productName": "Sports Cap Sweat-Wicking Mesh",
+      "categoryId": "cat-spt-apparel"
+    },
+    {
+      "productId": "np-baby-kids-039",
+      "productName": "Baby Play Yard Mesh Sides",
+      "categoryId": "cat-bby-gear"
+    },
+    {
+      "productId": "np-beauty-personal-care-039",
+      "productName": "Sandalwood Deodorant Stick",
+      "categoryId": "cat-bty-fragrance"
+    },
+    {
+      "productId": "np-travel-luggage-040",
+      "productName": "Portable Garment Steamer Handheld",
+      "categoryId": "cat-trv-accessories"
+    },
+    {
+      "productId": "np-office-supplies-040",
+      "productName": "Visitor Register Book Hard Bound",
+      "categoryId": "cat-off-writesupplies"
+    },
+    {
+      "productId": "np-jewelry-accessories-040",
+      "productName": "Pakol Chitrali Wool Cap",
+      "categoryId": "cat-jwl-bracelets"
+    },
+    {
+      "productId": "np-pet-supplies-040",
+      "productName": "Dog Dental Chew Sticks 7 Pack",
+      "categoryId": "cat-pet-grooming"
+    },
+    {
+      "productId": "np-automotive-accessories-040",
+      "productName": "Car Fridge Insulated Cooler Box 9L",
+      "categoryId": "cat-auto-utility"
+    },
+    {
+      "productId": "np-toys-games-040",
+      "productName": "Water Splash Play Sprinkler Pad",
+      "categoryId": "cat-toy-outdoor"
+    },
+    {
+      "productId": "np-books-stationery-040",
+      "productName": "Back to School Stationery Bundle",
+      "categoryId": "cat-bks-school"
+    },
+    {
+      "productId": "np-sports-fitness-040",
+      "productName": "Gym Towel Microfiber Quick Dry",
+      "categoryId": "cat-spt-apparel"
+    },
+    {
+      "productId": "np-baby-kids-040",
+      "productName": "Car Seat Infant Group 0+ Recline",
+      "categoryId": "cat-bby-gear"
+    },
+    {
+      "productId": "np-beauty-personal-care-040",
+      "productName": "Aloe & Cucumber Refreshing Face Mist",
+      "categoryId": "cat-bty-skincare"
+    }
+  ],
+  "primaryImagesUnique": 0,
+  "imageFilesHashed": 2374,
+  "duplicateHashGroups": 0,
+  "perceptuallyUniqueSvgs": 0,
+  "problemCount": 400,
+  "problems": [
+    "np-travel-luggage-001: no verified product image assigned",
+    "np-office-supplies-001: no verified product image assigned",
+    "np-jewelry-accessories-001: no verified product image assigned",
+    "np-pet-supplies-001: no verified product image assigned",
+    "np-automotive-accessories-001: no verified product image assigned",
+    "np-toys-games-001: no verified product image assigned",
+    "np-books-stationery-001: no verified product image assigned",
+    "np-sports-fitness-001: no verified product image assigned",
+    "np-baby-kids-001: no verified product image assigned",
+    "np-beauty-personal-care-001: no verified product image assigned",
+    "np-travel-luggage-002: no verified product image assigned",
+    "np-office-supplies-002: no verified product image assigned",
+    "np-jewelry-accessories-002: no verified product image assigned",
+    "np-pet-supplies-002: no verified product image assigned",
+    "np-automotive-accessories-002: no verified product image assigned",
+    "np-toys-games-002: no verified product image assigned",
+    "np-books-stationery-002: no verified product image assigned",
+    "np-sports-fitness-002: no verified product image assigned",
+    "np-baby-kids-002: no verified product image assigned",
+    "np-beauty-personal-care-002: no verified product image assigned",
+    "np-travel-luggage-003: no verified product image assigned",
+    "np-office-supplies-003: no verified product image assigned",
+    "np-jewelry-accessories-003: no verified product image assigned",
+    "np-pet-supplies-003: no verified product image assigned",
+    "np-automotive-accessories-003: no verified product image assigned",
+    "np-toys-games-003: no verified product image assigned",
+    "np-books-stationery-003: no verified product image assigned",
+    "np-sports-fitness-003: no verified product image assigned",
+    "np-baby-kids-003: no verified product image assigned",
+    "np-beauty-personal-care-003: no verified product image assigned",
+    "np-travel-luggage-004: no verified product image assigned",
+    "np-office-supplies-004: no verified product image assigned",
+    "np-jewelry-accessories-004: no verified product image assigned",
+    "np-pet-supplies-004: no verified product image assigned",
+    "np-automotive-accessories-004: no verified product image assigned",
+    "np-toys-games-004: no verified product image assigned",
+    "np-books-stationery-004: no verified product image assigned",
+    "np-sports-fitness-004: no verified product image assigned",
+    "np-baby-kids-004: no verified product image assigned",
+    "np-beauty-personal-care-004: no verified product image assigned",
+    "np-travel-luggage-005: no verified product image assigned",
+    "np-office-supplies-005: no verified product image assigned",
+    "np-jewelry-accessories-005: no verified product image assigned",
+    "np-pet-supplies-005: no verified product image assigned",
+    "np-automotive-accessories-005: no verified product image assigned",
+    "np-toys-games-005: no verified product image assigned",
+    "np-books-stationery-005: no verified product image assigned",
+    "np-sports-fitness-005: no verified product image assigned",
+    "np-baby-kids-005: no verified product image assigned",
+    "np-beauty-personal-care-005: no verified product image assigned",
+    "np-travel-luggage-006: no verified product image assigned",
+    "np-office-supplies-006: no verified product image assigned",
+    "np-jewelry-accessories-006: no verified product image assigned",
+    "np-pet-supplies-006: no verified product image assigned",
+    "np-automotive-accessories-006: no verified product image assigned",
+    "np-toys-games-006: no verified product image assigned",
+    "np-books-stationery-006: no verified product image assigned",
+    "np-sports-fitness-006: no verified product image assigned",
+    "np-baby-kids-006: no verified product image assigned",
+    "np-beauty-personal-care-006: no verified product image assigned",
+    "np-travel-luggage-007: no verified product image assigned",
+    "np-office-supplies-007: no verified product image assigned",
+    "np-jewelry-accessories-007: no verified product image assigned",
+    "np-pet-supplies-007: no verified product image assigned",
+    "np-automotive-accessories-007: no verified product image assigned",
+    "np-toys-games-007: no verified product image assigned",
+    "np-books-stationery-007: no verified product image assigned",
+    "np-sports-fitness-007: no verified product image assigned",
+    "np-baby-kids-007: no verified product image assigned",
+    "np-beauty-personal-care-007: no verified product image assigned",
+    "np-travel-luggage-008: no verified product image assigned",
+    "np-office-supplies-008: no verified product image assigned",
+    "np-jewelry-accessories-008: no verified product image assigned",
+    "np-pet-supplies-008: no verified product image assigned",
+    "np-automotive-accessories-008: no verified product image assigned",
+    "np-toys-games-008: no verified product image assigned",
+    "np-books-stationery-008: no verified product image assigned",
+    "np-sports-fitness-008: no verified product image assigned",
+    "np-baby-kids-008: no verified product image assigned",
+    "np-beauty-personal-care-008: no verified product image assigned",
+    "np-travel-luggage-009: no verified product image assigned",
+    "np-office-supplies-009: no verified product image assigned",
+    "np-jewelry-accessories-009: no verified product image assigned",
+    "np-pet-supplies-009: no verified product image assigned",
+    "np-automotive-accessories-009: no verified product image assigned",
+    "np-toys-games-009: no verified product image assigned",
+    "np-books-stationery-009: no verified product image assigned",
+    "np-sports-fitness-009: no verified product image assigned",
+    "np-baby-kids-009: no verified product image assigned",
+    "np-beauty-personal-care-009: no verified product image assigned",
+    "np-travel-luggage-010: no verified product image assigned",
+    "np-office-supplies-010: no verified product image assigned",
+    "np-jewelry-accessories-010: no verified product image assigned",
+    "np-pet-supplies-010: no verified product image assigned",
+    "np-automotive-accessories-010: no verified product image assigned",
+    "np-toys-games-010: no verified product image assigned",
+    "np-books-stationery-010: no verified product image assigned",
+    "np-sports-fitness-010: no verified product image assigned",
+    "np-baby-kids-010: no verified product image assigned",
+    "np-beauty-personal-care-010: no verified product image assigned",
+    "np-travel-luggage-011: no verified product image assigned",
+    "np-office-supplies-011: no verified product image assigned",
+    "np-jewelry-accessories-011: no verified product image assigned",
+    "np-pet-supplies-011: no verified product image assigned",
+    "np-automotive-accessories-011: no verified product image assigned",
+    "np-toys-games-011: no verified product image assigned",
+    "np-books-stationery-011: no verified product image assigned",
+    "np-sports-fitness-011: no verified product image assigned",
+    "np-baby-kids-011: no verified product image assigned",
+    "np-beauty-personal-care-011: no verified product image assigned",
+    "np-travel-luggage-012: no verified product image assigned",
+    "np-office-supplies-012: no verified product image assigned",
+    "np-jewelry-accessories-012: no verified product image assigned",
+    "np-pet-supplies-012: no verified product image assigned",
+    "np-automotive-accessories-012: no verified product image assigned",
+    "np-toys-games-012: no verified product image assigned",
+    "np-books-stationery-012: no verified product image assigned",
+    "np-sports-fitness-012: no verified product image assigned",
+    "np-baby-kids-012: no verified product image assigned",
+    "np-beauty-personal-care-012: no verified product image assigned",
+    "np-travel-luggage-013: no verified product image assigned",
+    "np-office-supplies-013: no verified product image assigned",
+    "np-jewelry-accessories-013: no verified product image assigned",
+    "np-pet-supplies-013: no verified product image assigned",
+    "np-automotive-accessories-013: no verified product image assigned",
+    "np-toys-games-013: no verified product image assigned",
+    "np-books-stationery-013: no verified product image assigned",
+    "np-sports-fitness-013: no verified product image assigned",
+    "np-baby-kids-013: no verified product image assigned",
+    "np-beauty-personal-care-013: no verified product image assigned",
+    "np-travel-luggage-014: no verified product image assigned",
+    "np-office-supplies-014: no verified product image assigned",
+    "np-jewelry-accessories-014: no verified product image assigned",
+    "np-pet-supplies-014: no verified product image assigned",
+    "np-automotive-accessories-014: no verified product image assigned",
+    "np-toys-games-014: no verified product image assigned",
+    "np-books-stationery-014: no verified product image assigned",
+    "np-sports-fitness-014: no verified product image assigned",
+    "np-baby-kids-014: no verified product image assigned",
+    "np-beauty-personal-care-014: no verified product image assigned",
+    "np-travel-luggage-015: no verified product image assigned",
+    "np-office-supplies-015: no verified product image assigned",
+    "np-jewelry-accessories-015: no verified product image assigned",
+    "np-pet-supplies-015: no verified product image assigned",
+    "np-automotive-accessories-015: no verified product image assigned",
+    "np-toys-games-015: no verified product image assigned",
+    "np-books-stationery-015: no verified product image assigned",
+    "np-sports-fitness-015: no verified product image assigned",
+    "np-baby-kids-015: no verified product image assigned",
+    "np-beauty-personal-care-015: no verified product image assigned",
+    "np-travel-luggage-016: no verified product image assigned",
+    "np-office-supplies-016: no verified product image assigned",
+    "np-jewelry-accessories-016: no verified product image assigned",
+    "np-pet-supplies-016: no verified product image assigned",
+    "np-automotive-accessories-016: no verified product image assigned",
+    "np-toys-games-016: no verified product image assigned",
+    "np-books-stationery-016: no verified product image assigned",
+    "np-sports-fitness-016: no verified product image assigned",
+    "np-baby-kids-016: no verified product image assigned",
+    "np-beauty-personal-care-016: no verified product image assigned",
+    "np-travel-luggage-017: no verified product image assigned",
+    "np-office-supplies-017: no verified product image assigned",
+    "np-jewelry-accessories-017: no verified product image assigned",
+    "np-pet-supplies-017: no verified product image assigned",
+    "np-automotive-accessories-017: no verified product image assigned",
+    "np-toys-games-017: no verified product image assigned",
+    "np-books-stationery-017: no verified product image assigned",
+    "np-sports-fitness-017: no verified product image assigned",
+    "np-baby-kids-017: no verified product image assigned",
+    "np-beauty-personal-care-017: no verified product image assigned",
+    "np-travel-luggage-018: no verified product image assigned",
+    "np-office-supplies-018: no verified product image assigned",
+    "np-jewelry-accessories-018: no verified product image assigned",
+    "np-pet-supplies-018: no verified product image assigned",
+    "np-automotive-accessories-018: no verified product image assigned",
+    "np-toys-games-018: no verified product image assigned",
+    "np-books-stationery-018: no verified product image assigned",
+    "np-sports-fitness-018: no verified product image assigned",
+    "np-baby-kids-018: no verified product image assigned",
+    "np-beauty-personal-care-018: no verified product image assigned",
+    "np-travel-luggage-019: no verified product image assigned",
+    "np-office-supplies-019: no verified product image assigned",
+    "np-jewelry-accessories-019: no verified product image assigned",
+    "np-pet-supplies-019: no verified product image assigned",
+    "np-automotive-accessories-019: no verified product image assigned",
+    "np-toys-games-019: no verified product image assigned",
+    "np-books-stationery-019: no verified product image assigned",
+    "np-sports-fitness-019: no verified product image assigned",
+    "np-baby-kids-019: no verified product image assigned",
+    "np-beauty-personal-care-019: no verified product image assigned",
+    "np-travel-luggage-020: no verified product image assigned",
+    "np-office-supplies-020: no verified product image assigned",
+    "np-jewelry-accessories-020: no verified product image assigned",
+    "np-pet-supplies-020: no verified product image assigned",
+    "np-automotive-accessories-020: no verified product image assigned",
+    "np-toys-games-020: no verified product image assigned",
+    "np-books-stationery-020: no verified product image assigned",
+    "np-sports-fitness-020: no verified product image assigned",
+    "np-baby-kids-020: no verified product image assigned",
+    "np-beauty-personal-care-020: no verified product image assigned"
+  ],
+  "preExistingDuplicateImageGroups": 13,
+  "preExistingIssues": [
+    "Duplicate pre-existing image content (49a445013d): images\\candidates\\cand-11.jpg, images\\products\\photo-1518851994-67fbf1bb4b25.jpg",
+    "Duplicate pre-existing image content (2c7600b7b1): images\\candidates\\cand-12.jpg, images\\products\\photo-1619603364853-56bf0dce9cd0.jpg",
+    "Duplicate pre-existing image content (778dd548b7): images\\candidates\\cand-19.jpg, images\\products\\photo-1519657831217-1b3f5b2a2667.jpg",
+    "Duplicate pre-existing image content (eacde3779a): images\\candidates\\cand-21.jpg, images\\products\\photo-1518882174711-7851e14f5b77.jpg",
+    "Duplicate pre-existing image content (090b0a5c2a): images\\candidates\\cand-23.jpg, images\\products\\photo-1529923766572-8c8c7f41fe5f.jpg",
+    "Duplicate pre-existing image content (639f9c6465): images\\candidates\\cand-26.jpg, images\\products\\photo-1556821840-3a63f15732ce.jpg",
+    "Duplicate pre-existing image content (d45b90a3a1): images\\candidates\\cand-30.jpg, images\\products\\photo-1551232864-3f0890e1777e.jpg",
+    "Duplicate pre-existing image content (87a3173254): images\\candidates\\cand-35.jpg, images\\products\\photo-1521805492803-e001ac8f3e13.jpg",
+    "Duplicate pre-existing image content (6b4b57c8fb): images\\candidates\\cand-38.jpg, images\\clothing\\cap-hat-collection-grey.jpg",
+    "Duplicate pre-existing image content (2022738b9b): images\\candidates\\cand-8.jpg, images\\products\\photo-1620799139834-6151a6329db3.jpg",
+    "Duplicate pre-existing image content (07e0a7fd50): images\\clothing\\fleece-lined-zip-up-hoodie-navy.jpg, images\\clothing\\heavyweight-fleece-pullover-hoodie-olive.jpg, images\\clothing\\mens-polo-shirt-maroon.jpg, images\\clothing\\wool-blend-crew-neck-sweater-navy.jpg",
+    "Duplicate pre-existing image content (b247c5ca48): images\\clothing\\sports-dri-fit-tshirt-shorts-set-red-black.jpg, images\\clothing\\sports-track-suit-navy-blue.jpg, images\\clothing\\womens-high-waist-gym-leggings-navy.jpg",
+    "Duplicate pre-existing image content (feec1f7f0f): images\\clothing\\wool-scarf-muffler-set-navy.jpg, images\\clothing\\woolen-shawl-blanket-wrap-grey.jpg"
+  ]
+}

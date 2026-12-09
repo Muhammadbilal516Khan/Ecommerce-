@@ -1,0 +1,307 @@
+{
+  "departmentId": "dept-books",
+  "categorySlug": "books-stationery",
+  "categoryName": "Books & Stationery",
+  "products": [
+    {
+      "name": "Notebook",
+      "productSlug": "notebook",
+      "categoryId": "cat-notebooks",
+      "brand": "PaperCraft",
+      "price": 380,
+      "stock": 90,
+      "unit": "piece",
+      "description": "A5 hardcover ruled 160-page 80gsm cream-paper notebook with ribbon bookmark."
+    },
+    {
+      "name": "Spiral Notebook",
+      "productSlug": "spiral-notebook",
+      "categoryId": "cat-notebooks",
+      "brand": "PaperCraft",
+      "price": 320,
+      "stock": 95,
+      "unit": "piece",
+      "description": "Twin-wire spiral-bound A4 college-ruled 200-page subject notebook with sturdy cover."
+    },
+    {
+      "name": "Diary",
+      "productSlug": "diary",
+      "categoryId": "cat-notebooks",
+      "brand": "PaperCraft",
+      "price": 890,
+      "stock": 55,
+      "unit": "piece",
+      "description": "Faux-leather stitched personal daily journal diary with elastic closure band."
+    },
+    {
+      "name": "Planner",
+      "productSlug": "planner",
+      "categoryId": "cat-notebooks",
+      "brand": "PaperCraft",
+      "price": 1150,
+      "stock": 48,
+      "unit": "piece",
+      "description": "Undated 12-month weekly and monthly goal-setting productivity planner with habit tracker."
+    },
+    {
+      "name": "Ballpoint Pen",
+      "productSlug": "ballpoint-pen",
+      "categoryId": "cat-writing-tools",
+      "brand": "PaperCraft",
+      "price": 350,
+      "stock": 100,
+      "unit": "pack",
+      "description": "Pack of 10 smooth-glide 1.0mm medium-point blue and black ballpoint pens."
+    },
+    {
+      "name": "Gel Pen",
+      "productSlug": "gel-pen",
+      "categoryId": "cat-writing-tools",
+      "brand": "PaperCraft",
+      "price": 550,
+      "stock": 85,
+      "unit": "pack",
+      "description": "Pack of 12 quick-dry 0.5mm fine-tip smooth ink gel pens with soft rubber grip."
+    },
+    {
+      "name": "Fountain Pen",
+      "productSlug": "fountain-pen",
+      "categoryId": "cat-writing-tools",
+      "brand": "PaperCraft",
+      "price": 1450,
+      "stock": 40,
+      "unit": "piece",
+      "description": "Classic metal-body fine-nib calligraphy fountain pen with refillable ink converter."
+    },
+    {
+      "name": "Pencil Set",
+      "productSlug": "pencil-set",
+      "categoryId": "cat-writing-tools",
+      "brand": "PaperCraft",
+      "price": 420,
+      "stock": 80,
+      "unit": "pack",
+      "description": "12-piece pre-sharpened HB to 6B graphite drawing and writing wooden pencil set."
+    },
+    {
+      "name": "Mechanical Pencil",
+      "productSlug": "mechanical-pencil",
+      "categoryId": "cat-writing-tools",
+      "brand": "PaperCraft",
+      "price": 480,
+      "stock": 75,
+      "unit": "piece",
+      "description": "Ergonomic 0.5mm drafting mechanical pencil with metal clip and extra lead refills."
+    },
+    {
+      "name": "Highlighter Set",
+      "productSlug": "highlighter-set",
+      "categoryId": "cat-writing-tools",
+      "brand": "PaperCraft",
+      "price": 650,
+      "stock": 70,
+      "unit": "pack",
+      "description": "6-color chisel-tip pastel and neon fluorescent study highlighter marker pack."
+    },
+    {
+      "name": "Marker Set",
+      "productSlug": "marker-set",
+      "categoryId": "cat-writing-tools",
+      "brand": "PaperCraft",
+      "price": 1150,
+      "stock": 52,
+      "unit": "pack",
+      "description": "24-color dual-tip fine and brush washable art coloring marker set in carry case."
+    },
+    {
+      "name": "Colored Pencils",
+      "productSlug": "colored-pencils",
+      "categoryId": "cat-writing-tools",
+      "brand": "PaperCraft",
+      "price": 950,
+      "stock": 60,
+      "unit": "pack",
+      "description": "24 rich-pigment break-resistant oil-based colored pencils in protective metal tin."
+    },
+    {
+      "name": "Watercolor Paint Set",
+      "productSlug": "watercolor-paint-set",
+      "categoryId": "cat-writing-tools",
+      "brand": "PaperCraft",
+      "price": 1290,
+      "stock": 44,
+      "unit": "pack",
+      "description": "24-pan vibrant solid watercolor paint palette with refillable water brush pen."
+    },
+    {
+      "name": "Sketchbook",
+      "productSlug": "sketchbook",
+      "categoryId": "cat-notebooks",
+      "brand": "PaperCraft",
+      "price": 690,
+      "stock": 62,
+      "unit": "piece",
+      "description": "A4 spiral-bound 160gsm acid-free heavy cartridge paper artist sketchbook (60 sheets)."
+    },
+    {
+      "name": "Drawing Book",
+      "productSlug": "drawing-book",
+      "categoryId": "cat-notebooks",
+      "brand": "PaperCraft",
+      "price": 340,
+      "stock": 78,
+      "unit": "piece",
+      "description": "Large landscape thick white-sheet kids and student drawing book (48 pages)."
+    },
+    {
+      "name": "Eraser Set",
+      "productSlug": "eraser-set",
+      "categoryId": "cat-writing-tools",
+      "brand": "PaperCraft",
+      "price": 250,
+      "stock": 95,
+      "unit": "pack",
+      "description": "Pack of 6 dust-free soft white PVC-free smudge-proof pencil erasers."
+    },
+    {
+      "name": "Sharpener",
+      "productSlug": "sharpener",
+      "categoryId": "cat-writing-tools",
+      "brand": "PaperCraft",
+      "price": 290,
+      "stock": 90,
+      "unit": "piece",
+      "description": "Dual-hole stainless-steel blade pencil sharpener with transparent shavings canister."
+    },
+    {
+      "name": "Geometry Box",
+      "productSlug": "geometry-box",
+      "categoryId": "cat-writing-tools",
+      "brand": "PaperCraft",
+      "price": 650,
+      "stock": 64,
+      "unit": "pack",
+      "description": "Complete metal math geometry instrument set with compass, divider, protractor, and rulers."
+    },
+    {
+      "name": "Calculator",
+      "productSlug": "calculator",
+      "categoryId": "cat-writing-tools",
+      "brand": "PaperCraft",
+      "price": 1650,
+      "stock": 46,
+      "unit": "piece",
+      "description": "240-function 2-line display scientific calculator ideal for high school and university exams."
+    },
+    {
+      "name": "Stapler",
+      "productSlug": "stapler",
+      "categoryId": "cat-writing-tools",
+      "brand": "PaperCraft",
+      "price": 790,
+      "stock": 54,
+      "unit": "piece",
+      "description": "Heavy-duty desktop metal stapler with 25-sheet capacity and starter box of staples."
+    },
+    {
+      "name": "Paper Clips",
+      "productSlug": "paper-clips",
+      "categoryId": "cat-writing-tools",
+      "brand": "PaperCraft",
+      "price": 220,
+      "stock": 100,
+      "unit": "pack",
+      "description": "Box of 150 rust-resistant silver and assorted colored standard steel paper clips."
+    },
+    {
+      "name": "Sticky Notes",
+      "productSlug": "sticky-notes",
+      "categoryId": "cat-notebooks",
+      "brand": "PaperCraft",
+      "price": 360,
+      "stock": 88,
+      "unit": "pack",
+      "description": "Pack of 6 bright pastel 3x3-inch repositionable self-stick memo note pads."
+    },
+    {
+      "name": "File Folder",
+      "productSlug": "file-folder",
+      "categoryId": "cat-notebooks",
+      "brand": "PaperCraft",
+      "price": 450,
+      "stock": 72,
+      "unit": "piece",
+      "description": "A4 expanding 12-pocket waterproof accordion file folder with labeled index tabs."
+    },
+    {
+      "name": "Document Organizer",
+      "productSlug": "document-organizer",
+      "categoryId": "cat-notebooks",
+      "brand": "PaperCraft",
+      "price": 1450,
+      "stock": 40,
+      "unit": "piece",
+      "description": "3-tier mesh desk paper tray and vertical magazine document organizer rack."
+    },
+    {
+      "name": "Whiteboard",
+      "productSlug": "whiteboard",
+      "categoryId": "cat-notebooks",
+      "brand": "PaperCraft",
+      "price": 2850,
+      "stock": 26,
+      "unit": "piece",
+      "description": "Aluminum-framed 2x3 ft magnetic dry-erase whiteboard with marker tray and wall hooks."
+    },
+    {
+      "name": "Whiteboard Marker",
+      "productSlug": "whiteboard-marker",
+      "categoryId": "cat-writing-tools",
+      "brand": "PaperCraft",
+      "price": 490,
+      "stock": 76,
+      "unit": "pack",
+      "description": "Pack of 4 low-odor vibrant dry-erase bullet-tip whiteboard markers (black, blue, red, green)."
+    },
+    {
+      "name": "School Backpack",
+      "productSlug": "school-backpack",
+      "categoryId": "cat-notebooks",
+      "brand": "PaperCraft",
+      "price": 2650,
+      "stock": 38,
+      "unit": "piece",
+      "description": "Lightweight ergonomic student bookbag with padded straps and side bottle pockets."
+    },
+    {
+      "name": "English Grammar Book",
+      "productSlug": "english-grammar-book",
+      "categoryId": "cat-books",
+      "brand": "PaperCraft",
+      "price": 950,
+      "stock": 45,
+      "unit": "piece",
+      "description": "Comprehensive English grammar, composition, and practice workbook with answer key."
+    },
+    {
+      "name": "Computer Science Book",
+      "productSlug": "computer-science-book",
+      "categoryId": "cat-books",
+      "brand": "PaperCraft",
+      "price": 1850,
+      "stock": 34,
+      "unit": "piece",
+      "description": "Modern introduction to algorithms, data structures, and software engineering principles."
+    },
+    {
+      "name": "Novel Collection",
+      "productSlug": "novel-collection",
+      "categoryId": "cat-books",
+      "brand": "PaperCraft",
+      "price": 2450,
+      "stock": 30,
+      "unit": "pack",
+      "description": "Boxed paperback collection of 3 timeless classic fiction novels."
+    }
+  ]
+}

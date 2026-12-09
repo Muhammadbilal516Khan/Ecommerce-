@@ -1,0 +1,307 @@
+{
+  "departmentId": "dept-health",
+  "categorySlug": "health-wellness",
+  "categoryName": "Health & Wellness",
+  "products": [
+    {
+      "name": "Digital Thermometer",
+      "productSlug": "digital-thermometer",
+      "categoryId": "cat-medical-devices",
+      "brand": "MediCare Plus",
+      "price": 750,
+      "stock": 50,
+      "unit": "piece",
+      "description": "Fast-read digital clinical thermometer with fever alert beep and memory recall."
+    },
+    {
+      "name": "Blood Pressure Monitor",
+      "productSlug": "blood-pressure-monitor",
+      "categoryId": "cat-medical-devices",
+      "brand": "MediCare Plus",
+      "price": 5400,
+      "stock": 28,
+      "unit": "piece",
+      "description": "Automatic upper-arm digital blood pressure monitor with large backlit LCD display."
+    },
+    {
+      "name": "Glucose Monitor",
+      "productSlug": "glucose-monitor",
+      "categoryId": "cat-medical-devices",
+      "brand": "MediCare Plus",
+      "price": 3200,
+      "stock": 32,
+      "unit": "piece",
+      "description": "Accurate home blood glucose monitoring kit with rapid 5-second test readout."
+    },
+    {
+      "name": "Pulse Oximeter",
+      "productSlug": "pulse-oximeter",
+      "categoryId": "cat-medical-devices",
+      "brand": "MediCare Plus",
+      "price": 2100,
+      "stock": 40,
+      "unit": "piece",
+      "description": "Fingertip OLED pulse oximeter measuring blood oxygen saturation (SpO2) and pulse rate."
+    },
+    {
+      "name": "Digital Weighing Scale",
+      "productSlug": "digital-weighing-scale",
+      "categoryId": "cat-medical-devices",
+      "brand": "MediCare Plus",
+      "price": 2850,
+      "stock": 35,
+      "unit": "piece",
+      "description": "Tempered-glass smart digital body weighing scale with high-precision load sensors."
+    },
+    {
+      "name": "Heating Pad",
+      "productSlug": "heating-pad",
+      "categoryId": "cat-first-aid",
+      "brand": "MediCare Plus",
+      "price": 2650,
+      "stock": 30,
+      "unit": "piece",
+      "description": "Soft electric therapeutic heating pad with 3 temperature levels for muscle relief."
+    },
+    {
+      "name": "Massage Gun",
+      "productSlug": "massage-gun",
+      "categoryId": "cat-supplements",
+      "brand": "MediCare Plus",
+      "price": 7900,
+      "stock": 22,
+      "unit": "piece",
+      "description": "Deep-tissue percussion massage gun with 6 speed settings and interchangeable heads."
+    },
+    {
+      "name": "Electric Heating Belt",
+      "productSlug": "electric-heating-belt",
+      "categoryId": "cat-first-aid",
+      "brand": "MediCare Plus",
+      "price": 2950,
+      "stock": 26,
+      "unit": "piece",
+      "description": "Wrap-around lumbar electric heating belt for soothing lower back and abdominal warmth."
+    },
+    {
+      "name": "First Aid Kit",
+      "productSlug": "first-aid-kit",
+      "categoryId": "cat-first-aid",
+      "brand": "MediCare Plus",
+      "price": 1850,
+      "stock": 45,
+      "unit": "pack",
+      "description": "Compact 45-piece emergency first aid kit with bandages, antiseptic wipes, and scissors."
+    },
+    {
+      "name": "Hot Water Bottle",
+      "productSlug": "hot-water-bottle",
+      "categoryId": "cat-first-aid",
+      "brand": "MediCare Plus",
+      "price": 850,
+      "stock": 55,
+      "unit": "piece",
+      "description": "Leak-proof ribbed rubber hot water bottle with removable soft knit fleece cover."
+    },
+    {
+      "name": "Knee Support",
+      "productSlug": "knee-support",
+      "categoryId": "cat-first-aid",
+      "brand": "MediCare Plus",
+      "price": 1150,
+      "stock": 48,
+      "unit": "piece",
+      "description": "Breathable elastic compression knee support sleeve for joint stability during activity."
+    },
+    {
+      "name": "Back Support Belt",
+      "productSlug": "back-support-belt",
+      "categoryId": "cat-first-aid",
+      "brand": "MediCare Plus",
+      "price": 2250,
+      "stock": 34,
+      "unit": "piece",
+      "description": "Ergonomic adjustable lumbar back support belt with dual-pull posture straps."
+    },
+    {
+      "name": "Wrist Support",
+      "productSlug": "wrist-support",
+      "categoryId": "cat-first-aid",
+      "brand": "MediCare Plus",
+      "price": 790,
+      "stock": 52,
+      "unit": "piece",
+      "description": "Neoprene wrap-around wrist support brace providing gentle compression and comfort."
+    },
+    {
+      "name": "Ankle Support",
+      "productSlug": "ankle-support",
+      "categoryId": "cat-first-aid",
+      "brand": "MediCare Plus",
+      "price": 890,
+      "stock": 46,
+      "unit": "piece",
+      "description": "Contoured breathable ankle support sleeve designed for sprain recovery and sports."
+    },
+    {
+      "name": "Neck Pillow",
+      "productSlug": "neck-pillow",
+      "categoryId": "cat-supplements",
+      "brand": "MediCare Plus",
+      "price": 1650,
+      "stock": 40,
+      "unit": "piece",
+      "description": "Memory-foam ergonomic U-shaped neck pillow with washable soft velvet cover."
+    },
+    {
+      "name": "Posture Corrector",
+      "productSlug": "posture-corrector",
+      "categoryId": "cat-first-aid",
+      "brand": "MediCare Plus",
+      "price": 1750,
+      "stock": 38,
+      "unit": "piece",
+      "description": "Lightweight adjustable clavicle posture corrector strap for upper back alignment."
+    },
+    {
+      "name": "Digital Alarm Clock",
+      "productSlug": "digital-alarm-clock",
+      "categoryId": "cat-medical-devices",
+      "brand": "MediCare Plus",
+      "price": 1450,
+      "stock": 42,
+      "unit": "piece",
+      "description": "Minimalist LED bedside digital alarm clock with snooze, temperature, and dimmable display."
+    },
+    {
+      "name": "Air Purifier",
+      "productSlug": "air-purifier",
+      "categoryId": "cat-medical-devices",
+      "brand": "MediCare Plus",
+      "price": 16500,
+      "stock": 15,
+      "unit": "piece",
+      "description": "True HEPA desktop air purifier capturing dust, pollen, smoke, and household odors."
+    },
+    {
+      "name": "Humidifier",
+      "productSlug": "humidifier",
+      "categoryId": "cat-medical-devices",
+      "brand": "MediCare Plus",
+      "price": 4200,
+      "stock": 25,
+      "unit": "piece",
+      "description": "Whisper-quiet ultrasonic cool-mist room humidifier with auto shut-off and night light."
+    },
+    {
+      "name": "Water Filter Bottle",
+      "productSlug": "water-filter-bottle",
+      "categoryId": "cat-supplements",
+      "brand": "MediCare Plus",
+      "price": 2450,
+      "stock": 36,
+      "unit": "bottle",
+      "description": "BPA-free portable water bottle with built-in activated carbon filter for clean hydration."
+    },
+    {
+      "name": "Yoga Mat",
+      "productSlug": "yoga-mat",
+      "categoryId": "cat-supplements",
+      "brand": "MediCare Plus",
+      "price": 2200,
+      "stock": 44,
+      "unit": "piece",
+      "description": "Non-slip 6mm eco-friendly TPE yoga and pilates mat with carry strap included."
+    },
+    {
+      "name": "Foam Roller",
+      "productSlug": "foam-roller",
+      "categoryId": "cat-supplements",
+      "brand": "MediCare Plus",
+      "price": 1890,
+      "stock": 35,
+      "unit": "piece",
+      "description": "High-density textured EVA foam roller for myofascial release and post-workout recovery."
+    },
+    {
+      "name": "Foot Massager",
+      "productSlug": "foot-massager",
+      "categoryId": "cat-medical-devices",
+      "brand": "MediCare Plus",
+      "price": 8900,
+      "stock": 18,
+      "unit": "piece",
+      "description": "Shiatsu kneading electric foot massager with optional gentle heat therapy."
+    },
+    {
+      "name": "Eye Mask",
+      "productSlug": "eye-mask",
+      "categoryId": "cat-supplements",
+      "brand": "MediCare Plus",
+      "price": 650,
+      "stock": 60,
+      "unit": "piece",
+      "description": "Contoured 3D blackout silk sleep eye mask with adjustable strap for restful sleep."
+    },
+    {
+      "name": "Ear Plugs",
+      "productSlug": "ear-plugs",
+      "categoryId": "cat-first-aid",
+      "brand": "MediCare Plus",
+      "price": 490,
+      "stock": 70,
+      "unit": "pack",
+      "description": "Soft noise-reducing silicone ear plugs with hygienic travel storage case."
+    },
+    {
+      "name": "Medical Gloves",
+      "productSlug": "medical-gloves",
+      "categoryId": "cat-first-aid",
+      "brand": "MediCare Plus",
+      "price": 1350,
+      "stock": 65,
+      "unit": "pack",
+      "description": "Box of 100 powder-free disposable nitrile examination gloves for hygienic protection."
+    },
+    {
+      "name": "Medical Face Masks",
+      "productSlug": "medical-face-masks",
+      "categoryId": "cat-first-aid",
+      "brand": "MediCare Plus",
+      "price": 550,
+      "stock": 80,
+      "unit": "pack",
+      "description": "Pack of 50 3-ply breathable disposable surgical face masks with soft earloops."
+    },
+    {
+      "name": "Pill Organizer",
+      "productSlug": "pill-organizer",
+      "categoryId": "cat-first-aid",
+      "brand": "MediCare Plus",
+      "price": 590,
+      "stock": 58,
+      "unit": "piece",
+      "description": "7-day AM/PM weekly medication pill organizer with snap-shut transparent compartments."
+    },
+    {
+      "name": "Nebulizer",
+      "productSlug": "nebulizer",
+      "categoryId": "cat-medical-devices",
+      "brand": "MediCare Plus",
+      "price": 4950,
+      "stock": 24,
+      "unit": "piece",
+      "description": "Compact compressor nebulizer kit with adult and child masks for home respiratory care."
+    },
+    {
+      "name": "Wellness Gift Set",
+      "productSlug": "wellness-gift-set",
+      "categoryId": "cat-supplements",
+      "brand": "MediCare Plus",
+      "price": 4800,
+      "stock": 20,
+      "unit": "pack",
+      "description": "Curated self-care wellness gift box with aromatherapy diffuser, eye mask, and herbal balm."
+    }
+  ]
+}

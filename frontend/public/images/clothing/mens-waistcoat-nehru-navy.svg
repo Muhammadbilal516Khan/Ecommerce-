@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <rect width="800" height="1000" fill="#f5f5f3"/>
+  
+  <!-- Hanger -->
+  <path d="M400,60 L400,100" stroke="#aaa" stroke-width="4" fill="none"/>
+  <path d="M390,98 Q400,88 410,98" stroke="#aaa" stroke-width="4" fill="none"/>
+  <path d="M350,100 Q400,80 450,100 L500,140 L300,140 Z" fill="none" stroke="#bbb" stroke-width="3"/>
+  
+  <!-- Navy waistcoat body -->
+  <path d="M230,160 Q200,170 185,220 L170,480 Q168,520 185,560 L200,620 L290,640 L310,500 L310,160 Z" fill="#1a2f5e"/>
+  <path d="M570,160 Q600,170 615,220 L630,480 Q632,520 615,560 L600,620 L510,640 L490,500 L490,160 Z" fill="#1a2f5e"/>
+  <path d="M310,160 L370,160 L395,220 L380,500 L310,500 Z" fill="#162550"/>
+  <path d="M490,160 L430,160 L405,220 L420,500 L490,500 Z" fill="#162550"/>
+  <rect x="370" y="220" width="60" height="280" fill="#1e3368"/>
+  
+  <!-- Nehru collar - navy -->
+  <path d="M310,160 Q360,140 400,138 Q440,140 490,160 L470,120 Q430,100 400,98 Q370,100 330,120 Z" fill="#152245"/>
+  <path d="M330,120 Q370,108 400,106 Q430,108 470,120" stroke="#2a3e72" stroke-width="2" fill="none"/>
+  
+  <!-- Gold buttons for navy waistcoat -->
+  <circle cx="400" cy="240" r="6" fill="#b8960c" stroke="#c8a81c" stroke-width="1.5"/>
+  <circle cx="400" cy="290" r="6" fill="#b8960c" stroke="#c8a81c" stroke-width="1.5"/>
+  <circle cx="400" cy="340" r="6" fill="#b8960c" stroke="#c8a81c" stroke-width="1.5"/>
+  <circle cx="400" cy="390" r="6" fill="#b8960c" stroke="#c8a81c" stroke-width="1.5"/>
+  <circle cx="400" cy="440" r="6" fill="#b8960c" stroke="#c8a81c" stroke-width="1.5"/>
+  
+  <!-- Breast pocket -->
+  <rect x="250" y="230" width="45" height="35" rx="2" fill="none" stroke="#2a4070" stroke-width="2"/>
+  
+  <!-- Welt pockets -->
+  <rect x="220" y="400" width="65" height="18" rx="2" fill="#152550" stroke="#2a4070" stroke-width="1.5"/>
+  <rect x="515" y="400" width="65" height="18" rx="2" fill="#152550" stroke="#2a4070" stroke-width="1.5"/>
+  
+  <!-- Seam lines -->
+  <path d="M270,200 Q265,320 270,440" stroke="#1e3570" stroke-width="1.5" fill="none"/>
+  <path d="M530,200 Q535,320 530,440" stroke="#1e3570" stroke-width="1.5" fill="none"/>
+  
+  <!-- Bottom hem -->
+  <path d="M185,560 Q290,580 400,575 Q510,580 615,560 L600,620 Q510,640 400,635 Q290,640 200,620 Z" fill="#152245"/>
+  
+  <!-- Side panels -->
+  <rect x="175" y="160" width="20" height="400" rx="4" fill="#101d40" opacity="0.7"/>
+  <rect x="605" y="160" width="20" height="400" rx="4" fill="#101d40" opacity="0.7"/>
+
+  <text x="400" y="900" font-family="Georgia, serif" font-size="22" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Men's Waistcoat</text>
+  <text x="400" y="930" font-family="Arial, sans-serif" font-size="16" fill="#666" text-anchor="middle">Nehru / Prince Coat Style · Navy</text>
+  
+  <ellipse cx="400" cy="860" rx="200" ry="12" fill="#ccc" opacity="0.35"/>
+</svg>

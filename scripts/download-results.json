@@ -1,0 +1,212 @@
+[
+  {
+    "file": "mens-polo-shirt-navy.jpg",
+    "status": "ok",
+    "size": 165523,
+    "subject": "Man wearing navy polo shirt"
+  },
+  {
+    "file": "mens-polo-shirt-maroon.jpg",
+    "status": "ok",
+    "size": 69195,
+    "subject": "Man wearing maroon polo shirt"
+  },
+  {
+    "file": "mens-casual-linen-shirt-off-white.jpg",
+    "status": "ok",
+    "size": 162390,
+    "subject": "Man in off-white linen casual shirt"
+  },
+  {
+    "file": "mens-casual-linen-shirt-sky-blue.jpg",
+    "status": "ok",
+    "size": 213768,
+    "subject": "Man in sky blue casual linen shirt"
+  },
+  {
+    "file": "mens-formal-dress-shirt-white.jpg",
+    "status": "ok",
+    "size": 80537,
+    "subject": "Man in white formal dress shirt"
+  },
+  {
+    "file": "mens-formal-dress-shirt-light-blue.jpg",
+    "status": "ok",
+    "size": 144202,
+    "subject": "Man in light blue formal dress shirt with navy tie"
+  },
+  {
+    "file": "tailored-cotton-oxford-shirt-navy.jpg",
+    "status": "ok",
+    "size": 93064,
+    "subject": "Man in navy oxford cotton shirt"
+  },
+  {
+    "file": "mens-chino-trousers-olive.jpg",
+    "status": "ok",
+    "size": 114937,
+    "subject": "Man wearing olive green chino trousers"
+  },
+  {
+    "file": "mens-lawn-shalwar-kameez-white.jpg",
+    "status": "ok",
+    "size": 179535,
+    "subject": "Man in white shalwar kameez full outfit"
+  },
+  {
+    "file": "mens-embroidered-kurta-cream.jpg",
+    "status": "ok",
+    "size": 91595,
+    "subject": "Man in cream traditional embroidered kurta"
+  },
+  {
+    "file": "mens-embroidered-kurta-gold-beige.jpg",
+    "status": "failed",
+    "error": "HTTP 404",
+    "subject": "Man in gold beige embroidered kurta/sherwani"
+  },
+  {
+    "file": "mens-waistcoat-nehru-black.jpg",
+    "status": "ok",
+    "size": 90402,
+    "subject": "Man in black Nehru collar waistcoat"
+  },
+  {
+    "file": "mens-waistcoat-nehru-navy.jpg",
+    "status": "ok",
+    "size": 108643,
+    "subject": "Man in navy waistcoat formal wear"
+  },
+  {
+    "file": "mens-casual-bomber-jacket-black.jpg",
+    "status": "ok",
+    "size": 131507,
+    "subject": "Man wearing black casual bomber jacket"
+  },
+  {
+    "file": "mens-casual-bomber-jacket-olive.jpg",
+    "status": "ok",
+    "size": 122505,
+    "subject": "Man wearing olive green casual bomber jacket"
+  },
+  {
+    "file": "mens-wool-blend-overcoat-charcoal.jpg",
+    "status": "failed",
+    "error": "HTTP 404",
+    "subject": "Man in charcoal grey wool blend overcoat"
+  },
+  {
+    "file": "mens-wool-blend-overcoat-camel.jpg",
+    "status": "ok",
+    "size": 107442,
+    "subject": "Man in camel tan wool blend overcoat"
+  },
+  {
+    "file": "fleece-lined-zip-up-hoodie-black.jpg",
+    "status": "failed",
+    "error": "HTTP 404",
+    "subject": "Man in black zip-up fleece hoodie"
+  },
+  {
+    "file": "fleece-lined-zip-up-hoodie-charcoal.jpg",
+    "status": "ok",
+    "size": 72096,
+    "subject": "Man in charcoal zip-up fleece hoodie"
+  },
+  {
+    "file": "fleece-lined-zip-up-hoodie-navy.jpg",
+    "status": "ok",
+    "size": 119629,
+    "subject": "Man in navy blue zip-up fleece hoodie"
+  },
+  {
+    "file": "wool-blend-crew-neck-sweater-forest-green.jpg",
+    "status": "ok",
+    "size": 152441,
+    "subject": "Man in forest green wool crew-neck sweater"
+  },
+  {
+    "file": "wool-blend-crew-neck-sweater-navy.jpg",
+    "status": "ok",
+    "size": 161555,
+    "subject": "Man in navy blue wool crew-neck sweater"
+  },
+  {
+    "file": "heavyweight-fleece-pullover-hoodie-charcoal.jpg",
+    "status": "ok",
+    "size": 190280,
+    "subject": "Man in charcoal heavyweight fleece pullover hoodie"
+  },
+  {
+    "file": "puffer-down-jacket-unisex-black.jpg",
+    "status": "ok",
+    "size": 74217,
+    "subject": "Person in black puffer down jacket"
+  },
+  {
+    "file": "puffer-down-jacket-unisex-navy.jpg",
+    "status": "ok",
+    "size": 184932,
+    "subject": "Person in navy blue puffer down jacket"
+  },
+  {
+    "file": "womens-stitched-shalwar-kameez-cream.jpg",
+    "status": "failed",
+    "error": "HTTP 404",
+    "subject": "Woman in cream stitched shalwar kameez"
+  },
+  {
+    "file": "womens-palazzo-wide-leg-trousers-black.jpg",
+    "status": "failed",
+    "error": "HTTP 404",
+    "subject": "Woman in black palazzo wide-leg trousers"
+  },
+  {
+    "file": "womens-high-waist-gym-leggings-black.jpg",
+    "status": "ok",
+    "size": 96712,
+    "subject": "Woman in black high-waist gym leggings"
+  },
+  {
+    "file": "womens-high-waist-gym-leggings-navy.jpg",
+    "status": "ok",
+    "size": 102024,
+    "subject": "Woman in navy high-waist gym leggings"
+  },
+  {
+    "file": "womens-casual-wrap-dress-black.jpg",
+    "status": "ok",
+    "size": 94769,
+    "subject": "Woman in black casual wrap dress"
+  },
+  {
+    "file": "womens-open-front-abaya-black.jpg",
+    "status": "ok",
+    "size": 77563,
+    "subject": "Woman in black open-front abaya"
+  },
+  {
+    "file": "womens-palazzo-wide-leg-trousers-navy.jpg",
+    "status": "ok",
+    "size": 181115,
+    "subject": "Woman in navy palazzo wide-leg trousers"
+  },
+  {
+    "file": "sports-track-suit-black.jpg",
+    "status": "ok",
+    "size": 101081,
+    "subject": "Man in black sports track suit"
+  },
+  {
+    "file": "woolen-shawl-blanket-wrap-brown-check.jpg",
+    "status": "ok",
+    "size": 69119,
+    "subject": "Person in brown check woolen shawl/blanket wrap"
+  },
+  {
+    "file": "mens-round-neck-tshirt-black.jpg",
+    "status": "ok",
+    "size": 121413,
+    "subject": "Man in plain black round-neck t-shirt (no logo)"
+  }
+]

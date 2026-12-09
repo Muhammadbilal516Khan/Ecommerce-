@@ -1,0 +1,307 @@
+{
+  "departmentId": "dept-baby",
+  "categorySlug": "baby-care",
+  "categoryName": "Baby Care",
+  "products": [
+    {
+      "name": "Baby Diapers",
+      "productSlug": "baby-diapers",
+      "categoryId": "cat-diapers",
+      "brand": "LittleNest",
+      "price": 2150,
+      "stock": 60,
+      "unit": "pack",
+      "description": "Ultra-soft breathable disposable baby diapers with 12-hour leak lock and wetness indicator."
+    },
+    {
+      "name": "Baby Wipes",
+      "productSlug": "baby-wipes",
+      "categoryId": "cat-diapers",
+      "brand": "LittleNest",
+      "price": 490,
+      "stock": 80,
+      "unit": "pack",
+      "description": "Alcohol-free 99% pure water gentle baby wet wipes enriched with aloe vera and chamomile."
+    },
+    {
+      "name": "Baby Lotion",
+      "productSlug": "baby-lotion",
+      "categoryId": "cat-baby-skincare",
+      "brand": "LittleNest",
+      "price": 850,
+      "stock": 50,
+      "unit": "bottle",
+      "description": "Hypoallergenic mild baby moisturizing lotion clinically tested for delicate newborn skin."
+    },
+    {
+      "name": "Baby Shampoo",
+      "productSlug": "baby-shampoo",
+      "categoryId": "cat-baby-skincare",
+      "brand": "LittleNest",
+      "price": 790,
+      "stock": 52,
+      "unit": "bottle",
+      "description": "No-tears gentle chamomile baby shampoo that cleans soft hair without irritating eyes."
+    },
+    {
+      "name": "Baby Body Wash",
+      "productSlug": "baby-body-wash",
+      "categoryId": "cat-baby-skincare",
+      "brand": "LittleNest",
+      "price": 820,
+      "stock": 48,
+      "unit": "bottle",
+      "description": "Soap-free pH-balanced head-to-toe baby wash with soothing oat extract."
+    },
+    {
+      "name": "Baby Powder",
+      "productSlug": "baby-powder",
+      "categoryId": "cat-baby-skincare",
+      "brand": "LittleNest",
+      "price": 550,
+      "stock": 56,
+      "unit": "bottle",
+      "description": "Talc-free cornstarch gentle baby powder keeping delicate skin dry, cool, and rash-free."
+    },
+    {
+      "name": "Baby Oil",
+      "productSlug": "baby-oil",
+      "categoryId": "cat-baby-skincare",
+      "brand": "LittleNest",
+      "price": 740,
+      "stock": 54,
+      "unit": "bottle",
+      "description": "Pure mild mineral and sweet almond baby massage oil to lock in moisture after bath time."
+    },
+    {
+      "name": "Baby Feeding Bottle",
+      "productSlug": "baby-feeding-bottle",
+      "categoryId": "cat-baby-feeding",
+      "brand": "LittleNest",
+      "price": 950,
+      "stock": 50,
+      "unit": "bottle",
+      "description": "BPA-free 240ml anti-colic wide-neck baby feeding bottle with natural-feel silicone nipple."
+    },
+    {
+      "name": "Baby Bottle Warmer",
+      "productSlug": "baby-bottle-warmer",
+      "categoryId": "cat-baby-feeding",
+      "brand": "LittleNest",
+      "price": 3850,
+      "stock": 24,
+      "unit": "piece",
+      "description": "Fast gentle electric baby bottle warmer with accurate temperature control for milk and food."
+    },
+    {
+      "name": "Baby Milk Storage Container",
+      "productSlug": "baby-milk-storage-container",
+      "categoryId": "cat-baby-feeding",
+      "brand": "LittleNest",
+      "price": 890,
+      "stock": 44,
+      "unit": "piece",
+      "description": "4-layer stackable BPA-free formula milk powder dispenser container for travel and outings."
+    },
+    {
+      "name": "Baby Pacifier",
+      "productSlug": "baby-pacifier",
+      "categoryId": "cat-baby-feeding",
+      "brand": "LittleNest",
+      "price": 450,
+      "stock": 65,
+      "unit": "piece",
+      "description": "Orthodontic BPA-free soft silicone baby pacifier with breathable shield and snap cover."
+    },
+    {
+      "name": "Baby Teether",
+      "productSlug": "baby-teether",
+      "categoryId": "cat-baby-feeding",
+      "brand": "LittleNest",
+      "price": 520,
+      "stock": 60,
+      "unit": "piece",
+      "description": "Food-grade soft textured silicone baby teething ring designed to soothe sore gums."
+    },
+    {
+      "name": "Baby Bib",
+      "productSlug": "baby-bib",
+      "categoryId": "cat-baby-feeding",
+      "brand": "LittleNest",
+      "price": 590,
+      "stock": 58,
+      "unit": "piece",
+      "description": "Waterproof soft silicone baby feeding bib with wide crumb-catcher pocket and adjustable neck."
+    },
+    {
+      "name": "Baby Blanket",
+      "productSlug": "baby-blanket",
+      "categoryId": "cat-baby-skincare",
+      "brand": "LittleNest",
+      "price": 1650,
+      "stock": 40,
+      "unit": "piece",
+      "description": "Breathable 100% organic cotton muslin swaddle baby blanket in soft pastel tones."
+    },
+    {
+      "name": "Baby Pillow",
+      "productSlug": "baby-pillow",
+      "categoryId": "cat-baby-skincare",
+      "brand": "LittleNest",
+      "price": 1150,
+      "stock": 38,
+      "unit": "piece",
+      "description": "Ergonomic contoured memory-foam baby head-shaping pillow with washable cotton cover."
+    },
+    {
+      "name": "Baby Mattress",
+      "productSlug": "baby-mattress",
+      "categoryId": "cat-baby-skincare",
+      "brand": "LittleNest",
+      "price": 5400,
+      "stock": 18,
+      "unit": "piece",
+      "description": "Firm breathable dual-sided crib baby mattress with waterproof hypoallergenic zip cover."
+    },
+    {
+      "name": "Baby Stroller",
+      "productSlug": "baby-stroller",
+      "categoryId": "cat-diapers",
+      "brand": "LittleNest",
+      "price": 18500,
+      "stock": 12,
+      "unit": "piece",
+      "description": "Lightweight one-hand fold baby stroller with multi-recline seat, sun canopy, and storage basket."
+    },
+    {
+      "name": "Baby Car Seat",
+      "productSlug": "baby-car-seat",
+      "categoryId": "cat-diapers",
+      "brand": "LittleNest",
+      "price": 16900,
+      "stock": 14,
+      "unit": "piece",
+      "description": "5-point harness padded convertible baby car seat with side-impact protection."
+    },
+    {
+      "name": "Baby Carrier",
+      "productSlug": "baby-carrier",
+      "categoryId": "cat-diapers",
+      "brand": "LittleNest",
+      "price": 4250,
+      "stock": 26,
+      "unit": "piece",
+      "description": "Ergonomic breathable 4-position front and back baby carrier with lumbar support belt."
+    },
+    {
+      "name": "Baby High Chair",
+      "productSlug": "baby-high-chair",
+      "categoryId": "cat-baby-feeding",
+      "brand": "LittleNest",
+      "price": 9800,
+      "stock": 16,
+      "unit": "piece",
+      "description": "Foldable baby feeding high chair with removable dishwasher-safe tray and safety harness."
+    },
+    {
+      "name": "Baby Bath Tub",
+      "productSlug": "baby-bath-tub",
+      "categoryId": "cat-baby-skincare",
+      "brand": "LittleNest",
+      "price": 3250,
+      "stock": 25,
+      "unit": "piece",
+      "description": "Collapsible anti-slip newborn baby bath tub with drainage plug and soft sling support."
+    },
+    {
+      "name": "Baby Bath Towel",
+      "productSlug": "baby-bath-towel",
+      "categoryId": "cat-baby-skincare",
+      "brand": "LittleNest",
+      "price": 1350,
+      "stock": 42,
+      "unit": "piece",
+      "description": "Ultra-absorbent hooded organic bamboo cotton baby bath towel with cute ears."
+    },
+    {
+      "name": "Baby Nail Clipper",
+      "productSlug": "baby-nail-clipper",
+      "categoryId": "cat-baby-skincare",
+      "brand": "LittleNest",
+      "price": 490,
+      "stock": 64,
+      "unit": "piece",
+      "description": "Rounded-tip safety baby nail clipper and gentle file set sized for tiny newborn nails."
+    },
+    {
+      "name": "Baby Hair Brush",
+      "productSlug": "baby-hair-brush",
+      "categoryId": "cat-baby-skincare",
+      "brand": "LittleNest",
+      "price": 620,
+      "stock": 50,
+      "unit": "piece",
+      "description": "Natural ultra-soft goat-bristle wooden baby hair brush and rounded comb grooming set."
+    },
+    {
+      "name": "Baby Changing Mat",
+      "productSlug": "baby-changing-mat",
+      "categoryId": "cat-diapers",
+      "brand": "LittleNest",
+      "price": 1450,
+      "stock": 36,
+      "unit": "piece",
+      "description": "Portable wipe-clean padded waterproof baby diaper changing pad for home and travel."
+    },
+    {
+      "name": "Baby Monitor",
+      "productSlug": "baby-monitor",
+      "categoryId": "cat-diapers",
+      "brand": "LittleNest",
+      "price": 11500,
+      "stock": 18,
+      "unit": "piece",
+      "description": "HD video baby monitor with infrared night vision, two-way audio, and room temperature alert."
+    },
+    {
+      "name": "Baby Safety Gate",
+      "productSlug": "baby-safety-gate",
+      "categoryId": "cat-diapers",
+      "brand": "LittleNest",
+      "price": 5800,
+      "stock": 20,
+      "unit": "piece",
+      "description": "Pressure-mounted auto-close metal baby safety gate for doorways and staircases."
+    },
+    {
+      "name": "Baby Clothes Set",
+      "productSlug": "baby-clothes-set",
+      "categoryId": "cat-diapers",
+      "brand": "LittleNest",
+      "price": 1950,
+      "stock": 42,
+      "unit": "pack",
+      "description": "5-piece 100% combed cotton newborn bodysuit, trouser, cap, and mittens gift set."
+    },
+    {
+      "name": "Baby Socks",
+      "productSlug": "baby-socks",
+      "categoryId": "cat-diapers",
+      "brand": "LittleNest",
+      "price": 550,
+      "stock": 68,
+      "unit": "pack",
+      "description": "Pack of 5 soft breathable anti-slip gripper cotton baby crew socks."
+    },
+    {
+      "name": "Baby Toy Set",
+      "productSlug": "baby-toy-set",
+      "categoryId": "cat-baby-feeding",
+      "brand": "LittleNest",
+      "price": 1750,
+      "stock": 38,
+      "unit": "pack",
+      "description": "BPA-free sensory rattle, stacking rings, and soft plush developmental baby toy set."
+    }
+  ]
+}

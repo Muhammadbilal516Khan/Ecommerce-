@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="800" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Business Card Holder Metal 200 Card">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6f5f2"/>
+      <stop offset="1" stop-color="#e4e1dc"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect width="800" height="800" fill="url(#sheen)"/>
+  <ellipse cx="400" cy="470" rx="240" ry="34" fill="#1a1713" opacity="0.07"/>
+  <g transform="translate(400 430) ">
+        <rect x="-93.00334423431195" y="-167.04509164206684" width="186.0066884686239" height="167.04509164206684" rx="10" fill="#6d5a9e"/>
+        <rect x="-93.00334423431195" y="-167.04509164206684" width="186.0066884686239" height="46.77262565977872" rx="10" fill="#9784c8"/>
+        <rect x="-85.00334423431195" y="-97.52254582103342" width="170.0066884686239" height="34" rx="6" fill="#ffffff" opacity="0.92"/>
+        <rect x="-46.50167211715598" y="-89.52254582103342" width="93.00334423431195" height="8" rx="4" fill="#4b387c" opacity="0.8"/>
+        <rect x="67.00334423431195" y="-183.04509164206684" width="10" height="10" rx="2" fill="#4b387c"/></g>
+  <text x="48" y="66" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="3" fill="#1a1713" opacity="0.75">OFFICEMATE</text>
+  <text x="400" y="620" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#1a1713" text-anchor="middle">Business Card Holder Metal 200 Card</text>
+  <text x="400" y="660" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#5f5a52" text-anchor="middle">Office Supplies &#183; Desk Organizers</text>
+  
+  <rect x="48" y="736" width="200" height="36" rx="18" fill="#1a1713" opacity="0.85"/>
+  <text x="148" y="760" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#faf7f1" text-anchor="middle">Packaging View</text>
+  <text x="752" y="760" font-family="Consolas, monospace" font-size="16" fill="#9a938a" text-anchor="end">REF 8943</text>
+  <rect x="16" y="16" width="768" height="768" rx="14" fill="none" stroke="#1a1713" stroke-opacity="0.08" stroke-width="2"/>
+</svg>

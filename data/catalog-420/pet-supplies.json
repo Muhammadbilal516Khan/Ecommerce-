@@ -1,0 +1,307 @@
+{
+  "departmentId": "dept-pets",
+  "categorySlug": "pet-supplies",
+  "categoryName": "Pet Supplies",
+  "products": [
+    {
+      "name": "Dog Food",
+      "productSlug": "dog-food",
+      "categoryId": "cat-pet-food",
+      "brand": "PawHaven",
+      "price": 2850,
+      "stock": 45,
+      "unit": "pack",
+      "description": "3kg balanced chicken-and-rice adult dry dog food enriched with omega-3 and vitamins."
+    },
+    {
+      "name": "Cat Food",
+      "productSlug": "cat-food",
+      "categoryId": "cat-pet-food",
+      "brand": "PawHaven",
+      "price": 2450,
+      "stock": 50,
+      "unit": "pack",
+      "description": "2kg ocean-fish and taurine complete dry cat food supporting coat shine and digestion."
+    },
+    {
+      "name": "Bird Food",
+      "productSlug": "bird-food",
+      "categoryId": "cat-pet-food",
+      "brand": "PawHaven",
+      "price": 690,
+      "stock": 62,
+      "unit": "pack",
+      "description": "1kg natural millet, sunflower, and seed blend nutrition mix for parakeets and finches."
+    },
+    {
+      "name": "Fish Food",
+      "productSlug": "fish-food",
+      "categoryId": "cat-pet-food",
+      "brand": "PawHaven",
+      "price": 550,
+      "stock": 68,
+      "unit": "pack",
+      "description": "Color-enhancing slow-sinking tropical and goldfish nutritional pellets (200g)."
+    },
+    {
+      "name": "Dog Collar",
+      "productSlug": "dog-collar",
+      "categoryId": "cat-pet-accessories",
+      "brand": "PawHaven",
+      "price": 850,
+      "stock": 54,
+      "unit": "piece",
+      "description": "Adjustable reflective nylon padded dog collar with quick-release buckle and D-ring."
+    },
+    {
+      "name": "Cat Collar",
+      "productSlug": "cat-collar",
+      "categoryId": "cat-pet-accessories",
+      "brand": "PawHaven",
+      "price": 520,
+      "stock": 60,
+      "unit": "piece",
+      "description": "Lightweight breakaway safety cat collar with gentle bell and soft woven strap."
+    },
+    {
+      "name": "Dog Leash",
+      "productSlug": "dog-leash",
+      "categoryId": "cat-pet-accessories",
+      "brand": "PawHaven",
+      "price": 1250,
+      "stock": 48,
+      "unit": "piece",
+      "description": "5-ft heavy-duty braided nylon dog walking leash with padded handle and 360° swivel clasp."
+    },
+    {
+      "name": "Pet Harness",
+      "productSlug": "pet-harness",
+      "categoryId": "cat-pet-accessories",
+      "brand": "PawHaven",
+      "price": 1650,
+      "stock": 40,
+      "unit": "piece",
+      "description": "No-pull breathable air-mesh step-in vest pet harness with reflective safety trim."
+    },
+    {
+      "name": "Pet Bed",
+      "productSlug": "pet-bed",
+      "categoryId": "cat-pet-accessories",
+      "brand": "PawHaven",
+      "price": 3450,
+      "stock": 26,
+      "unit": "piece",
+      "description": "Plush bolster orthopedic washable fleece dog and pet sleeping bed with non-slip bottom."
+    },
+    {
+      "name": "Cat Bed",
+      "productSlug": "cat-bed",
+      "categoryId": "cat-pet-accessories",
+      "brand": "PawHaven",
+      "price": 2850,
+      "stock": 28,
+      "unit": "piece",
+      "description": "Cozy semi-enclosed soft donut plush cat cave bed for warm, secure naps."
+    },
+    {
+      "name": "Dog House",
+      "productSlug": "dog-house",
+      "categoryId": "cat-pet-accessories",
+      "brand": "PawHaven",
+      "price": 14500,
+      "stock": 10,
+      "unit": "piece",
+      "description": "Weatherproof ventilated elevated-floor polypropylene outdoor and indoor dog shelter house."
+    },
+    {
+      "name": "Cat Litter",
+      "productSlug": "cat-litter",
+      "categoryId": "cat-pet-health",
+      "brand": "PawHaven",
+      "price": 1450,
+      "stock": 52,
+      "unit": "pack",
+      "description": "10L fast-clumping low-dust lavender-scented bentonite odor-control cat litter."
+    },
+    {
+      "name": "Cat Litter Box",
+      "productSlug": "cat-litter-box",
+      "categoryId": "cat-pet-health",
+      "brand": "PawHaven",
+      "price": 2650,
+      "stock": 30,
+      "unit": "piece",
+      "description": "Hooded swing-door odor-blocking cat litter tray with matching slotted scoop."
+    },
+    {
+      "name": "Pet Feeding Bowl",
+      "productSlug": "pet-feeding-bowl",
+      "categoryId": "cat-pet-accessories",
+      "brand": "PawHaven",
+      "price": 1150,
+      "stock": 56,
+      "unit": "piece",
+      "description": "Double stainless-steel removable pet food and water bowl set in anti-spill silicone mat."
+    },
+    {
+      "name": "Automatic Pet Feeder",
+      "productSlug": "automatic-pet-feeder",
+      "categoryId": "cat-pet-accessories",
+      "brand": "PawHaven",
+      "price": 9800,
+      "stock": 16,
+      "unit": "piece",
+      "description": "4L programmable timed dry-food automatic pet dispenser with portion control."
+    },
+    {
+      "name": "Pet Water Fountain",
+      "productSlug": "pet-water-fountain",
+      "categoryId": "cat-pet-accessories",
+      "brand": "PawHaven",
+      "price": 3650,
+      "stock": 24,
+      "unit": "piece",
+      "description": "2L ultra-quiet recirculating triple-filtered pet drinking water fountain for cats and dogs."
+    },
+    {
+      "name": "Pet Shampoo",
+      "productSlug": "pet-shampoo",
+      "categoryId": "cat-pet-health",
+      "brand": "PawHaven",
+      "price": 950,
+      "stock": 48,
+      "unit": "bottle",
+      "description": "Soap-free oatmeal and aloe soothing pet shampoo gentle on sensitive skin and coats."
+    },
+    {
+      "name": "Pet Grooming Brush",
+      "productSlug": "pet-grooming-brush",
+      "categoryId": "cat-pet-health",
+      "brand": "PawHaven",
+      "price": 890,
+      "stock": 52,
+      "unit": "piece",
+      "description": "Self-cleaning retractable stainless-steel slicker deshedding brush for dogs and cats."
+    },
+    {
+      "name": "Pet Nail Clipper",
+      "productSlug": "pet-nail-clipper",
+      "categoryId": "cat-pet-health",
+      "brand": "PawHaven",
+      "price": 650,
+      "stock": 56,
+      "unit": "piece",
+      "description": "Safety-stop angled stainless-steel pet claw clipper with non-slip grip and nail file."
+    },
+    {
+      "name": "Pet Hair Remover",
+      "productSlug": "pet-hair-remover",
+      "categoryId": "cat-pet-health",
+      "brand": "PawHaven",
+      "price": 1150,
+      "stock": 50,
+      "unit": "piece",
+      "description": "Reusable self-cleaning electrostatic pet fur remover roller for sofas, carpets, and clothes."
+    },
+    {
+      "name": "Dog Chew Toy",
+      "productSlug": "dog-chew-toy",
+      "categoryId": "cat-pet-accessories",
+      "brand": "PawHaven",
+      "price": 790,
+      "stock": 58,
+      "unit": "piece",
+      "description": "Durable natural rubber textured dental dog chew bone toy for healthy gums."
+    },
+    {
+      "name": "Cat Scratching Post",
+      "productSlug": "cat-scratching-post",
+      "categoryId": "cat-pet-accessories",
+      "brand": "PawHaven",
+      "price": 3250,
+      "stock": 24,
+      "unit": "piece",
+      "description": "Natural sisal-rope wrapped cat scratching tower with dangling plush pom-pom toy."
+    },
+    {
+      "name": "Pet Carrier",
+      "productSlug": "pet-carrier",
+      "categoryId": "cat-pet-accessories",
+      "brand": "PawHaven",
+      "price": 4650,
+      "stock": 20,
+      "unit": "piece",
+      "description": "Ventilated airline-style hard-sided pet transport crate with secure wire door and handle."
+    },
+    {
+      "name": "Pet Travel Bag",
+      "productSlug": "pet-travel-bag",
+      "categoryId": "cat-pet-accessories",
+      "brand": "PawHaven",
+      "price": 3850,
+      "stock": 24,
+      "unit": "piece",
+      "description": "Foldable breathable mesh soft-sided shoulder pet carrier bag with washable fleece pad."
+    },
+    {
+      "name": "Bird Cage",
+      "productSlug": "bird-cage",
+      "categoryId": "cat-pet-accessories",
+      "brand": "PawHaven",
+      "price": 4850,
+      "stock": 18,
+      "unit": "piece",
+      "description": "Powder-coated spacious steel bird cage with wooden perches, swing, and slide-out tray."
+    },
+    {
+      "name": "Aquarium Tank",
+      "productSlug": "aquarium-tank",
+      "categoryId": "cat-pet-accessories",
+      "brand": "PawHaven",
+      "price": 7450,
+      "stock": 14,
+      "unit": "piece",
+      "description": "Clear rimless desktop glass fish aquarium tank with built-in LED canopy light."
+    },
+    {
+      "name": "Aquarium Filter",
+      "productSlug": "aquarium-filter",
+      "categoryId": "cat-pet-health",
+      "brand": "PawHaven",
+      "price": 2150,
+      "stock": 32,
+      "unit": "piece",
+      "description": "Quiet submersible multi-stage mechanical and biological aquarium water filter pump."
+    },
+    {
+      "name": "Fish Tank Decoration",
+      "productSlug": "fish-tank-decoration",
+      "categoryId": "cat-pet-accessories",
+      "brand": "PawHaven",
+      "price": 1150,
+      "stock": 44,
+      "unit": "pack",
+      "description": "Fish-safe resin driftwood cave and realistic aquatic plant ornament set for aquariums."
+    },
+    {
+      "name": "Pet Training Pads",
+      "productSlug": "pet-training-pads",
+      "categoryId": "cat-pet-health",
+      "brand": "PawHaven",
+      "price": 1650,
+      "stock": 46,
+      "unit": "pack",
+      "description": "Pack of 50 super-absorbent 5-layer leak-proof charcoal puppy pee training pads."
+    },
+    {
+      "name": "Pet Toy Set",
+      "productSlug": "pet-toy-set",
+      "categoryId": "cat-pet-accessories",
+      "brand": "PawHaven",
+      "price": 1450,
+      "stock": 42,
+      "unit": "pack",
+      "description": "Interactive 8-piece pet play bundle featuring rope tug, squeaky ball, and teaser wand."
+    }
+  ]
+}

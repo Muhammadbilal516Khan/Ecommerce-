@@ -1,0 +1,307 @@
+{
+  "departmentId": "dept-mobiles",
+  "categorySlug": "mobiles-accessories",
+  "categoryName": "Mobiles & Accessories",
+  "products": [
+    {
+      "name": "iPhone",
+      "productSlug": "iphone",
+      "categoryId": "cat-smartphones",
+      "brand": "TechPulse",
+      "price": 245000,
+      "stock": 10,
+      "unit": "piece",
+      "description": "Flagship OLED smartphone with A-series silicon, advanced dual-camera system, and all-day battery."
+    },
+    {
+      "name": "Samsung Galaxy Phone",
+      "productSlug": "samsung-galaxy-phone",
+      "categoryId": "cat-smartphones",
+      "brand": "TechPulse",
+      "price": 165000,
+      "stock": 14,
+      "unit": "piece",
+      "description": "AMOLED 120Hz Android smartphone featuring pro-grade triple cameras and fast charging."
+    },
+    {
+      "name": "Xiaomi Smartphone",
+      "productSlug": "xiaomi-smartphone",
+      "categoryId": "cat-smartphones",
+      "brand": "TechPulse",
+      "price": 58000,
+      "stock": 22,
+      "unit": "piece",
+      "description": "High-value 5G smartphone with 108MP camera, crisp AMOLED display, and 5000mAh battery."
+    },
+    {
+      "name": "Oppo Smartphone",
+      "productSlug": "oppo-smartphone",
+      "categoryId": "cat-smartphones",
+      "brand": "TechPulse",
+      "price": 54000,
+      "stock": 20,
+      "unit": "piece",
+      "description": "Slim portrait-focused smartphone with ultra-fast SuperVOOC charging and sleek matte finish."
+    },
+    {
+      "name": "Vivo Smartphone",
+      "productSlug": "vivo-smartphone",
+      "categoryId": "cat-smartphones",
+      "brand": "TechPulse",
+      "price": 49500,
+      "stock": 24,
+      "unit": "piece",
+      "description": "Vibrant display Android smartphone engineered for crisp night photography and smooth multitasking."
+    },
+    {
+      "name": "Realme Smartphone",
+      "productSlug": "realme-smartphone",
+      "categoryId": "cat-smartphones",
+      "brand": "TechPulse",
+      "price": 44500,
+      "stock": 26,
+      "unit": "piece",
+      "description": "Performance-driven smartphone with 90Hz smooth screen, octa-core chipset, and rapid charge."
+    },
+    {
+      "name": "Google Pixel Phone",
+      "productSlug": "google-pixel-phone",
+      "categoryId": "cat-smartphones",
+      "brand": "TechPulse",
+      "price": 148000,
+      "stock": 12,
+      "unit": "piece",
+      "description": "Clean Android smartphone powered by custom AI photography and real-time smart features."
+    },
+    {
+      "name": "Mobile Cover",
+      "productSlug": "mobile-cover",
+      "categoryId": "cat-phone-accessories",
+      "brand": "TechPulse",
+      "price": 890,
+      "stock": 80,
+      "unit": "piece",
+      "description": "Shockproof matte silicone mobile protective case with raised camera and screen lip."
+    },
+    {
+      "name": "Screen Protector",
+      "productSlug": "screen-protector",
+      "categoryId": "cat-phone-accessories",
+      "brand": "TechPulse",
+      "price": 450,
+      "stock": 95,
+      "unit": "piece",
+      "description": "Ultra-clear anti-scratch hydrogel screen protector with bubble-free alignment kit."
+    },
+    {
+      "name": "Tempered Glass",
+      "productSlug": "tempered-glass",
+      "categoryId": "cat-phone-accessories",
+      "brand": "TechPulse",
+      "price": 650,
+      "stock": 90,
+      "unit": "piece",
+      "description": "9H hardness edge-to-edge tempered glass screen guard with oleophobic anti-fingerprint coating."
+    },
+    {
+      "name": "Fast Charger",
+      "productSlug": "fast-charger",
+      "categoryId": "cat-powerbanks",
+      "brand": "TechPulse",
+      "price": 2450,
+      "stock": 55,
+      "unit": "piece",
+      "description": "33W GaN dual-port USB-C and USB-A fast wall charger with smart surge protection."
+    },
+    {
+      "name": "Wireless Charger",
+      "productSlug": "wireless-charger",
+      "categoryId": "cat-powerbanks",
+      "brand": "TechPulse",
+      "price": 3200,
+      "stock": 40,
+      "unit": "piece",
+      "description": "15W slim Qi-certified magnetic wireless charging pad with LED status indicator."
+    },
+    {
+      "name": "USB-C Cable",
+      "productSlug": "usb-c-cable",
+      "categoryId": "cat-phone-accessories",
+      "brand": "TechPulse",
+      "price": 690,
+      "stock": 85,
+      "unit": "piece",
+      "description": "1.5m braided nylon 60W USB-C to USB-C fast charging and high-speed data sync cable."
+    },
+    {
+      "name": "Lightning Cable",
+      "productSlug": "lightning-cable",
+      "categoryId": "cat-phone-accessories",
+      "brand": "TechPulse",
+      "price": 790,
+      "stock": 75,
+      "unit": "piece",
+      "description": "Durable braided fast-charge Lightning cable with reinforced aluminum connector housing."
+    },
+    {
+      "name": "Power Bank",
+      "productSlug": "power-bank",
+      "categoryId": "cat-powerbanks",
+      "brand": "TechPulse",
+      "price": 4950,
+      "stock": 38,
+      "unit": "piece",
+      "description": "20000mAh 22.5W PD fast-charging portable power bank with digital battery percentage screen."
+    },
+    {
+      "name": "Wireless Earbuds",
+      "productSlug": "wireless-earbuds",
+      "categoryId": "cat-phone-accessories",
+      "brand": "TechPulse",
+      "price": 4450,
+      "stock": 42,
+      "unit": "piece",
+      "description": "True wireless Bluetooth 5.3 earbuds with active noise cancellation and 30-hour charging case."
+    },
+    {
+      "name": "Bluetooth Headphones",
+      "productSlug": "bluetooth-headphones",
+      "categoryId": "cat-phone-accessories",
+      "brand": "TechPulse",
+      "price": 6200,
+      "stock": 30,
+      "unit": "piece",
+      "description": "Over-ear foldable wireless Bluetooth headphones with deep bass and plush memory-foam earcups."
+    },
+    {
+      "name": "Mobile Tripod",
+      "productSlug": "mobile-tripod",
+      "categoryId": "cat-phone-accessories",
+      "brand": "TechPulse",
+      "price": 1950,
+      "stock": 36,
+      "unit": "piece",
+      "description": "Lightweight extendable aluminum smartphone tripod with 360-degree rotating ball head."
+    },
+    {
+      "name": "Selfie Stick",
+      "productSlug": "selfie-stick",
+      "categoryId": "cat-phone-accessories",
+      "brand": "TechPulse",
+      "price": 1350,
+      "stock": 44,
+      "unit": "piece",
+      "description": "Compact telescopic selfie stick with detachable Bluetooth remote shutter and tripod legs."
+    },
+    {
+      "name": "Phone Holder",
+      "productSlug": "phone-holder",
+      "categoryId": "cat-phone-accessories",
+      "brand": "TechPulse",
+      "price": 850,
+      "stock": 60,
+      "unit": "piece",
+      "description": "Foldable aluminum desktop phone stand with adjustable viewing angles and anti-slip pads."
+    },
+    {
+      "name": "Car Mobile Holder",
+      "productSlug": "car-mobile-holder",
+      "categoryId": "cat-phone-accessories",
+      "brand": "TechPulse",
+      "price": 1290,
+      "stock": 50,
+      "unit": "piece",
+      "description": "One-touch dashboard and air-vent car phone mount with strong suction grip and 360° swivel."
+    },
+    {
+      "name": "Ring Light",
+      "productSlug": "ring-light",
+      "categoryId": "cat-phone-accessories",
+      "brand": "TechPulse",
+      "price": 2650,
+      "stock": 34,
+      "unit": "piece",
+      "description": "10-inch dimmable LED selfie ring light with 3 color temperatures and phone holder clip."
+    },
+    {
+      "name": "Mobile Camera Lens",
+      "productSlug": "mobile-camera-lens",
+      "categoryId": "cat-phone-accessories",
+      "brand": "TechPulse",
+      "price": 1750,
+      "stock": 28,
+      "unit": "piece",
+      "description": "Clip-on 2-in-1 wide-angle and macro optical glass smartphone camera lens attachment."
+    },
+    {
+      "name": "OTG Adapter",
+      "productSlug": "otg-adapter",
+      "categoryId": "cat-phone-accessories",
+      "brand": "TechPulse",
+      "price": 490,
+      "stock": 70,
+      "unit": "piece",
+      "description": "Compact aluminum USB-C to USB-A 3.0 OTG adapter for flash drives and peripherals."
+    },
+    {
+      "name": "SIM Card Adapter",
+      "productSlug": "sim-card-adapter",
+      "categoryId": "cat-phone-accessories",
+      "brand": "TechPulse",
+      "price": 250,
+      "stock": 100,
+      "unit": "pack",
+      "description": "4-in-1 nano/micro/standard SIM card adapter kit with stainless steel ejector pin."
+    },
+    {
+      "name": "Mobile Gaming Controller",
+      "productSlug": "mobile-gaming-controller",
+      "categoryId": "cat-phone-accessories",
+      "brand": "TechPulse",
+      "price": 3450,
+      "stock": 26,
+      "unit": "piece",
+      "description": "Ergonomic clip-on mobile gaming trigger gamepad with tactile shoulder buttons."
+    },
+    {
+      "name": "Phone Cooling Fan",
+      "productSlug": "phone-cooling-fan",
+      "categoryId": "cat-phone-accessories",
+      "brand": "TechPulse",
+      "price": 2250,
+      "stock": 32,
+      "unit": "piece",
+      "description": "Magnetic semiconductor Peltier phone cooler fan with quiet RGB cooling for mobile gaming."
+    },
+    {
+      "name": "Smart Watch",
+      "productSlug": "smart-watch",
+      "categoryId": "cat-phone-accessories",
+      "brand": "TechPulse",
+      "price": 7450,
+      "stock": 30,
+      "unit": "piece",
+      "description": "AMOLED Bluetooth calling smartwatch with heart rate, SpO2, sleep, and 100+ sports modes."
+    },
+    {
+      "name": "Bluetooth Speaker",
+      "productSlug": "bluetooth-speaker",
+      "categoryId": "cat-phone-accessories",
+      "brand": "TechPulse",
+      "price": 3850,
+      "stock": 38,
+      "unit": "piece",
+      "description": "Portable IPX6 waterproof wireless Bluetooth speaker with rich 360° stereo sound."
+    },
+    {
+      "name": "Mobile Cleaning Kit",
+      "productSlug": "mobile-cleaning-kit",
+      "categoryId": "cat-phone-accessories",
+      "brand": "TechPulse",
+      "price": 690,
+      "stock": 65,
+      "unit": "pack",
+      "description": "All-in-one screen mist spray, microfiber cloth, and charging-port brush cleaning kit."
+    }
+  ]
+}
